@@ -1,0 +1,1323 @@
+\documentclass[12pt]{amsart}
+\setlength{\textwidth}{6.5in}
+\setlength{\textheight}{9in}
+\setlength{\topmargin}{-0.5in}
+\setlength{\oddsidemargin}{0in}
+\setlength{\evensidemargin}{0in}
+
+\usepackage{diagbox}
+\usepackage{mathtools}
+%\usepackage{bbm}
+\mathtoolsset{showonlyrefs}
+\usepackage{amsmath}
+\allowdisplaybreaks
+\usepackage{mathdots}
+
+\renewcommand{\emph}[1]{\textit{#1}}
+\usepackage{enumerate,amsmath,amsthm,latexsym,amssymb}
+\usepackage{color}\usepackage{graphicx}
+%\usepackage{algpseudocode}
+
+
+\def\bV{{V_\l}}
+\definecolor{brown}{cmyk}{0, 0.72, 1, 0.45}
+\definecolor{grey}{gray}{0.5}
+%\newcommand{\gbs}[1]{{\blue #1}}
+\newcommand{\dun}{\,\dot\cup\,}
+\newcommand{\gbs}[1]{#1}
+\def\blue{\color{blue}}
+\def\green{\color{green}}
+\def\cyan{\color{cyan}}
+\def\magenta{\color{magenta}}
+\def\brown{\color{brown}}
+\def\black{\color{black}}
+\def\yellow{\color{yellow}}
+\def\grey{\color{grey}}
+\def\red{\color{red}}
+
+\def\leqa{\leq_a}
+\def\dK{\vec{K}}
+\newcommand{\old}[1]{}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcounter{rot}%\addtocounter{rot}{1}, \therot
+\newcommand{\bignote}[1]{\vspace{0.25 in}\fbox{\parbox{6in}{\blue #1}}%
+\marginpar{\fbox{{\bf {\red \large Q \therot}}}}\addtocounter{rot}{1}}
+
+
+
+\def\hr{\widehat{\rho}}
+\newcommand{\ignore}[1]{}
+\newcommand{\stack}[2]{\genfrac{}{}{0pt}{}{#1}{#2}}
+\def\bM{{\bf M}}
+\newcommand{\M}[1]{M^{(#1)}}
+\newcommand{\Gi}[1]{\Gamma^{(#1)}}
+\def\cA{{\mathcal A}}
+\def\cB{{\mathcal B}}
+\def\cS{{\mathcal S}}
+\def\dD{{\vec D}}
+\def\dE{\vec E}
+\def\dG{\vec G}
+\def\hcT{\hat{\cT}}
+\def\inn{{\rm in}}
+\def\out{{\rm out}}
+\def\pee{{\mathcal P}}
+\newcommand{\set}[1]{\left\{#1\right\}}
+\newcommand{\ee}{\mathcal{E}}
+\def\hc{\widehat{c}}
+
+\def\cP{\mathcal{P}}
+\def\cQ{\mathcal{Q}}
+\newcommand{\gap}[1]{\mbox{\hspace{#1 in}}}
+\newcommand{\prend}{\hspace*{\fill}\mbox{$\Box$}}
+\newcommand{\prf}{\emph{Proof.  }}
+\newcommand{\proofstart}{{\noindent \bf Proof\hspace{2em}}}
+\newcommand{\proofend}{\hspace*{\fill}\mbox{$\Box$}\\ \medskip\\ \medskip}
+\newcommand{\ratio}[2]{\mbox{$\frac{#1}{#2}$}}
+\def\ii_(#1,#2){i_{#1}^{#2}}
+\newcommand{\proj}{\text{proj}}
+
+\newcommand{\eqlabel}[1]{\parbox{3em}{\vspace{-\atopdisplayskip}%
+\begin{equation} \label{#1}\end{equation}}}
+
+\renewcommand{\S}[1]{S^{(#1)}}
+\newcommand{\T}[1]{T^{(#1)}}
+\newcommand{\hS}[1]{\hat{S}^{(#1)}}
+\newcommand{\hT}[1]{\hat{T}^{(#1)}}
+\def\qs{{\bf qs}}
+\def\LL{\Lambda}
+\newcommand{\lfrac}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\dee}{L_0}
+\newcommand{\aand}{\mbox{ and }}
+\def\bx{{\bf x}}
+\def\bu{{\bf u}}
+\def\by{{\bf y}}
+\def\hg{\hat{\g}}
+\def\cM{\mathcal{M}}
+\def\cC{\mathcal{C}}
+\def\a{\alpha}
+\def\b{\beta}
+\def\d{\delta}
+\def\D{\Delta}
+\def\e{\varepsilon}
+\def\f{\phi}
+%\def\F{\Phi}
+\def\g{\gamma}
+\def\G{\Gamma}
+\def\k{\kappa}
+\def\K{\Kappa}
+\def\z{\zeta}
+\def\h{\theta}
+\def\th{\theta}
+\def\Th{\Theta}
+\def\l{\lambda}
+\def\m{\mu}
+\def\n{\nu}
+\def\p{\pi}
+\def\P{\Pi}
+\def\r{\rho}
+\def\R{\Rho}
+\def\s{\sigma}
+%\def\S{\Sigma}
+\def\t{\tau}
+\def\om{\omega}
+\def\Om{\Omega}
+\def\w{\omega}
+\def\x{\xi}
+
+\newcommand{\half}{\mbox{$\frac{1}{2}$}}
+
+\newcommand{\mnote}[1]{\marginpar{{\red \footnotesize\raggedright#1}}}
+\def\mstar{\mnote{****}}
+\newcommand{\sfrac}[2]{{\scriptstyle {#1 \over #2} }}
+\newcommand{\rdup}[1]{\left\lceil #1 \right\rceil}
+\newcommand{\rdown}[1]{\mbox{$\left\lfloor #1 \right\rfloor$}}
+\newcommand{\limninf}{\mbox{$\lim_{N \rightarrow \infty}$}}
+\newcommand{\lf}{\lfloor}
+\newcommand{\rf}{\rfloor}
+\newcommand{\whp}{{\bf whp}\xspace}
+\newcommand{\Whp}{{\bf Whp}\xspace}
+\newcommand{\gi}{{\bf G}}
+\newcommand{\ngi}{\overline{{\bf G}}}
+\newcommand{\imp}{\Longrightarrow}
+\newcommand{\ra}{\longrightarrow}
+\newcommand{\rai}{\ra \infty}
+\newcommand{\raz}{\ra 0}
+\newcommand{\ooi}{(1+o(1))}
+\newcommand{\Si}[2]{S_{#1}^{(#2)}}
+\newcommand{\Sit}{S_i}
+\newcommand{\Ti}[2]{T_{#1}^{(#2)}}
+\newcommand{\Tit}{T_i}
+\newcommand{\Ai}[2]{A_{#1}^{(#2)}}
+\newcommand{\hSi}[2]{\hat{S}_{#1,\rho}^{(#2)}}
+\newcommand{\hTi}[2]{\hat{T}_{#1,\rho}^{(#2)}}
+\newcommand{\Kdir}{\vec{K}}
+\newcommand{\Pois}{\operatorname{Pois}}
+
+\newcommand{\pone}{\frac{\log n}{n}}
+%\newcommand{\prob}{\mathbb{P}}
+
+\newcommand{\F}{F}
+\renewcommand{\a}{\alpha}
+
+\def\cE{\mathcal{E}}
+\def\cF{\mathcal{F}}
+\def\cN{{\cal N}}
+\def\cT{{\cal T}}
+\def\prob{\Pr}
+\def\Re{\mathbb{R}}
+\def\Z{\mathbb{Z}}
+\def\ZZ{Z}
+\newcommand{\brac}[1]{\left( #1 \right)}
+
+\newcommand{\bfm}[1]{\mbox{\boldmath $#1$}}
+\newcommand{\ul}[1]{\mbox{\boldmath $#1$}}
+
+\def\hx{\hat{x}}
+\def\hy{\hat{y}}
+\def\bn{\ul{n}}
+\def\ulsi{\ul{\s}}
+%\newcommand{\expect}{\operatorname{\bf E}}
+\def\E{{\bf E}}
+\def\Var{{\bf Var}}
+\renewcommand{\Pr}{\operatorname{\bf Pr}}
+\newcommand\bfrac[2]{\left(\frac{#1}{#2}\right)}
+\def\cq{c_Q}
+\def\dus{d(\ulsi)}
+\def\bC{\bar{C}}
+\def\hC{\hat{C}}
+
+\newcommand{\ep}{\varepsilon}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{question}[theorem]{Question}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{cons}[theorem]{Construction}
+\newtheorem{remthm}[theorem]{Remark}
+\newtheorem{notn}[theorem]{Notation}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{observation}[theorem]{Observation}
+\newenvironment{remark}{\begin{remthm}\rm }{\end{remthm}}%
+\newcounter{thmtemp}
+
+
+
+\newenvironment{thmnum}[1]{
+  \setcounter{thmtemp}{\value{theorem}}
+  \setcounter{theorem}{#1}
+  \addtocounter{theorem}{-1}
+  \begin{theorem}
+ }{
+  \end{theorem}
+  \setcounter{theorem}{\value{thmtemp}}
+ }
+
+% \newcommand{\ignore}[1]{}
+\newcommand{\nospace}[1]{}
+
+\def\Otilde{\operatorname{\tilde{O}}}
+\def\path{\operatorname{PATH}}
+\def\PD{\operatorname{PD}}
+\def\END{\operatorname{END}}
+\def\ATSP{\ensuremath{\operatorname{ATSP}}\xspace}
+\def\AP{\ensuremath{\operatorname{AP}}\xspace}
+\newcommand{\eqdef}{\doteq}
+
+\newcommand{\al}{\alpha}
+\newcommand{\chic}{\chi_{\mathrm{c}}}
+
+\newcommand{\lo}{\ln}
+\newcommand{\iS}{{i_S}}
+\newcommand{\iT}{{i_T}}
+\newcommand{\xs}{{x}}
+\newcommand{\yt}{{y}}
+\newcommand{\inunif}{\in_{\operatorname{unif}}}
+\newcommand{\ubar}{\bar{u}}
+\newcommand{\vbar}{\bar{v}}
+\newcommand{\pinv}{\p^{-1}}
+\newcommand{\eee}{\mathbb{E}}
+\newcommand{\N}{\mathbb{N}}
+\def\BDTS{\texttt{BDAPTA}}
+\def\expdist{\ensuremath{\operatorname{Exp}}}
+\def\EX{\expdist(1)}
+\newcommand{\Bin}{\ensuremath{\operatorname{Bin}}}
+\newcommand{\Be}{\ensuremath{\operatorname{Be}}}
+\def\V{{\bf Var}}
+\newcommand{\beq}[2]{\begin{equation}\label{#1}#2\end{equation}}
+\newcommand{\ZP}[1]{Z^{P}_{#1,n}}
+\newcommand{\ZA}[1]{Z^{A}_{#1,n}}
+\renewcommand{\Re}{\mathbb{R}}
+\newcommand{\Xijk}{X_{i,j,k}\:}
+\newcommand{\Cijk}{C_{i,j,k}}
+\def\hX{\widehat{X}}
+\def\hV{\widehat{V}}
+
+\parindent 0in
+\parskip .15in
+\def\leb{\leq_b}
+\def\geb{\geq_b}
+\def\bA{{\bf A}}
+\def\rank{\text{rank}}
+
+
+\def\bX{{\bf X}}
+\newcommand{\sbs}{\subset}
+\newcommand{\stm}{\setminus}
+\newcommand{\dist}{\mathrm{dist}}
+\newcommand{\bbb}{\mathcal{B}}
+\newcommand{\st}{\mid}
+\def\bB{{\bf B}}
+\def\bc{{\bf c}}
+\def\hn{\widehat{n}}
+\def\hm{\widehat{m}}
+\def\bI{{\bf I}}
+\def\br{{\bf r}}
+\def\bL{{\bf L}}
+\def\ba{{\bf a}}
+\def\bR{{\bf R}}
+\def\bC{{\bf C}}
+\def\bY{{\bf Y}}
+\def\bZ{{\bf Z}}
+\def\bb{{\bf b}}
+\def\bd{{\bf d}}
+\def\GF{\mathbf{GF}}
+\def\bt{{\boldsymbol \theta}}
+\def\bhA{\widehat{\bA}}
+
+\newcommand{\ex}{\mathrm{ex}}
+\newcommand{\exq}{\mathrm{ex}_q}
+%\newcommand{\exem}{\mathrm{ex}_\mathrm{e}}
+\newcommand{\exm}{\mathrm{ex}_\L}
+\newcommand{\exmf}{\mathrm{ex}_{\F,\L}}
+\newcommand{\exem}{\mathrm{aex}_{\L}}
+\newcommand{\exemf}{\mathrm{aex}_{\F,\L}}
+\newcommand{\exs}{\mathrm{ex}_\L(r,S)}
+\newcommand{\exk}{\overline{\mathrm{ex}}_{K}}
+\newcommand{\bexk}{\overline{\mathrm{ex}}_{K}}
+\newcommand{\bex}{\overline{\mathrm{ex}}}
+\newcommand{\bexq}{\overline{\mathrm{ex}}_q}
+%\newcommand{\exkq}{\bar{\mathrm{ex}}_{K,F_q}}
+\newcommand{\Lk}{(\L,\k)}
+\newcommand{\lk}{(\L,\k)}
+\newcommand{\ls}{(\L,S)}
+\newcommand{\kk}{(\k,K)}
+
+\newcommand{\supp}{\text{supp}}
+
+
+\renewcommand{\L}{\mathbf{L}}
+\renewcommand{\k}{\mathbf{k}}
+\renewcommand{\e}{\mathbf{e}}
+\renewcommand{\v}{\mathbf{v}}
+\newcommand{\y}{\mathbf{y}}
+
+\renewcommand{\F}{\mathbb{F}}
+\renewcommand{\R}{\mathbb{R}}
+\newcommand{\cf}{\mathcal{F}}
+
+%\renewcommand{\char}{\mathrm{char}(\F_q)}
+
+%\newcommand{\rank}{\textrm{rank}}
+%\newcommand{\erank}{\textrm{evenrank}}
+\newcommand{\prank}{a\textrm{-rank}}
+\newcommand{\arank}{a\textrm{-rank}}
+
+\begin{document}
+\title{Extremal Collections of $k$-Uniform Vectors}
+\author{Joseph Briggs}
+\author{Wesley Pegden}\thanks{Research supported in part by NSF grant
+    DMS 1700365}
+
+\begin{abstract}
+For every fixed $k$ and prime power $q$, we determine, once $r$ is sufficiently large, the maximum number of distinct weight-$k$ columns in a matrix of rank at most $r$ over $\F_q$; when $q>2$, we do the same for co-weight-$k$ columns. For $k\geq1$, the extremal constructions in all the cases covered are supported on $r$ rows, except in the binary even-weight case, where they are supported on $r+1$ rows, and we obtain corresponding uniqueness statements. The co-weight-zero case is described separately.
+%For $q=2$, this answers a question of Ahlswede, Aydinian and Khachatrian in sufficiently high dimensions.
+\end{abstract}
+
+\maketitle
+
+
+\section{Introduction}
+
+The field of extremal combinatorics deals with the asymptotic study of how parameters grow over increasing classes of discrete structures. Recently (see for example \cite{bonin2003introduction}), there has been growing interest in the study of an extremal theory for matroids. This includes an extremal theory for \emph{representable} matroids, whose ground set is the set of columns of some matrix (and independence is given by linear independence).
+
+One standard method for generating \emph{random} representable matroids, see e.g.\ \cite{cooper2016minors}, is as follows. Construct a matrix representation $M$ by generating $m$ randomly chosen columns of some fixed weight $k$ and length $n$. Indeed, when $k=2$ and the base field is $\F_2$, this gives the graphic matroid of the Erd\H{o}s-R\'enyi random graph $G_{n,m}$ (of which $M$ acts as the vertex-edge incidence matrix). 
+
+Our desire is to settle perhaps the most natural extremal question in this setting: how large can $m$ be, upon fixing the ``size'' of such a representable matroid?
+%A quick check suggests 
+It makes little sense to fix the number $n$ of rows, as then one can take all $m=\binom{n}{k}(q-1)^k$ weight-$k$ column vectors, and every possible matrix will just consist of a subset of these columns. So instead, we fix the rank.
+
+Let us take a step back. For a matrix $M$ over the finite field $\F_q$, we are considering the following question:
+
+\begin{question}
+What is the maximum number of distinct columns $M$ can have, if each column has weight $k$, that is $k$ nonzero entries, and $M$ has rank $\leq r$?
+\end{question}
+
+We denote this value by $\exq (r,k)$.
+%, or $\ex(r,k)$ for short (as the field will remain fixed throughout the proofs).
+We can answer this question if $r$ is large enough:
+
+\begin{theorem}\label{t.mainspecial}
+For every prime power $q$ and every integer $k \geq 0$, there is an $R_{k,q}$ such that for every integer $r \geq R_{k,q}$, 
+    \[
+  \exq(r,k)=
+  \begin{cases}
+    \binom{r+1}{k}
+    %(q-1)^k & \mathrm{char}(\F_q) \mid k,  \\
+     & q = 2 \text{ and } k \text{ even,}\\
+    \binom{r}{k}(q-1)^k & \text{ otherwise.}
+  \end{cases}
+  \]
+\end{theorem}
+%In particular, a set of $\mathbb{F}_2$-vectors whose span has dimension $\leq r$ contains $\leq \binom{r+\mathbf{1}_{k \text{ even}}}{k}$ vectors of weight $k$.
+
+When $k=q=2$, this tells us that graphs of graphic matroid rank $\leq r$ have $\leq \binom{r+1}{2}$ edges: this was previously noted in Theorem 2.8 of \cite{briggs2017inverting}, where it was shown for \emph{every} $r$ (not just those sufficiently large). Furthermore, the case $q=2$ was a question asked by Ahlswede, Aydinian and Khachatrian \cite{ahlswede2003maximum}. Khachatrian (according to \cite{ashikhmin2005bounds}) and Kramer \cite{kramer2010most} conjectured the above structure, and the latter
+proved it when the number of \emph{rows} of the matrix is $r+1$. Our result confirms their conjecture, but only once $r$ is large enough.
+
+
+The nature of this question does not change much after replacing ``nonzero'' with ``non-$\beta$'' for an arbitrary $\beta \in \F_q$
+(see Section \ref{s.weight}, and more specifically Theorem \ref{t.even}, an affine variant we will use to prove this result).
+%(see Remark \ref{r.nonalpha}), 
+This effectively answers both questions of this type over $\F_2$. However, for other fields $\F_q$, ``weight $k$'' and ``$k\; 1$'s'' have different meanings, suggesting a complementary version of the original question:
+
+\begin{question}
+What is the maximum number of distinct columns $M$ can have, if each column has $k$ zeros, and $M$ has rank $\leq r$?
+\end{question}
+
+Denoting this by $\bexq(r,k)$,
+% or $\bex(r,k)$,
+we have a corresponding result: 
+
+\begin{theorem}\label{t.co}
+Suppose $q$ is a prime power and $\F_q \neq \F_2$. For every integer $k \geq 0$, there is an $\bar{R}_{k,q}$ such that for every integer $r \geq \bar{R}_{k,q}$,
+ \[
+  \bexq(r,k)=
+    \binom{r}{k} (q-1)^{r-k}.
+  \]
+
+\end{theorem}
+
+Furthermore, when $k\geq 1$, we will show that equality forces exactly $r+1$ nonzero rows in the binary even-weight case of Theorem \ref{t.mainspecial}, and exactly $r$ nonzero rows in all the other cases covered by Theorems \ref{t.mainspecial} and \ref{t.co}. The co-weight-zero case has the weaker structure described in Corollary \ref{c.kzero}. This corresponds to the ``uniqueness of the cliques'' in Theorem 2.8 of \cite{briggs2017inverting}, where additional isolated vertices correspond to additional rows of all 0's here.
+
+ 
+In fact, a result akin to Theorem \ref{t.mainspecial} holds in a far more general setting. Suppose $\F$ is an arbitrary field (not necessarily finite).
+Let $s\geq 1$, and let $\L = (L_1, \dots, L_s)$ be a collection of pairwise disjoint, nonempty finite sets $L_i \subset \F^*$ of nonzero labels.
+ Then, for each $s$-tuple $\k=(k_1, \dots, k_s)$ of positive integers, an ``\emph{$\Lk$-vector}'' is defined to be one with exactly $k_i$ entries in $L_i$ for each $i$, and the rest equal to 0. Thus, a binary vector of weight $w$ is an $\lk$-vector for $\L=(\{1\})$ and $\k=(w)$.
+ 
+The corresponding question in this setting is thus:
+\begin{question}
+What is the maximum number of distinct columns $M$ can have, if each column is an
+ $\Lk$-vector, 
+%binary vector of weight $k$,
+and $M$ has rank $\leq r$?
+\end{question}
+We denote this value by $\exmf(r,\k)$.
+%, again dropping the field $\F$ for most of the paper.
+
+We will prove the following theorem in Section \ref{s.weight}:
+ 
+\begin{theorem}
+  \label{t.main}
+%For all $\k=(k_1, \dots, k_s)$, there is an $R_\k$ such that for all $r\geq R_\k$,
+%%  \[
+%%  \exm(r,k)=
+%%  \begin{cases}
+%%    |L|^k \binom{r}{\k} & k\mbox{ odd}\\
+%%    |L|^k \binom{r+1}{\k}&k\mbox{ even}
+%%  \end{cases}
+%%  \]
+%\begin{equation}\label{eqmain}
+%  \exmf(r,\k)=
+%  \begin{cases}
+%    \binom{r+1}{\k} & \forall i\in [s] \; L_i = \{\ell_i\} \text{ and } \sum \ell_i k_i =0 \\
+%    \L^\k \binom{r}{\k}& \text{ otherwise,}
+%  \end{cases}
+%\end{equation}
+%where by $\binom{r}{\k}$ we mean the multinomial coefficient $\binom{r}{k_1,\dots, k_s, r-\sum_i k_i}$, and by $\L^\k$ we mean the product $ \prod\limits_{i \in [s]} |L_i|^{k_i} .$
+%
+%Moreover, any extremal matrix $M$ has only $r+1$ or $r$ nonzero rows respectively.\\
+%
+
+%NEW CORRECT VERSION:
+
+Let $\k\in\mathbb Z_{\geq1}^s$. Suppose $s=1$, so that $\k=(k)$ and $\L=(L)$. Then there is an $R_k$ such that for all $r \geq R_k$:
+\begin{equation}\label{eq.onelist}
+\ex_{\F, L} (r, k) =   \begin{cases}
+    \binom{r+1}{k} & L = \{\ell\} \text{ and } k\ell =0 \text{ in } \F, \\
+    |L|^k \binom{r}{k}& \text{ otherwise.}
+  \end{cases}
+\end{equation}
+
+Alternatively, suppose each $L_i$ is a single element $\{\ell_i\}$ for every $i$. Then, once $r \geq R_\k$,
+\begin{equation}\label{eq.singletonlists}
+\ex_{\F,\L} (r,\k) =   \begin{cases}
+    \binom{r+1}{\k} & \sum \ell_i k_i =0, \\
+    \L^\k \binom{r}{\k}& \text{ otherwise,}
+  \end{cases}
+\end{equation}
+where by $\binom{r}{\k}$ we mean the multinomial coefficient $\binom{r}{k_1,\dots, k_s, r-\sum_i k_i}$, and by $\L^\k$ we mean the product $ \prod\limits_{i \in [s]} |L_i|^{k_i}$.
+
+Moreover, in both cases, any extremal matrix $M$ has only $r+1$ or $r$ nonzero rows respectively.
+\end{theorem}
+
+Here, $R_k, R_{\k}$ respectively depend on $|L|$ and $\L^\k$, \emph{but not on the field $\F$}.
+
+We remark there is nonempty (albeit rather small) overlap between Theorem \ref{t.main} and the main theorem of Ahlswede, Aydinian and Khachatrian \cite{ahlswede2003maximum}. They considered this question in the case $\F=\R, s=1$,
+and $\L=(\{1\})$, i.e. binary vectors \emph{over the reals} of weight $k$, but managed to solve this for \emph{every} $r$. In particular, the equalities in Theorem \ref{t.main} were shown to break down precisely once $r < 2k$. As with their question for $q=2$, this leads us to ask how small $R_{k,q}$ can be made in general---we will discuss this a little more in Section \ref{s.conc}. But, for binary vectors over any field, the bound on $R_{k,q}$ we obtain remains the same.
+
+
+%It is helpful to keep the case $s=1$ in mind, so that $\k=(k_1)$ and $\L=(L_1)$. Here, writing $\k$ and $\L$ in place of $k_1$ and $|L_1|$ respectively, the pieces of notation $\L^\k$ and $\binom{r}{\k}$ agree with their usual meanings.
+%In particular,
+We close the introduction by noting that the case $k=0$ of Theorem \ref{t.mainspecial} is immediate, while the cases $k\geq1$ follow from the first part of Theorem \ref{t.main}. Indeed, let $L:=\F_q^\times = \F_q\backslash \{0\}$, a single list consisting of all nonzero elements of $\F_q$.
+%In this case, $|L_1|=1 $ if and only if $q=2$ and $\ell_1=1$, so the clause ``$\sum \ell_i k_i=0$'' says precisely that $k_1$ is even.
+Here, $L=\{\ell\} $ if and only if $q=2$ and $\ell=1$, so the clause ``$k\ell =0$'' says precisely that $k$ is even.
+%We will also keep track of the sum of $\k$'s entries $\|Vert\|Vert\k\|Vert\|Vert:=\|Vert\|Vert\k\|Vert\|Vert_1=\sum_i k_i$ for the inductive structure, but the reader may similarly wish to read ``$\k$'' in place of ``$\|Vert\|Vert\k\|Vert\|Vert$''.
+
+
+
+
+%When $\k=2$ the question is the maximum number of edges in graphic matroid of rank $r$, and the following theorem confirms the conjectured value:
+%\begin{theorem}\label{t.graphrank}
+ % For $r\geq 1$, we have that $\exm(2,r)=\binom{r+1}{2}$.  Moreover, the unique extremal example is a clique on $r+1$ vertices.
+%\end{theorem}
+%\begin{proof}
+%Suppose the graph $G$ has rank at most $r$, and  $c$ nonsingleton components, of orders $n_1,n_2,\dots,n_c$.  In particular, 
+%\[
+%\left(\sum_{i=1}^c n_i\right)-c=n_1-1+n_2-1+\dots+n_c-1\leq r.
+%\]
+%On the other hand, $G$ has at most $\sum \binom{n_i}{2}$ edges.
+
+%If we maximize $\sum_{i=1}^c \binom{n_i}{2}$ subject to $\sum_{i=1}^cn_i\leq r+c$, then the optimum occurs when $c=1$.
+%\end{proof}
+
+\section{Preliminaries, Notation}
+
+
+
+%We will need a standard lemma from linear algebra.
+% For a collection of vectors $\cC \subset \F^m$ and a subset $I \subset [m]$ of the indices we denote by $\cC|_I$ the projection onto $I$.
+%Say that $\cC$ \emph{shatters} $I$ if this projection is surjective, i.e.\ $\cC|_I = \F^I$.
+%
+%\begin{lemma}\label{l.proj}
+%%Let $W$ be any $m \times q^r$ matrix whose columns are all $q^r$ vectors of an $r$-dimensional subspace of $\F_q^m$ (where $m \geq r$).
+%Let $W \leq \F_q^m$ be a subspace of dimension $r$.
+%Then $W$ shatters some $I \subset [m]$ of size $r$.
+%\end{lemma}
+%
+%\begin{proof}
+%Proceed by induction on $r$, noting when $r=0$, there is nothing to prove.
+%
+%Otherwise, $W$ shatters some $I'$ of size $r-1$ by induction.
+%But $\dim W = r$ means there is a nontrivial solution to $w|_{I'} = 0$ in $W$.
+%
+%Pick any $i \notin I'$ with $w_i \neq 0$. Then $I:= I' \cup \{i\}$ is shattered by $W$, as $W|_I$ is a vector space and $w$ extends any linearly independent set $S=\{v_1, \dots, v_{r-1}\}$ such that $S|_I$ is a basis for $W|_I$.
+%\end{proof}
+
+We first obtain nontrivial bounds for all 3 questions, by generalizing the setup further still.
+
+For an arbitrary set $S\subset \mathbb{Z}_{\geq 0}^{s}$ of possible weight vectors, we
+say a column vector is an ``\emph{$\ls$-vector}'' whenever it is an $\lk$-vector for some $\k \in S$, using the evident convention that $k_i=0$ means that no entry lies in $L_i$. We denote by $\exmf(r,S)$ the maximum size of a collection of $\ls$-vectors whose rank is $\leq r$. We can define $\exq(r,T), \bexq(r,T)$ correspondingly when $T$ is just a subset of nonnegative integers, and specifically write $\exq(r, \leq k), \bexq(r, \leq k)$ as shorthand for $\exq(r, \{0,1,\dots, k\}), \bexq(r, \{0,1,\dots, k\})$ respectively.
+
+
+We can form a poset structure $\preceq$ on the set of weight vectors $\Z_{\geq 0}^s$ of length $s$ by saying $\k' \preceq \k$ if and only if $k_i' \leq k_i$ in every coordinate $i$. Say that $S \subset \Z_{\geq 0}^s$ is a \emph{down-set} if $\k' \in S$ whenever $\k \in S$ and $\k' \preceq \k$.
+
+\begin{lemma}\label{l.idealbd}
+Let $r,k\in \mathbb Z_{\geq 0}$, and let $q$ be a prime power. Then
+\[
+\bexq(r,\leq k)
+= \sum_{0\leq i \leq k} \binom{r}{i} (q-1)^{r-i}.
+\]
+Also, for any field $\F$, any down-set $S \subset \Z_{\geq 0}^s$, and any list vector $\L$,
+\[
+\exmf(r, S ) 
+=  \sum_{\k' \in S} \binom{r}{\k'} \L^{\k'}.
+\]
+Consequently, for any prime power $q$,
+\[
+\exq(r, \leq k)
+= \sum_{0\leq i \leq k} \binom{r}{i} (q-1)^i.
+\]
+Here and below, multinomial and binomial coefficients outside their usual ranges are understood to be zero.
+\end{lemma}
+
+\begin{proof}
+It suffices to prove the upper bounds. The corresponding lower bounds come from matrices with precisely $r$ rows: take all columns with at most $k$ zeros in the first case, or all $(\L,S)$-vectors of length $r$ in the second.
+
+For the second bound, let $M$ be a matrix of rank $t\leq r$, let $\cC$ be its set of columns, and let $W=\langle \cC \rangle$ be its column space. Since the row rank of $M$ is $t$, there is a set $I$ of $t$ rows such that the projection $W\rightarrow W|_I$ is an isomorphism. In particular, it restricts to an injection $\pi:\cC\hookrightarrow \cC|_I$.
+For any $x\in\cC$ and $i\in[s]$, the number of $L_i$-entries in $\pi(x)$ is at most the number in $x$. Hence, if $x$ is an $(\L,\k)$-vector, then $\pi(x)$ is an $(\L,\k')$-vector for some $\k'\preceq\k$, and therefore an $(\L,S)$-vector because $S$ is a down-set. Thus $|\cC|$ is at most the number of $(\L,S)$-vectors of length $t$. This number is at most the corresponding number for length $r$, since appending a zero coordinate gives an injection from the former collection to the latter. Counting the length-$r$ vectors gives the stated formula.
+
+The proof of the bound on $\bexq(r,\leq k)$ is identical, with ``zero entries'' and ``vectors with at most $k$ zeros'' in place of ``$L_i$-entries'' and ``$(\L,S)$-vectors''. In this case, the relevant counts are also nondecreasing with the length, since one may append a fixed nonzero coordinate.
+\end{proof}
+
+\begin{corollary}\label{c.idealbd}
+Let $r,k\in\mathbb Z_{\geq0}$ and let $q$ be a prime power. Also let $\F$ be any field, let $\L$ be a list vector as above, and let $\k\in\mathbb Z_{\geq0}^s$. Then
+\[
+\bexq(r,k)  \leq \sum_{0\leq i \leq k} \binom{r}{i} (q-1)^{r-i},
+\]
+\[
+\exmf(r,\k) \leq \sum_{\k' \preceq \k} \binom{r}{\k'} \L^{\k'},
+\textrm{ and }
+\exq(r,k) \leq \sum_{0\leq i \leq k} \binom{r}{i} (q-1)^i. 
+\]
+\end{corollary}
+
+In particular, we obtain the $k=0$ case of Theorem \ref{t.co}:
+
+\begin{corollary}\label{c.kzero}
+Let $q$ be a prime power and let $r\in\mathbb Z_{\geq0}$. Then $\bexq(r,0) = (q-1)^r$. Furthermore, any matrix $M$ with no zero entries, of rank $r$, and with $(q-1)^r$ distinct columns has $r$ rows $\bu_1, \dots, \bu_r$ such that every row is a scalar multiple of some $\bu_i$.
+\end{corollary}
+\begin{proof}
+Taking $k=0$ in the first inequality of Corollary \ref{c.idealbd} gives $\bexq(r,0) \leq (q-1)^r$, while the collection $(\F_q^\times)^r$ gives the reverse inequality.
+
+Now let $M$ have rank $r$, no zero entries, and $(q-1)^r$ distinct columns, and let $\cC$ be its column set. Choose a set $I$ of $r$ rows as in the proof of Lemma \ref{l.idealbd}. Equality in that proof forces the projected column set $\cC|_I$ to be all of $(\F_q^\times)^r$.
+
+If $r=0$, the structural conclusion is vacuous. If $q=2$, then $(q-1)^r=1$. A positive-rank matrix with no zero entries and only one distinct column has rank $1$, so $r=1$; all its rows are then equal, and the conclusion follows. We may therefore assume that $q\geq3$ and $r\geq1$.
+
+Let $\bu_1,\dots,\bu_r$ be the rows indexed by $I$. They form a basis of the row space of $M$. If $r=1$, every row is automatically a scalar multiple of $\bu_1$, so suppose $r\geq2$. It remains to consider a row $\bu$ outside $I$. Write
+\[
+\bu=\sum_{i=1}^r\lambda_i\bu_i,
+\qquad
+\bx:=(\lambda_1,\dots,\lambda_r).
+\]
+Since $\bu$ has no zero entries and $\cC|_I=(\F_q^\times)^r$, we have
+\[
+\langle\bx,\v\rangle\neq0
+\qquad\text{for every }\v\in(\F_q^\times)^r.
+\]
+Choose $j$ with $\lambda_j\neq0$, and let $j'\in[r]\setminus\{j\}$. For $\alpha,\beta\in\F_q$, let $\v(\alpha,\beta)$ be the vector whose entries are all $1$, except that its $j$th and $j'$th entries are $\alpha$ and $\beta$, respectively. As $\alpha$ ranges over $\F_q^\times$, the $q-1$ values
+\[
+\langle\bx,\v(\alpha,1)\rangle
+\]
+are distinct and nonzero, and hence exhaust $\F_q^\times$. It follows that $\langle\bx,\v(0,1)\rangle=0$. Choose $\beta\in\F_q^\times\setminus\{1\}$ and repeat the same argument with $\v(\alpha,\beta)$ to obtain $\langle\bx,\v(0,\beta)\rangle=0$. Subtracting gives
+\[
+0=(1-\beta)\lambda_{j'},
+\]
+so $\lambda_{j'}=0$. Since $j'$ was arbitrary, $\bu=\lambda_j\bu_j$. Thus every row of $M$ is a scalar multiple of one of $\bu_1,\dots,\bu_r$.
+\end{proof}
+
+\begin{remark}
+The final part of the argument showed that any vector  over $\F_q$ ($q \geq 3$) of weight $\geq 2$ is orthogonal to a nonzero number of vectors with no zeros. Later, 
+Lemma \ref{l.spacecount} will count this number explicitly.
+\end{remark}
+
+\section{Weight-$k$ Proofs}\label{s.weight}
+
+Our proofs will first establish an affine variant of Theorem \ref{t.main} for technical reasons.
+To state it, define the \emph{$a$-rank}, or \emph{affine rank}, of a set of vectors to be the smallest $r$ so that any subset of $r+1$ vectors yield an \emph{$a$-dependence}, where by an $a$-dependence we mean a nontrivial linear dependence whose coefficients sum to 0 in $\F$. 
+
+\begin{notation}
+We denote by $\exem(r,\k)$ the maximum size of a collection of $\lk$  vectors of $a$-rank $\leq r$. (As $\F$ will always be fixed, we drop the dependence in this notation.)  
+\end{notation}
+
+ Notice that, in general, the $a$-rank of a collection is at least the rank of the collection.  On the other hand, the $a$-rank of the columns of a matrix $M$ is the same as the rank of the matrix $M$ with an additional row of all 1's added. 
+%In particular, for a collection $\cC$ of vectors,
+Thus, we have 
+\begin{equation}
+\label{sandwhich}
+%\rank(\cC)\leq \prank(\cC)\leq \rank(\cC)+1.
+\rank(M)\leq \prank(M)
+=\rank \left( \begin{array}{c}
+ M  \\
+1  \cdots  1
+\end{array} \right) \leq \rank(M)+1.
+\end{equation}
+Moreover,
+\begin{remark}\label{rem.arankrank}
+Suppose every $L_i = \{\ell_i \}$ has only one element, and that $\sum \ell_i k_i \neq 0$. Then $\exem(r,\k) = \exm(r,\k)$.
+Indeed, this time $(1,\dots, 1) \in \text{rowspan}(M)$ for any matrix $M$ whose columns are $(\L,\k)$-vectors, and so its $a$-rank and rank coincide.
+\end{remark}
+
+%Moreover, consider the case where every $L_i=\{\ell_i\}$ has only one label and $\sum \ell_i k_i \neq 0$. Then the $a$-rank and the rank of any matrix $M$ whose columns are $\lk$-vectors coincide (as $(1,\dots, 1) \in \text{rowspan}(M)$). So in this case, $\exem(r,\k)=\exm(r,\k)$.
+
+In a similar spirit, we will also make frequent use of the following standard lemma:
+\begin{lemma}\label{l.arank}
+Let $\l, \m \in \F$ be distinct. 
+Then
+\[
+\prank\left(
+\begin{array}{cc}
+	\l \cdots \l & \m \\
+	Y & \v  
+\end{array}
+\right) = \prank \binom{\l \cdots \l}{Y} +1
+%= \prank(Y) +1
+,\]
+and hence equals $\prank(Y)+1$, for any vector $\v$ and matrix $Y$ over $\F$ with the same number of rows.
+\end{lemma}
+
+\begin{proof}
+Use the characterization of $a$-rank as the ordinary rank after adjoining a row of $1$'s. Thus the $a$-rank on the left is the rank of
+\[
+\left(
+\begin{array}{cc}
+\lambda\ \cdots\ \lambda & \mu\\
+Y & \v\\
+1\ \cdots\ 1 & 1
+\end{array}
+\right).
+\]
+Subtracting $\lambda$ times the last row from the first produces a row which is zero on all columns of $Y$ and has entry $\mu-\lambda\neq0$ in the final column. This gives a pivot in the final column; using it to clear that column from the remaining rows shows that the displayed rank is
+\[
+1+\rank\binom{Y}{1\ \cdots\ 1}=1+\arank(Y).
+\]
+Finally, $\arank\binom{\lambda\ \cdots\ \lambda}{Y}=\arank(Y)$, since the added constant row is already a scalar multiple of the all-$1$ row used to compute affine rank.
+\end{proof}
+
+
+\begin{theorem}\label{t.even}
+Let $\k\in\mathbb Z_{\geq0}^s$, and suppose that either every $L_i$ in the list $\L$ has size $1$, or that $s=1$ (so $\L=(L_1)$ and $\k=(k_1)$).
+Then there is a $Q_\k$ such that for all $r\geq Q_\k$,
+  \[
+\exem(r,\k)= 
+ \begin{cases}
+   \binom{r-1}{k_1}|L_1|^{k_1} & s=1,\ |L_1|>1; \\
+   \binom{r}{\k} & \text{every } |L_i|=1.
+ \end{cases}
+\]
+Moreover, if $\Vert\k\Vert\geq1$, any extremal collection must consist of vectors which are zero except in $r-1$ common positions (respectively, $r$ common positions).
+\end{theorem}
+
+%\begin{remark}\label{r.nonalpha}
+%$a$-rank is invariant under affine transformations of entries, and in particular, translations.
+%%(i.e.\ maps of the form $M \mapsto AM +B$ for an invertible matrix $A$).
+%Thus, the same result will hold if every $L_i \subset \F \backslash \{ \beta \}$ for some uniform $\beta$ \emph{not necessarily 0}, and $\lk$-vectors are instead defined as having $k_i$ entries in $L_i$ for each $i$, with the rest equal to $\a$: one simply takes a matrix of such $\lk$-vectors, subtracts the all-$\beta$'s matrix, and applies Theorem \ref{t.even}.
+%\end{remark}
+\begin{proof}
+Set
+\[
+\delta:=\mathbf 1_{\{s=1,\ |L_1|>1\}},
+\qquad
+\exem^*(r,\k):=\exem(r+\delta,\k),
+\qquad
+B_\k(r):=\L^\k\binom{r}{\k}.
+\]
+Thus it is enough to prove that, for all sufficiently large $r$,
+\[
+\exem^*(r,\k)=B_\k(r),
+\]
+and, when $\Vert\k\Vert\geq1$, that every extremal collection for $\exem^*(r,\k)$ has support of size $r$.
+The lower bound follows by taking all $(\L,\k)$-vectors supported on a fixed set of $r$ coordinates: this collection has $a$-rank at most $r$ when every list is a singleton, and at most $r+1$ when $s=1$ and $|L_1|>1$.
+
+If $\k=\mathbf0$, the only admissible vector is the zero vector, so the formula is immediate. We next treat $\Vert\k\Vert=1$. If every list is a singleton, then there is one active index $i$, and every admissible vector is of the form $\ell_i\e_j$. The $a$-rank of any such collection is exactly the number of coordinates that occur, proving the formula and the equality statement.
+
+Now suppose $s=1$, $|L_1|>1$, and $k_1=1$. If a collection uses $n$ coordinates and contains at most one vector on each coordinate, then it has size and $a$-rank both equal to $n$. If some coordinate supports two vectors with distinct labels, then its $a$-rank is $n+1$: after choosing one vector on each of the $n$ coordinates, a second vector on any one coordinate adds one further independent augmented column, and all remaining augmented columns lie in their span. Hence a collection of $a$-rank at most $r+1$ has size at most $|L_1|r$ for $r\geq2$. Equality forces all labels to occur on each of exactly $r$ coordinates. This proves the result when $\Vert\k\Vert\leq1$.
+
+Assume from now on that $m:=\Vert\k\Vert\geq2$, and write
+\[
+J(\k):=\{i\in[s]:k_i>0\}.
+\]
+We first establish the recurrence
+\begin{equation}\label{evenin}
+\exem^*(r,\k)\leq \exem^*(r-1,\k)
+ +\sum_{i\in J(\k)}|L_i|\,\exem^*(r-1,\k-\e_i)
+\end{equation}
+for $r\geq m+1$. Let $M$ be a collection counted by $\exem^*(r,\k)$. If every nonzero row of $M$ is nonzero in every column, then $M$ has exactly $m$ nonzero rows and at most
+\[
+\binom{m}{\k}\L^\k\leq B_\k(r-1)\leq \exem^*(r-1,\k)
+\]
+columns, so \eqref{evenin} holds. Otherwise, some row contains both a zero and a label. Decompose $M$ according to the entry in this row, writing $A_0$ and $A_\ell$ for the corresponding parts, and delete the chosen row to obtain $A_0'$ and $A_\ell'$. Lemma \ref{l.arank}, applied using a column from a part with a different entry, shows that each of these deleted collections has $a$-rank at most $r+\delta-1$. Therefore
+\[
+|A_0|\leq\exem^*(r-1,\k),
+\qquad
+|A_\ell|\leq\exem^*(r-1,\k-\e_i)
+\quad(\ell\in L_i,\ i\in J(\k)),
+\]
+which gives \eqref{evenin}.
+
+Define
+\[
+\alpha_r^\k:=\exem^*(r,\k)-B_\k(r).
+\]
+The lower construction shows that $\alpha_r^\k\geq0$. Also,
+\begin{equation}\label{targetrecurrence}
+B_\k(r)=B_\k(r-1)+\sum_{i\in J(\k)}|L_i|B_{\k-\e_i}(r-1).
+\end{equation}
+By induction on $m$, choose
+\[
+Q_\k':=\max\left(\{2m+1\}\cup
+\{2+Q_{\k-\e_i}:i\in J(\k)\}\right).
+\]
+For $r\geq Q_\k'$, the induction hypothesis, \eqref{evenin}, and \eqref{targetrecurrence} imply
+\begin{equation}\label{monotone}
+\alpha_r^\k\leq\alpha_{r-1}^\k.
+\end{equation}
+
+We claim that, for $r\geq Q_\k'$,
+\begin{claim}\label{c.strict}
+If $\alpha_r^\k=\alpha_{r-1}^\k$, then $\alpha_r^\k=0$, and every collection realizing $\exem^*(r,\k)$ has support of size $r$.
+\end{claim}
+
+To prove the claim, let $M$ be extremal and suppose $\alpha_r^\k=\alpha_{r-1}^\k$. The degenerate first case in the proof of \eqref{evenin} cannot occur, since it gives at most $B_\k(r-1)<B_\k(r)\leq\exem^*(r,\k)$ columns. Thus we may use the decomposition above. Equality in \eqref{monotone} forces equality in every bound used to derive it. Consequently,
+\begin{equation}\label{equality}
+|A_0|=\exem^*(r-1,\k)
+\end{equation}
+and, for every $i\in J(\k)$ and every $\ell\in L_i$,
+\begin{equation}\label{eq.nonzerosubmxs}
+|A_\ell'|=B_{\k-\e_i}(r-1).
+\end{equation}
+By induction, each $A_\ell'$ consists of all admissible vectors on a support of size $r-1$.
+
+These supports are identical. This is vacuous if there is only one nonzero part. Otherwise, if two supports differ, choose nonzero row entries $a\in L_h$ and $b\in L_i$ and a coordinate $t$ which lies in the support of $A_b'$ but not in that of $A_a'$. Since $A_b'$ contains all admissible vectors and $r>m$, it contains vectors $u',v'$ with $u'_t\neq0$ and $v'_t=0$. In the original matrix, first adjoin the column corresponding to $v'$ to the columns in $A_a$: its entry in the decomposing row is $b\neq a$, so Lemma \ref{l.arank} raises the $a$-rank by one. Then adjoin the column corresponding to $u'$: row $t$ is zero on all the preceding columns and nonzero on this one, so a second application of Lemma \ref{l.arank} raises the $a$-rank once more. Hence
+\[
+\arank(M)\geq\arank(A_a')+2.
+\]
+Hence $\arank(A_a')\leq r+\delta-2$, and so
+\[
+|A_a'|\leq\exem^*(r-2,\k-\e_h)
+=B_{\k-\e_h}(r-2)<B_{\k-\e_h}(r-1),
+\]
+contradicting \eqref{eq.nonzerosubmxs}. Denote the common support by $S_0$, so $|S_0|=r-1$.
+
+It remains to show that every vector in $A_0$ is supported on $S_0$. Suppose instead that some $u\in A_0$ has a nonzero entry in a coordinate $t\notin S_0$. There are three cases.
+
+\emph{Case 1: every vector in $A_0$ is nonzero in coordinate $t$, but the entry in that coordinate is not constant.}
+Partition $A_0$ according to its entry in coordinate $t$ and delete that coordinate. For each nonempty part there is another part with a different entry in row $t$, so Lemma \ref{l.arank} shows that the deleted part has $a$-rank at most $r+\delta-1$. The induction hypothesis therefore gives
+\[
+|A_0|\leq\sum_{i\in J(\k)}|L_i|B_{\k-\e_i}(r-1)
+=B_\k(r-1)\frac{m}{r-m}<B_\k(r-1),
+\]
+where the last inequality uses $r>2m$. This contradicts \eqref{equality} and the lower bound $\exem^*(r-1,\k)\geq B_\k(r-1)$.
+
+\emph{Case 2: every vector in $A_0$ has the same entry $\ell\in L_i$ in coordinate $t$.}
+Choose a column from any nonzero part in the original decomposition. The decomposing row distinguishes that column from every column of $A_0$, so Lemma \ref{l.arank} gives $\arank(A_0)\leq r+\delta-1$. Since row $t$ is constant on $A_0$, deleting it does not change the $a$-rank. Hence the induction hypothesis gives
+\[
+|A_0|\leq B_{\k-\e_i}(r-1),
+\qquad
+\frac{B_{\k-\e_i}(r-1)}{B_\k(r-1)}
+=\frac{k_i}{|L_i|(r-m)}<1,
+\]
+again a contradiction.
+
+\emph{Case 3: some $v\in A_0$ has $v_t=0$.}
+For any active label $j\in L_h$, \eqref{eq.nonzerosubmxs} and the induction hypothesis give
+\[
+|A_j'|=B_{\k-\e_h}(r-1)>B_{\k-\e_h}(r-2)
+=\exem^*(r-2,\k-\e_h),
+\]
+so $\arank(A_j')\geq r+\delta-1$. In the original matrix, first adjoin $v$ to the columns in $A_j$: the decomposing row distinguishes $v$ from those columns and raises the $a$-rank by one. Then adjoin $u$: row $t$ is zero on all the preceding columns and nonzero on $u$, so Lemma \ref{l.arank} raises the $a$-rank a second time. Thus
+\[
+\arank(M)\geq\arank(A_j')+2\geq r+\delta+1,
+\]
+contrary to the definition of $\exem^*(r,\k)$.
+
+Thus $A_0$ is supported on $S_0$. The entire collection $M$ is therefore supported on the decomposing row together with $S_0$, a set of $r$ coordinates. It follows that
+\[
+|M|\leq B_\k(r).
+\]
+The reverse inequality was already established, so $\alpha_r^\k=0$; moreover the nonzero parts show that the support has size exactly $r$. This proves the claim.
+
+The sequence $\{\alpha_r^\k\}_{r\geq Q_\k'}$ is a nonincreasing sequence of nonnegative integers. By the claim it must decrease strictly whenever it is positive, and therefore it eventually reaches zero. From that point onward it remains zero, and one further application of the claim gives the asserted support structure. Enlarging the threshold by one if necessary completes the induction and the proof.
+\end{proof}
+
+\begin{remark}\label{r.bound}
+For $m:=\Vert\k\Vert\geq1$, the proof gives an explicit, though very large, recursive bound on $Q_\k$. Let $L:=\max_i|L_i|$, and let $Q_\k'$ be as in the proof. (The case $\k=\mathbf0$ is immediate.) Since rank is at most $a$-rank, Corollary \ref{c.idealbd} gives
+\[
+0\leq\alpha_{Q_\k'}^\k
+\leq\exem^*(Q_\k',\k)
+\leq\exm(Q_\k'+1,\k)
+\leq\sum_{\k'\preceq\k}\binom{Q_\k'+1}{\k'}\L^{\k'}
+\leq\big(2L(Q_\k'+1)\big)^m.
+\]
+Once monotonicity begins, the integer sequence $\alpha_r^\k$ can remain positive for at most this many further steps. Thus one may take, for example,
+\[
+Q_\k\leq Q_\k'+2+\big(2L(Q_\k'+1)\big)^m.
+\]
+Iterating this estimate gives a bound of the form
+\[
+Q_\k\leq (C(L+m))^{C m!}
+\]
+for an absolute constant $C$. No attempt is made here to optimize this crude quantitative consequence of the argument.
+\end{remark}
+
+We are now ready to prove Theorem \ref{t.main}, and make the transition from affine rank to usual rank. 
+
+%{\color{red}
+\begin{proof}[Proof of Theorem \ref{t.main}]
+
+Note that if every $L_i=\{ \ell_i\}$ and $\sum \ell_i k_i \neq 0$, the $a$-rank and rank coincide, and we are immediately done by Theorem \ref{t.even}.
+%
+%So we may assume $|L_i|>1$ for some $i \in [s]$, or that every $L_i = \{ \ell_i\}$ and $\sum \ell_i k_i=0$.
+
+Next consider the one-list case $s=1$ with $|L_1|>1$. If we take the $\L^\k \binom{r}{\k}$ $\lk$-vectors with some fixed support of size $r$, then the rank is at most $r$. This gives the lower bound.
+
+Now consider any collection of $\lk$-vectors of rank at most $r$.  By \eqref{sandwhich}, the $a$-rank is $\leq r+1,$ and Theorem \ref{t.even} shows the size is at most $\L^\k \binom{r}{\k}$, along with the uniqueness of the equality case.
+
+Lastly we consider the case where $\forall i L_i = \{\ell_i\}$ but $ \sum \ell_i k_i =0$.  
+
+For the lower bound, if we now take the $\L^\k\binom{r+1}{\k}$ $\lk$-vectors with some fixed support of size $r+1$, then the rank is at most $r$, since they all lie in the subspace $x \cdot (1,\dots, 1)=0$.
+
+For the upper bound, any collection of $\lk$-vectors of rank at most $r$ has $a$-rank at most $r+1$, and we finish by Theorem \ref{t.even} again, this time concluding they number $\leq \L^\k \binom{r+1}{\k}$.
+
+\end{proof}
+
+We may generalise Theorem \ref{t.main} to a finite set $S\subset \mathbb{Z}_{\geq 0}^{s}$ of possible weight vectors as follows. Recall that a vector is an $\ls$-vector whenever it is an $\lk$-vector for some $\k \in S$, and that $\exmf(r,S)$ is the maximum size of a collection of $\ls$-vectors whose rank is $\leq r$. We say the pair $(\L,\k)$ is \emph{shifted} if every $|L_i|=1$, say $L_i=\{\ell_i\}$, and $\sum_i \ell_i k_i=0$ in $\F$. Thus every $(\L,\k)$-vector lies in the hyperplane $\sum_j x_j=0$.
+
+\begin{corollary}\label{c.multweights}
+Let $S\subset \mathbb Z_{\geq0}^s$ be finite and nonempty, and write $S^*:=S\setminus\{\mathbf0\}$. Suppose that either $|L_i|=1$ for every $i$, or that $s=1$. Suppose further that either every $(\L,\k)$ with $\k\in S^*$ is shifted, or every such pair is not shifted.
+Then there is an $R_S$ such that, for all $r\geq R_S$,
+\[
+\exmf(r,S)=
+\begin{cases}
+1 & \text{if $S^*=\varnothing$},\\[1ex]
+\displaystyle\sum_{\k\in S}\binom{r+1}{\k}
+& \text{if $S^*\neq\varnothing$ and every $(\L,\k)$ with $\k\in S^*$ is shifted},\\[2ex]
+\displaystyle\sum_{\k\in S}\L^\k\binom{r}{\k}
+& \text{if $S^*\neq\varnothing$ and every $(\L,\k)$ with $\k\in S^*$ is not shifted}.
+\end{cases}
+\]
+Moreover, if $S^*\neq\varnothing$, then any extremal matrix has only $r+1$ or $r$ nonzero rows, respectively.
+\end{corollary}
+
+\begin{proof}
+If $S^*=\varnothing$, the zero column is the only admissible vector, so the result is immediate. Otherwise, for every $\k\in S^*$ take the threshold supplied by Theorem \ref{t.main}; when some coordinates of $\k$ are zero, apply that theorem after deleting the corresponding inactive lists. Choose $R_S$ larger than all these thresholds and larger than $1+\max_{\k\in S}\Vert\k\Vert$. The zero weight, if present, contributes just the zero column.
+
+For the upper bound, decompose any collection of $(\L,S)$-vectors into its $(\L,\k)$-subcollections and apply Theorem \ref{t.main} to each nonzero $\k$. For the matching lower bound, take all the relevant vectors on one common support of size $r+1$ in the shifted case, or of size $r$ in the nonshifted case. In the shifted case all columns lie in the same hyperplane $\sum_jx_j=0$, so the rank is at most $r$; in the nonshifted case the rank is at most $r$ simply because there are only $r$ nonzero rows.
+
+Now let $M$ be extremal, and write $A_\k$ for the submatrix formed by the $(\L,\k)$-columns. Equality in the sum of the individual upper bounds implies that every $A_\k$ with $\k\in S^*$ is itself extremal. Hence Theorem \ref{t.main} gives a support $T_\k$ of size $r+1$ in the shifted case, or $r$ in the nonshifted case, and $A_\k$ consists of all admissible vectors on that support.
+
+For each $\k\in S^*$, the rank of $A_\k$ is $r$. To see this, note first that, because $|T_\k|>\Vert\k\Vert$, differences of admissible vectors obtained by moving a fixed active label between two coordinates span the sum-zero subspace on $T_\k$. In the shifted case this subspace has dimension $r$ and contains all columns. In the nonshifted singleton-list case, any column has nonzero coordinate sum and therefore completes that subspace to the full coordinate space; in the one-list case with more than one label, two vectors with the same support and different labels in one coordinate do the same.
+
+It follows that the supports $T_\k$ for $\k\in S^*$ are identical. Otherwise some vector from one $A_{\k'}$ would have a nonzero entry outside $T_\k$ and hence would not lie in the rank-$r$ span of $A_\k$, forcing $\rank(M)\geq r+1$. The zero column, if present, adds no support. Thus $M$ has exactly the asserted number of nonzero rows.
+\end{proof}
+
+One may hope to combine the shifted and not-shifted vectors together in $S$, but having exactly $r$ rows appears not to always be optimal in this case. Indeed, consider vectors of weight 1 or 4 over $\F_2$ (so $\L=(\{1\})$, $S=\{1,4\}$).
+One might hope that the $\binom{r}{4}+\binom{r}{1}$ possible $(\L,S)$-vectors in a matrix with exactly $r$ rows are optimal. For $r\geq5$, however, this is improved by taking the $\binom{r+1}{4}$ weight-$4$ vectors on $r+1$ rows: without any weight-$1$ vectors, all columns lie in the hyperplane $\sum x_j=0$, reducing their rank from $r+1$ to $r$.
+
+
+
+%\begin{proof}
+%The lower bound arises from the collection of all $\ls$-vectors with a given support of size $r+1$ (respectively, $r$) as before.
+%
+%Take any collection $\cC$ of $\ls$-vectors with rank $\leq r$ and write $\cC_\k$ for the set of $\lk$-vectors in $\cC$, for each $\k \in S$.
+%
+%If $|L_i|>1$ for some $i$, then $|\cC_\k| \leq \L^\k\binom{r}{\k}$ for every $\k \in S$ by Theorem \ref{t.main}, and the desired upper bound on $|\cC|$ follows. Furthermore, if equality holds, we know that $\cC_\k$ has support $r$ for every $\k \in S$, and furthermore these supports coincide for each $k$ (otherwise any $v \in \cC_{\k'}$ with support outside that of $\cC_\k$ for some $\k \neq \k'$ increases the rank of $\cC_\k$ from $r$ to $\geq r+1$ by Lemma \ref{l.arank}).
+%
+%If every $L_i=\{\ell_i\}$ \emph{and} $ \sum \ell_i k'_i = 0$ for every $\k' \in S$, then $|\cC| \leq \sum\limits_{\k' \in S} \binom{r+1}{\k'}$. Supports having size $r+1$ and coinciding then both follow in the equality case exactly as before.
+%
+%So we may assume that every $L_i=\{\ell_i\}$ but at least one $\k \in S$ has $ \sum \ell_i k_i \neq 0$. Certainly, $|\cC_{\k}| \leq \binom{r}{\k}$ whenever $\k \in S$ satisfies $\sum \ell_i k_i \neq 0$ as before. Here, we claim that in fact $\rank(\cC_{\k'}) \leq r-1$ for every $\k' \in S$ which \emph{does} satisfy $\sum \ell_i k'_i=0$. Indeed, if $\k \in S$ has $\sum \ell_i k_i \neq 0$, and $\v \in \cC_{\k}$ is chosen arbitrarily, then $r \geq \rank(\cC_{\k'} \cup \{ \v\} )= \rank (\cC_{\k'}) +1$, as $\v$ does not lie in the hyperplane $(1, 1, \dots, 1)^\perp$ (whereas $\cC_{\k'}$ does). It follows from Theorem \ref{t.main} that $|\cC_{\k'}|\leq \binom{r}{\k'}$ whenever $\sum \ell_i k'_i=0$ too, giving the upper bound, and the equality case follows.
+%\end{proof}
+
+
+\section{$k$ Zeros Proofs}\label{s.coweight}
+
+
+We now proceed with the proof of Theorem \ref{t.co}. First, we establish a standard counting function:
+
+
+\begin{lemma}
+Let $q$ be a prime power. For any sequence $u_1, u_2, \dots$ of \emph{nonzero} elements of $\F_q$ and any integer $n\geq0$, the number of vectors $x \in (\F_q^\times)^n$ orthogonal to $(u_1, \dots, u_n)$ is
+$a^{(0)}_n=\frac{1}{q}\big( (q-1)^n + (-1)^{n} (q-1) \big).$
+\end{lemma}
+
+\begin{proof}
+More generally, let $a^{(\beta)}_n:=|S_n^{\beta}|$, where $S_n^\beta :=\{x \in (\F_q^\times)^n: x_1u_1+\ \dots + x_nu_n=\beta\}$ . Since $x \mapsto \beta x$ is a bijection $S_n^{1}\rightarrow S_n^\beta$ for every $\beta \in \F_q^\times$, it follows $a^{(\beta)}_n = a^{(1)}_{n}$.
+Furthermore, $|S^\alpha_{n+1}| =\sum_{\beta \neq \alpha} |S^\beta_n|$ for any $\alpha \in \F_q$, since any vector in $\bigsqcup_{\beta \neq \alpha} S^\beta_n $ can be uniquely extended to a vector in $S^\alpha_{n+1}$, since $u_{n+1} \neq 0.$ Thus, we have the recursive relations for each $n \geq 0$:
+\begin{align*}
+a^{(0)}_{n+1} &= (q-1)a^{(1)}_{n},
+\\
+a^{(1)}_{n+1} &= (q-2)a^{(1)}_{n} + a^{(0)}_{n}.
+\end{align*}
+Since $a_0^{(\beta)} = \mathbf{1}_{\beta = 0}$, the results $a_n^{(0)} = \frac{1}{q}\big( (q-1)^n + (-1)^{n} (q-1) \big)$ and
+$a_n^{(1)}= \frac{1}{q}\big( (q-1)^n + (-1)^{n+1} \big)$ follow by a trivial induction (or may be derived directly using generating functions).
+\end{proof}
+
+For a fixed $r$, we use $X$ as shorthand for $\F_q^r$. Furthermore, for each integer $n$ with $0\leq n \leq r$, we denote by $X^{\geq n}$ and $X^{=n}$ the sets of vectors of weight $\geq n$ and exactly $n$, respectively. Immediately note that $|X^{=n}| = \binom{r}{n}(q-1)^{n}$ for every $n$.
+
+\begin{lemma}\label{l.spacecount}
+Let $q$ be a prime power, let $r,k\in\mathbb Z_{\geq0}$ with $0\leq k\leq r$, and put $X:=\F_q^r$. Suppose $\v \in X^{\geq 2}$ has $i \geq 2$ nonzero entries, and let $W$ be its orthogonal complement $W:=\v^\perp = \{\bx \in X: \bx \cdot \v = 0\}$.
+Then 
+ \begin{align*}
+ |X^{=r-k} \cap W| 
+ & = \frac{1}{q}
+ \left(
+\binom{r}{k} (q-1)^{r-k}+
+(-1)^{i}(q-1)^{r-i-k+1}
+\sum_{s=0}^k (1-q)^s \binom{i}{s} \binom{r-i}{k-s}
+  \right) \\
+ & \geq \frac{1}{q} \binom{r}{k}(q-1)^{r-k}\left( 1
+ -\frac{1}{(q-1)}
+ \right) \text{ for } r \geq 2(q-1)k.
+ \end{align*}
+\end{lemma}
+
+\begin{proof}
+WLOG, $\v=(v_1, \dots, v_i, 0, \dots, 0)$ where $v_1, \dots, v_i$ are all non-zero.
+
+For each $S \in \binom{[r]}{k},$ let
+\[
+W_S:= \{\bx \in X^{=r-k} \cap W: \{j\in [r] : x_j = 0\} = S \},
+\]
+so we may decompose $X^{=r-k}\cap W$ as $\bigcup_{s=0}^k
+\bigcup_{|S \cap [i]| = s} W_S$.
+
+We claim that, if $|S \cap [i]| = s$, then 
+\[
+|W_S| = \frac{1}{q} \left(
+(q-1)^{r-k} +(-1)^{i+s}(q-1)^{r-i-k+s+1}   
+\right).
+\]
+Since there are $\binom{i}{s} \binom{r-i}{k-s}$ such $S \in \binom{[r]}{k}$ with $|S \cap [i]|=s$, the above decomposition gives the exact formula. 
+
+To see the claim, the coordinates in $S$ must be zero and those in $[r]\setminus S$ must be nonzero. Since $v_j=0$ for $j\notin[i]$, the orthogonality condition reduces to
+\[
+\sum_{j\in[i]\setminus S}x_jv_j=0.
+\]
+Applying the previous lemma to the restriction of $\v$ to $[i]\setminus S$, which has length $i-s$, we see that there are
+\[
+\frac{1}{q}\big((q-1)^{i-s}+(-1)^{i-s}(q-1)\big)
+\]
+ways to choose the entries of $\bx$ in $[i]\setminus S$.
+Furthermore, there are $(q-1)^{|[r] \backslash (S \cup [i])|} = (q-1)^{r-k-i+s}$ ways to choose the entries of $\bx$ in $[r] \backslash (S \cup [i]),$ and so there are
+\[
+\frac{1}{q} \left(
+(q-1)^{r-k} +(-1)^{i+s}(q-1)^{r-i-k+s+1}   
+\right)
+\]
+such $\bx$ in total.
+
+We now prove the claimed lower bound. Set
+\[
+E:=\sum_{s=0}^k (-1)^s a_s,
+\qquad
+a_s:=\binom{i}{s}\binom{r-i}{k-s}(q-1)^s.
+\]
+Then the exact formula above may be rewritten as
+\[
+|X^{=r-k}\cap W|
+=
+\frac1q\left(
+\binom{r}{k}(q-1)^{r-k}
++
+(-1)^i (q-1)^{r-i-k+1}E
+\right).
+\]
+
+Whenever $a_s$ and $a_{s+1}$ are both positive,
+\[
+\frac{a_s}{a_{s+1}}
+=
+\frac{(s+1)(r-k-i+s+1)}{(i-s)(k-s)(q-1)},
+\]
+and this is increasing in $s$. The positive support of the sequence is an interval, so $\{a_s\}_{s=0}^k$ is unimodal.
+Let $t$ be such that $a_t=\max_{0\leq s\leq k} a_s$, and extend $a_s=0$ for
+$s\notin [0,k]$. Then
+\[
+E=
+(-1)^t\left(
+\sum_{j\ge0}(a_{t-2j}-a_{t-2j-1})
+-
+\sum_{j\ge0}(a_{t+2j+1}-a_{t+2j+2})
+\right).
+\]
+Because $\{a_s\}$ is nondecreasing up to $t$ and nonincreasing after $t$, all summands above are nonnegative. Moreover,
+\[
+\sum_{j\ge0}(a_{t-2j}-a_{t-2j-1})
+=
+a_t-(a_{t-1}-a_{t-2})-(a_{t-3}-a_{t-4})-\cdots \le a_t,
+\]
+and similarly
+\[
+\sum_{j\ge0}(a_{t+2j+1}-a_{t+2j+2})
+=
+a_{t+1}-(a_{t+2}-a_{t+3})-\cdots \le a_{t+1}\le a_t.
+\]
+Therefore $|E|\le a_t$.
+
+So it remains to show that $a_t\le \binom{r}{k}(q-1)^{i-2}$. For every index $s\le i-2$, Vandermonde's identity gives
+\[
+a_s
+=
+\binom{i}{s}\binom{r-i}{k-s}(q-1)^s
+\le
+\binom{r}{k}(q-1)^s
+\le
+\binom{r}{k}(q-1)^{i-2}.
+\]
+
+The only indices not covered by this estimate are $s=i-1$ and $s=i$. If $a_i\neq 0$, then $i\le k$, and
+\[
+\frac{\binom{r}{k}}{\binom{r-i}{k-i}}
+=
+\frac{\binom{r}{i}}{\binom{k}{i}}
+=
+\prod_{m=0}^{i-1}\frac{r-m}{k-m}
+\ge
+\left(\frac{r}{k}\right)^i.
+\]
+Hence $a_i\le \binom{r}{k}(q-1)^{i-2}$ whenever $r\ge (q-1)k$.
+
+If $a_{i-1}\neq 0$, then $i\le k+1$, and
+\[
+\frac{\binom{r}{k}}{i\binom{r-i}{k-i+1}}
+=
+\frac{r-i+1}{i(r-k)}
+\cdot
+\frac{\binom{r}{i-1}}{\binom{k}{i-1}}
+\ge
+\frac1i\left(\frac{r}{k}\right)^{i-1}.
+\]
+Thus, if $r\ge 2(q-1)k$, then
+\[
+\frac{\binom{r}{k}}{i\binom{r-i}{k-i+1}}
+\ge
+\frac{(2(q-1))^{i-1}}{i}
+\ge q-1,
+\]
+so again $a_{i-1}\le \binom{r}{k}(q-1)^{i-2}$.
+
+Therefore, for $r\ge 2(q-1)k$,
+\[
+|E|\le \binom{r}{k}(q-1)^{i-2}.
+\]
+Substituting this into the exact formula gives
+\begin{align*}
+|X^{=r-k}\cap W|
+&\ge
+\frac1q\left(
+\binom{r}{k}(q-1)^{r-k}
+-
+\binom{r}{k}(q-1)^{r-k-1}
+\right)\\
+&=
+\frac1q\binom{r}{k}(q-1)^{r-k}
+\left(1-\frac1{q-1}\right),
+\end{align*}
+as required.
+\end{proof}
+
+Our remaining tool is a standard observation in abstract linear algebra. For a vector space $V$ over $\F_q$, recall that the \emph{dual space} $V^*$ consists of all linear functions $V \rightarrow \F_q$, and has the same dimension as $V$ (when finite).
+
+\begin{lemma}
+Suppose $\dim(V)=r$, let $f_1, \dots, f_r \in V^*$, and write $V_j:=\ker(f_j)$ for each $j$. If $\bigcap_{j=1}^r V_j = \{0\}$, then $f_1, \dots, f_r$ are linearly independent.
+\end{lemma}
+
+\begin{proof}
+Define $T:V \rightarrow \F_q^r$ by
+\[
+T(v):=(f_1(v),\dots,f_r(v)).
+\]
+Then $\ker(T)=\bigcap_{j=1}^r V_j=\{0\}$, so $T$ is injective. Since $\dim(V)=r$, it follows that $T$ is an isomorphism. Hence, for each $j\in [r]$, there exists $v_j \in V$ with $T(v_j)=\e_j$.
+If $\sum_{j=1}^r c_j f_j =0$, then evaluating at $v_i$ gives
+\[
+0=\sum_{j=1}^r c_j f_j(v_i)=c_i
+\]
+for every $i\in [r]$. Therefore $f_1,\dots,f_r$ are linearly independent.
+\end{proof}
+
+We are now in a position to prove the nonzero case of Theorem \ref{t.co}. This time, the extremal matrices cannot have \emph{any} duplicate rows, nor scalings thereof.
+%, as these would increase the number of zeros in at least one column.
+
+\begin{theorem}\label{t.cononzero}
+Let $q$ be a prime power with $\F_q \neq \F_2$, and let $k\in\mathbb Z_{\geq1}$. Then
+\[
+\bexq(r,k)=\binom{r}{k}(q-1)^{r-k}
+\]
+for every integer $r\geq \max\{3q^2k,q^{1/2}k^{3/2}\}$. Furthermore, every extremal matrix has exactly $r$ rows and consists of all vectors in $\F_q^r$ having exactly $k$ zero entries.
+\end{theorem}
+
+\begin{proof}
+For $0\leq j\leq r$, write
+\[
+F_j(r):=\binom{r}{j}(q-1)^{r-j}.
+\]
+Taking all vectors in $\F_q^r$ with exactly $k$ zero entries gives the lower bound $\bexq(r,k)\geq F_k(r)$.
+
+Let $M$ be any matrix counted by $\bexq(r,k)$, let $Y$ be its set of columns, and put $d:=\rank(M)\leq r$. We may assume $Y$ is nonempty, since otherwise the desired upper bound is immediate. We first dispose of the case $d<r$. By Corollary \ref{c.idealbd} and the monotonicity obtained by appending nonzero coordinates,
+\[
+|Y|\leq\sum_{j=0}^k F_j(d)\leq\sum_{j=0}^k F_j(r-1).
+\]
+For $1\leq j\leq k$,
+\[
+\frac{F_{j-1}(r-1)}{F_j(r-1)}
+=\frac{j(q-1)}{r-j}\leq\frac18
+\]
+under the stated hypothesis on $r$. Consequently,
+\[
+|Y|\leq\frac87F_k(r-1)
+=\frac87\frac{r-k}{r(q-1)}F_k(r)
+< F_k(r),
+\]
+since $q\geq3$. Thus it remains to consider matrices of rank exactly $r$; in particular, every extremal matrix has rank $r$.
+
+Let $r'$ be the number of rows of $M$ and let $V:=\langle Y\rangle\leq\F_q^{r'}$, so $\dim V=r$. For each row index $j\in[r']$, let $f_j:V\to\F_q$ be the restriction of the $j$th coordinate functional, and put $V_j:=\ker(f_j)$. Call row $j$ \emph{trivial} if $f_j=0$, and \emph{nontrivial} otherwise. Thus a trivial row is an all-zero row, while for a nontrivial row $V_j$ is a hyperplane in $V$.
+
+Choose a set $I\subset[r']$ of $r$ linearly independent rows. Projection onto those coordinates is a linear isomorphism
+\[
+\Pi_I:V\longrightarrow X:=\F_q^I\simeq\F_q^r.
+\]
+For each nontrivial $j$, the image $\Pi_I(V_j)$ is a hyperplane of $X$. Let
+\[
+\mathcal F:=\{\Pi_I(V_j):j\text{ is nontrivial}\}
+\]
+be the resulting multiset of hyperplanes. In particular, $\mathcal F$ contains every coordinate hyperplane $\e_\ell^\perp$, $\ell\in I$, at least once.
+
+Let $t$ be the number of trivial rows and put $\kappa:=k-t$. If $Y$ is nonempty, then $0\leq\kappa\leq k$. Every $y\in Y$ lies in all $t$ trivial kernels and in exactly $\kappa$ members of $\mathcal F$, counting multiplicities. Hence every $x\in A:=\Pi_I(Y)$ lies in exactly $\kappa$ members of $\mathcal F$. Since the coordinate hyperplanes already record the zero coordinates of $x$, every $x\in A$ has at most $\kappa$ zeros; equivalently,
+\[
+A\subseteq X^{\geq r-\kappa}.
+\]
+
+Suppose first that $\mathcal F$ contains a hyperplane $W$ which is not a coordinate hyperplane. Write $W=\v^\perp$ for a vector $\v\in X$ of weight at least $2$. A vector in $X^{=r-\kappa}\cap W$ lies in its $\kappa$ coordinate hyperplanes and also in $W$, while a vector with more than $\kappa$ zeros lies in more than $\kappa$ coordinate hyperplanes. Therefore
+\[
+A\subseteq\bigl(X^{=r-\kappa}\setminus W\bigr)
+\cup X^{\geq r-\kappa+1}.
+\]
+With the convention $F_{-1}(r)=0$, the hypothesis $r\geq2q\kappa$ gives
+\[
+|X^{\geq r-\kappa+1}|
+=\sum_{j=0}^{\kappa-1}F_j(r)
+\leq2F_{\kappa-1}(r).
+\]
+Indeed, consecutive terms satisfy $F_{j-1}(r)/F_j(r)\leq1/2$ throughout this range. Lemma \ref{l.spacecount} now yields
+\begin{align*}
+|Y|=|A|
+&\leq F_\kappa(r)
+-\frac1qF_\kappa(r)\left(1-\frac1{q-1}\right)
++2F_{\kappa-1}(r)\\
+&<F_\kappa(r).
+\end{align*}
+For the last inequality, when $\kappa\geq1$ we use
+\[
+\frac{2F_{\kappa-1}(r)}{F_\kappa(r)}
+=\frac{2\kappa(q-1)}{r-\kappa}
+\leq\frac{2(q-1)}{3q^2-1}
+<\frac{q-2}{q(q-1)},
+\]
+and when $\kappa=0$ the tail term is empty. Moreover, $F_\kappa(r)\leq F_k(r)$, since
+\[
+\frac{F_{j+1}(r)}{F_j(r)}
+=\frac{r-j}{(j+1)(q-1)}>1
+\qquad(0\leq j<k)
+\]
+whenever $r\geq qk$. Thus a noncoordinate hyperplane forces $|Y|<F_k(r)$.
+
+We may therefore assume that every member of $\mathcal F$ is a coordinate hyperplane. Let $m_\ell\geq1$ be the multiplicity of $\e_\ell^\perp$ in $\mathcal F$. For $x\in X$, write $Z_x:=\{\ell:x_\ell=0\}$ and
+\[
+w(x):=\sum_{\ell\in Z_x}m_\ell.
+\]
+Then $A$ is contained in the level set $w(x)=\kappa$. Order $X$ by
+\[
+x\prec y\quad\Longleftrightarrow\quad Z_x\supsetneq Z_y.
+\]
+Along this order $w$ strictly decreases, so each level set of $w$, and in particular $A$, is an antichain.
+
+This poset satisfies the usual LYM inequality. To see it directly, choose a uniformly random ordering of the coordinates and independent uniformly random nonzero values for them, and expose the coordinates one at a time. The resulting maximal chain contains a uniformly random element of $X^{=i}$ at each weight $i$. Hence, for every antichain $B\subseteq X$,
+\[
+\sum_{i=0}^r\frac{|B\cap X^{=i}|}{|X^{=i}|}\leq1.
+\]
+Applying this to $A$, and using $A\subseteq X^{\geq r-\kappa}$, gives
+\[
+1\geq\sum_{i=r-\kappa}^r
+\frac{|A\cap X^{=i}|}{|X^{=i}|}
+\geq\frac{|A|}{F_\kappa(r)}.
+\]
+Here we used $F_\kappa(r)>F_{\kappa-1}(r)>\cdots>F_0(r)$, which follows from $r\geq q\kappa$. Therefore
+\[
+|Y|=|A|\leq F_\kappa(r)\leq F_k(r),
+\]
+proving the upper bound.
+
+Finally, suppose equality holds. The preceding strict inequality rules out any noncoordinate member of $\mathcal F$. Since the sequence $F_0(r),\dots,F_k(r)$ is strictly increasing, equality also forces $\kappa=k$, so there are no trivial rows. Equality in the LYM estimate forces $A$ to lie entirely in $X^{=r-k}$; since $|A|=F_k(r)=|X^{=r-k}|$, we have
+\[
+A=X^{=r-k}.
+\]
+For every $k$-subset $Z\subseteq[r]$, choose $x\in A$ with $Z_x=Z$. Then
+\[
+\sum_{\ell\in Z}m_\ell=w(x)=k.
+\]
+As every $m_\ell\geq1$ and every coordinate belongs to some $k$-subset, it follows that $m_\ell=1$ for all $\ell$. Thus $\mathcal F$ has exactly $r$ members. There are no trivial rows, so $r'=r$; the projection $\Pi_I$ uses all rows, and $Y$ is precisely the set of all vectors in $\F_q^r$ with exactly $k$ zeros. This proves the uniqueness assertion.
+\end{proof}
+
+\section{Concluding Remarks and Further Questions}\label{s.conc}
+
+%These results, though satisfying, still leave much to be explored, and we point out some of the most natural questions following from our work here.
+
+In light of Theorems \ref{t.mainspecial} and \ref{t.co}, one may naively hope that $\bexq(r,k) = \exq(r,r-k)$ for some reasonable values of $r,k$ and $q$, but this is very far from being true, so there is a limit to how small we can make $R_{k,q}$ and $\bar{R}_{k,q}$. Indeed, $\bexq(r,k)$ is an increasing function of $k$ (for fixed $r$ and $q$), since adding a row of zeros does not increase the rank of a matrix. Likewise, appending to every column a constant row whose value lies in $L_i$ increases $k_i$ by one without increasing the $a$-rank, so $\exem(r,\k)$ is coordinatewise increasing in $\k$.
+
+Even more strikingly, $\exq(r,k) = \bexq(r,k)=0$ for negative $k$, whereas for $r\geq1$ both quantities can be positive when $k>r$. In fact,
+\[
+\exq(r,(q-1)q^{r-1})= \bexq(r,q^{r-1}) = q^r-1.
+\]
+This is the most possible for any positive weight or co-weight. Indeed, an $r$-dimensional $\F_q$-vector space has only $q^r$ elements in total. The zero vector is excluded by any positive weight; if it has a prescribed positive co-weight, then it is the only vector with that co-weight.
+
+The matrix $M$ attaining the above is a repeated simplex (dual Hamming) code with an additional zero coordinate \cite{hamming1950error}, as noted in the concluding section of Ahlswede, Aydinian and Khachatrian \cite{ahlswede2003maximum} (and, up to repetitions, characterized by Bonisoli \cite{bonisoli1984every}).
+Explicitly, we list all $q^r$ vectors $\F_q^r=\{\v_1, \dots, \v_{q^r}\}$
+as the \emph{rows} of a matrix $A$,
+then let the columns of $M$ consist of all nonzero vectors in the column space of $A=(\bu_1 | \dots | \bu_r)$,
+so $\rank(M) =r$.
+Now, the $i$-th entry of a column $\sum \l_j \bu_j$ of $M$ is zero if and only if $\v_i$ is in the hyperplane $\{\sum_j \l_j x_j = 0\}$. This is true for exactly $q^{r-1}$ such vectors $\v_i \in \F_q^r$, and hence every column of $M$ has weight $(q-1)q^{r-1}$.
+
+So, we know these theorems cannot be extended arbitrarily. But we can still ask about the threshold functions:
+
+\begin{question}
+How small can $R_{k,q}$ and $\bar{R}_{k,q}$ be made in Theorems \ref{t.mainspecial} and \ref{t.co}?
+\end{question}
+
+Theorem \ref{t.co} was established directly, obtaining the result for $\bar{R}_{k,q} = O_q(k^{3/2})$. In sharp contrast, the proof of Theorem \ref{t.mainspecial} uses a stabilization argument and yields only a very large recursive bound; one explicit crude estimate is recorded in Remark \ref{r.bound}.
+
+Now, $\bar{R}_{k,q}$ cannot be made independent of $q$. If $r+1<qk$, then
+\[
+\binom{r}{k}(q-1)^{r-k}
+<\binom{r}{k-1}(q-1)^{r-k+1},
+\]
+so our usual example is beaten by a matrix consisting of all co-weight-$(k-1)$ vectors of length $r$, followed by an all-zero row. When $r+1=qk$, the two constructions have the same size, so uniqueness already fails. Perhaps it is still true that $\bexq(r,k) = \binom{r}{k'}(q-1)^{r-k'}$ for some $k'<k$, using matrices with many all-zero rows. For the weight problem, it remains plausible that, for example, $\ex_2(2k,k) = \binom{2k}{k}$ for every odd $k$, and even that $R_{k,q}$ can be made independent of $q$.
+%Indeed, we could not establish an inductive base case following the proof of Theorem \ref{t.even}, and even the inductive step would require $r \geq qk$.
+
+Furthermore, we wonder whether Theorem \ref{t.co} can be generalized in a similar fashion to Theorem \ref{t.main}. 
+This leads to questions that lie strictly between the original two, the simplest instance of which is the following:
+\begin{question}
+Does every rank-$r$ matrix over $\F_4$ have $\leq \binom{r}{k} \cdot 2^r$ columns with exactly $k$ entries either 0 or 1 (for all $r$ sufficiently large)?
+\end{question}
+
+
+
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+% BONUS: AS ANY TRIVIAL SPACE GIVES A ROW OF ALL ZEROS, IT LOWERS THE
+% OVERALL BOUND REPLACING K WITH K-1 WHICH CAN BE DEALT WITH VIA INDUCTION!
+% THAT MAY SIMPLIFY THE ARGUMENT A LITTLE AFTER ALL.
+%
+%
+%
+%DONT SAY BLOWUP TWICE
+%
+%
+%
+%
+%
+% WHY DOESNT THE SECOND PROOF WORK FOR F2?? POINT OUT WHERE IT BREAKS DOWN
+%
+%
+% CAN THE LYM INEQUALITY CASE NOT BE EMBEDDED INTO THE ENUMERATIVE COUNT?
+%
+%
+%
+%
+%
+%
+%
+%
+%
+
+
+
+\section{Acknowledgements}
+
+We would like to thank Boris Bukh for helpful discussions and for suggestions significantly improving a previous draft of the paper, and Imre Leader for informing us of the relevance of 
+\cite{ahlswede2003maximum}.
+We are also indebted to an anonymous referee for their very careful reading and finding of a number of mistakes in an earlier version of the paper.
+
+\bibliographystyle{abbrv}
+\bibliography{ExtremalMatroidsReferences}
+
+
+\end{document}
+
