@@ -1,0 +1,44 @@
+\begin{lemma}[Exact-profile slice decomposition]
+Let every column of a finite family
+\(\mathcal C\subseteq F^{[n+1]}\) have exact profile
+\((\mathcal L,\mathbf k)\), and fix a row \(p\).  Then the zero slice and
+all label slices form a disjoint partition, so
+\[
+ |\mathcal C|
+ =|\mathcal C_{p=0}|
+  +\sum_{i\in[s]}\sum_{a\in L_i}|\mathcal C_{p=a}|.
+\]
+After deleting row \(p\), every column of the zero slice still has
+profile \(\mathbf k\).  If \(k_i>0\) and \(a\in L_i\), every column of
+the deleted \(a\)-slice has profile \(\mathbf k-\mathbf e_i\).
+\end{lemma}
+\begin{proof}
+Fix \(x\in\mathcal C\).  The final clause of the exact-profile
+definition \(\noderef{IsProfile}\) says that \(x_p\) is either zero or
+belongs to some \(L_i\).  These alternatives are unique: zero belongs to
+no \(L_i\), and distinct label sets are disjoint, by
+\(\noderef{LabelFamily}\).  Within a fixed \(L_i\), the value \(x_p\)
+itself specifies a unique label \(a\).  Thus the subsets defined in
+\(\noderef{CoordinateSlice}\), namely the zero slice and the slices
+indexed by pairs \((i,a)\) with \(a\in L_i\), are pairwise disjoint and
+have union \(\mathcal C\).  Adding their finite cardinalities gives the
+displayed identity.
+
+Now take a column \(y\) in the deletion of the zero slice.  By
+\(\noderef{DeleteCoordinate}\), there is an \(x\in\mathcal C\) with
+\(x_p=0\) whose remaining coordinates form \(y\).  For each \(i\), the
+coordinates of \(x\) carrying labels from \(L_i\) do not include \(p\).
+Deletion therefore leaves their cardinality equal to \(k_i\).  Every
+remaining coordinate of \(y\) is still zero or lies in one of the label
+sets.  Hence \(y\) has exact profile \(\mathbf k\).
+
+Finally let \(a\in L_i\), assume \(k_i>0\), and take \(y\) in the
+deletion of the \(a\)-slice.  Choose its preimage \(x\) in that slice.
+The deleted coordinate \(p\) belongs to the \(L_i\)-coordinate set of
+\(x\).  Its removal decreases that set's cardinality from \(k_i\) to
+\(k_i-1\), while every \(L_j\)-coordinate set for \(j\ne i\) is
+unchanged; disjointness of the label sets is used here again.  These are
+exactly the coordinates of \(\mathbf k-\mathbf e_i\) defined in
+\(\noderef{ProfileDecrement}\).  The residual zero-or-label condition is
+also inherited by deletion, so \(y\) has the asserted profile.
+\end{proof}

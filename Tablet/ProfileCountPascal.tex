@@ -1,0 +1,55 @@
+\begin{lemma}[Guarded profile Pascal recurrence]
+For every label family \(\mathcal L=(L_i)_{i\in[s]}\), profile
+\(\mathbf k\), and \(n\geq0\), the guarded exact-profile counts satisfy
+\[
+ \mathcal L^{\mathbf k}\binom{n+1}{\mathbf k}
+ =
+ \mathcal L^{\mathbf k}\binom n{\mathbf k}
+ +\sum_{\substack{i\in[s]\\k_i>0}}
+   |L_i|\,\mathcal L^{\mathbf k-\mathbf e_i}
+       \binom n{\mathbf k-\mathbf e_i}.
+\]
+This identity remains valid when \(\sum_i k_i>n+1\), with the guarded
+multinomial convention.
+\end{lemma}
+\begin{proof}
+Count all exact-profile vectors on \([n+1]\), distinguishing one
+coordinate \(p\).  Apply \(\noderef{ProfileSliceDecomposition}\) to the
+full family.  Its zero slice and its slices indexed by
+\((i,a)\), \(a\in L_i\), form a disjoint partition.
+
+Deletion at \(p\) is a bijection from the zero slice to the set of all
+exact-profile \(\mathbf k\) vectors on \([n]\).  Injectivity and
+cardinality preservation are supplied by
+\(\noderef{FixedCoordinateSliceDeletion}\).  For surjectivity, take any
+profile-\(\mathbf k\) vector on \([n]\) and insert a zero in position
+\(p\).  Since zero belongs to no label set by
+\(\noderef{LabelFamily}\), the inserted vector still has profile
+\(\mathbf k\), and it lies in the zero slice.
+
+Fix \(i\) with \(k_i>0\) and \(a\in L_i\).  Similarly, deletion is a
+bijection from the \(a\)-slice to all vectors on \([n]\) having profile
+\(\mathbf k-\mathbf e_i\).  The forward profile assertion is the label
+case of \(\noderef{ProfileSliceDecomposition}\).  Conversely, insert
+\(a\) at \(p\) into any vector with the decremented profile.  This adds
+one \(L_i\)-coordinate and, because the label sets are pairwise disjoint,
+does not alter any other profile coordinate.  The result has profile
+\(\mathbf k\) and belongs to the \(a\)-slice.  The decrement used here is
+exactly \(\noderef{ProfileDecrement}\).
+
+If \(k_i=0\), every slice with \(a\in L_i\) is empty, since a vector of
+profile \(\mathbf k\) has no \(L_i\)-coordinate.  Thus only indices with
+\(k_i>0\) contribute.  For each active \(i\), all \(|L_i|\) label slices
+have the same cardinality, namely the number of vectors with profile
+\(\mathbf k-\mathbf e_i\) on \(n\) coordinates.
+
+Now use \(\noderef{ExactProfileCount}\) on the full family, the zero
+slice after deletion, and every active label slice after deletion.
+Substitution into the disjoint-partition identity gives precisely the
+displayed recurrence, with the products interpreted through
+\(\noderef{LabelProduct}\) and the guarded coefficients through
+\(\noderef{ProfileMultinomial}\).  If the total profile weight exceeds
+\(n+1\), the left family is empty.  The zero-slice family is also empty,
+and after one decrement the total still exceeds \(n\), so every summand
+is empty as well.  Hence the same identity covers the overfull case.
+\end{proof}

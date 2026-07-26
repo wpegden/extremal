@@ -4,8 +4,11 @@
 
 | Name | Kind | Title | Status |
 |------|------|-------|--------|
+| AdjoinColumn | definition | - | closed |
 | AffineProfileExtremal | definition | - | closed |
 | AffineRank | definition | - | closed |
+| AffineRankPivot | proof | Affine pivot | open |
+| AffineRankSandwich | proof | Linear--affine rank sandwich | open |
 | AttainableCardinalities | definition | - | closed |
 | CIdealBound | proof | The three ideal bounds | open |
 | CKZero | proof | The co-weight-zero extremal number and its rigidity | open |
@@ -18,6 +21,8 @@
 | CoordinateCountProjection | proof | Weight and co-weight under restriction | open |
 | CoordinateHyperplaneBound | proof | Coordinate hyperplanes: bound and equality rigidity | open |
 | CoordinateRestriction | proof | Injective coordinate restriction | open |
+| CoordinateSlice | definition | - | closed |
+| DeleteCoordinate | definition | - | closed |
 | DistinctColumns | proof | Distinct-column semantics | closed |
 | DownSetProfileEquality | proof | Down-set profile ideal bound | open |
 | DualKernelIndependence | proof | Common kernel and dual independence | open |
@@ -27,6 +32,9 @@
 | ExactWeightCount | proof | Exact weight count | open |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
 | FamilyRow | definition | - | closed |
+| FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | open |
+| FullProfileConstruction | proof | Full-profile lower constructions | open |
+| FullProfileFamily | definition | - | closed |
 | HyperplaneAltTerm | definition | - | closed |
 | HyperplaneAlternatingShape | proof | Shape of the hyperplane alternating sequence | open |
 | HyperplaneAlternatingTermBound | proof | Uniform bound for the alternating summands | open |
@@ -43,10 +51,14 @@
 | NonzeroDotProductCount | proof | Nonzero dot-product count | open |
 | ProfileBox | definition | - | closed |
 | ProfileBoxSum | definition | - | closed |
+| ProfileCountPascal | proof | Guarded profile Pascal recurrence | open |
 | ProfileCountSum | definition | - | closed |
+| ProfileDecrement | definition | - | closed |
 | ProfileExtremal | definition | - | closed |
 | ProfileMultinomial | definition | - | closed |
 | ProfileProjection | proof | Profiles under coordinate restriction | open |
+| ProfileSliceDecomposition | proof | Exact-profile slice decomposition | open |
+| ProfileSliceRankBound | proof | One-step rank bound for a slice | open |
 | RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | open |
 | RowHyperplaneEncoding | definition | - | closed |
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | open |
@@ -62,4 +74,4 @@
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 29/57 closed
+**Summary:** 34/69 closed

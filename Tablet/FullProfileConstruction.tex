@@ -1,0 +1,74 @@
+\begin{lemma}[Full-profile lower constructions]
+Let \(F\) be a finite field and let
+\(\mathcal V_n(\mathcal L,\mathbf k)\) be the full exact-profile family
+on \(n\) rows.  Its cardinality is
+\[
+ |\mathcal V_n(\mathcal L,\mathbf k)|
+   =\binom n{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+If \(n>0\) and every \(L_i\) is a singleton, then
+\[
+ \operatorname{arank}(\mathcal V_n(\mathcal L,\mathbf k))\leq n.
+\]
+If \(s=1\) and the unique label set has more than one element, then
+\[
+ \operatorname{arank}(\mathcal V_n(\mathcal L,\mathbf k))\leq n+1.
+\]
+Moreover, if \(0<\sum_i k_i\leq n\), then every one of the \(n\) rows is
+a support row of \(\mathcal V_n(\mathcal L,\mathbf k)\).
+\end{lemma}
+\begin{proof}
+The columns in \(\noderef{FullProfileFamily}\) are exactly the vectors
+counted by \(\noderef{ExactProfileCount}\).  Since \(F\) and the
+coordinate set are finite, the filtered finite set and the corresponding
+finite set in that counting lemma have the same cardinality.  The latter
+lemma, with the notation of \(\noderef{ProfileMultinomial}\) and
+\(\noderef{LabelProduct}\), gives the first displayed equality.
+
+Suppose now that \(n>0\) and every \(L_i\) has cardinality one.
+Nonemptiness in \(\noderef{LabelFamily}\) gives a unique element
+\(\ell_i\in L_i\) for each \(i\).  Put
+\[
+ c=\sum_{i\in[s]} k_i\ell_i\in F,
+\]
+where each natural number is viewed in \(F\).  If \(x\) has exact
+profile \((\mathcal L,\mathbf k)\), then exactly \(k_i\) coordinates of
+\(x\) equal \(\ell_i\), and all remaining coordinates are zero.
+Therefore
+\[
+ \sum_{j\in[n]}x_j=c.
+\]
+Every augmented column \((1,x)\) of the full family thus lies in the
+kernel of the linear functional
+\[
+ \Phi:F\times F^{[n]}\longrightarrow F,\qquad
+ \Phi(t,x)=\sum_jx_j-ct.
+\]
+This functional is nonzero: because \(n>0\), evaluating it on
+\((0,e_j)\) at any coordinate \(j\) gives \(1\).  Its kernel is
+therefore a codimension-one subspace of the \((n+1)\)-dimensional
+augmented space, hence has dimension \(n\).  The augmented span has
+dimension at most \(n\), which is the asserted bound by
+\(\noderef{AffineRank}\).
+
+Finally suppose \(s=1\) and the label set has more than one element.
+No special linear equation is required: all augmented columns lie in
+\(F\times F^{[n]}\), whose dimension is \(n+1\).  Their span has
+dimension at most that ambient dimension, and
+\(\noderef{AffineRank}\) again identifies this dimension with the
+affine rank.  This proves the second rank bound.
+
+It remains to verify the support assertion.  Suppose
+\(0<m:=\sum_i k_i\leq n\), and fix any row \(j\).  Some \(k_i\) is
+positive.  Choose a label \(a\in L_i\), possible by
+\(\noderef{LabelFamily}\), put \(a\) in row \(j\), and distribute the
+remaining \(m-1\) required nonzero coordinates among \(m-1\) of the
+other \(n-1\) rows.  This is possible because \(m\leq n\).  Partition
+those chosen rows into parts of sizes \(k_i-1\) for the selected index
+and \(k_h\) for every \(h\ne i\), and choose an arbitrary label from the
+corresponding nonempty \(L_h\) on each part.  Put zero on all remaining
+rows.  The result satisfies \(\noderef{IsProfile}\), belongs to the full
+family, and is nonzero in row \(j\).  Thus every row belongs to
+\(\noderef{SupportRows}\).  Since there are only \(n\) rows, the support
+has cardinality exactly \(n\), completing the proof.
+\end{proof}

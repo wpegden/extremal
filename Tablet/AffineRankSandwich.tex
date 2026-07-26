@@ -1,0 +1,38 @@
+\begin{lemma}[Linear--affine rank sandwich]
+For every finite vector family \(\mathcal C\) over a field,
+\[
+ \operatorname{rank}(\mathcal C)
+ \leq \operatorname{arank}(\mathcal C)
+ \leq \operatorname{rank}(\mathcal C)+1.
+\]
+\end{lemma}
+\begin{proof}
+Let \(U=\langle\mathcal C\rangle\) in the original coordinate space and
+let
+\[
+ A=\langle(1,x):x\in\mathcal C\rangle
+\]
+in the augmented space.  These dimensions are respectively the linear
+rank from \(\noderef{LinearRank}\) and the affine rank from
+\(\noderef{AffineRank}\).
+
+Projection onto the original coordinates maps every generator
+\((1,x)\) of \(A\) to \(x\).  Its restriction \(A\to U\) is therefore
+surjective: its image is a subspace of \(U\) containing every column of
+\(\mathcal C\), hence contains their span \(U\).  A surjective linear map
+cannot increase dimension, so \(\dim U\leq\dim A\).
+
+For the reverse inequality, every augmented generator decomposes as
+\[
+ (1,x)=(1,0)+(0,x).
+\]
+Consequently
+\[
+ A\subseteq F(1,0)+(\{0\}\times U).
+\]
+The first summand has dimension at most one, and the second is linearly
+isomorphic to \(U\).  The dimension of their sum is at most the sum of
+their dimensions, giving
+\(\dim A\leq1+\dim U\).  The two inequalities are the claimed
+sandwich.
+\end{proof}

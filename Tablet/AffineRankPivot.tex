@@ -1,0 +1,31 @@
+\begin{lemma}[Affine pivot]
+Let \(\mathcal C\) be a finite family of columns indexed by \([n+1]\).
+Suppose that every \(x\in\mathcal C\) has \(x_p=a\), while a further
+column \(v\) has \(v_p=b\), where \(a\ne b\).  Then
+\[
+ \operatorname{arank}(\mathcal C\cup\{v\})
+   =\operatorname{arank}(\mathcal C)+1.
+\]
+\end{lemma}
+\begin{proof}
+Use the augmented-column definition in \(\noderef{AffineRank}\).  Put
+\[
+ A=\langle(1,x):x\in\mathcal C\rangle.
+\]
+Every generator \((1,x)\) of \(A\) satisfies the linear equation
+\[
+ z_p=a t
+\]
+in augmented coordinates \((t,z)\).  Hence every vector of \(A\)
+satisfies this equation.  The augmented new column \((1,v)\) does not:
+its two sides are \(b\) and \(a\), which differ by hypothesis.
+Therefore \((1,v)\notin A\).
+
+The span obtained after adjoining \(v\), in the sense of
+\(\noderef{AdjoinColumn}\), is \(A+F(1,v)\).  Because
+\((1,v)\notin A\), this sum is direct over a one-dimensional complement.
+Its dimension is consequently \(\dim A+1\).  Translating both dimensions
+back through \(\noderef{AffineRank}\) proves the formula.  This is the
+vector-family form of the row pivot in Lemma \(l.\mathrm{arank}\) of the
+paper.
+\end{proof}

@@ -1,0 +1,44 @@
+\begin{lemma}[Deleting a fixed coordinate]
+Let \(\mathcal C\) be a finite family of columns indexed by \([n+1]\),
+fix \(p\in[n+1]\), and fix a field element \(a\).  Deleting coordinate
+\(p\) from the slice \(\mathcal C_{p=a}\) preserves both its cardinality
+and its augmented affine rank:
+\[
+ |\,\mathcal C_{p=a}\setminus p\,|=|\mathcal C_{p=a}|,
+ \qquad
+ \operatorname{arank}(\mathcal C_{p=a}\setminus p)
+   =\operatorname{arank}(\mathcal C_{p=a}).
+\]
+\end{lemma}
+\begin{proof}
+By \(\noderef{CoordinateSlice}\), every column in
+\(\mathcal C_{p=a}\) has \(p\)-th entry \(a\).  Suppose two such columns
+have the same deletion.  They agree at every coordinate other than
+\(p\), by the definition of \(\noderef{DeleteCoordinate}\), and they
+both equal \(a\) at \(p\).  They are therefore equal.  Thus deletion is
+injective on this slice, and taking its finite image preserves
+cardinality.
+
+For the rank assertion, write \(E=F\times F^{[n]}\) and
+\(\widetilde E=F\times F^{[n+1]}\).  Define a linear map
+\[
+ T:E\longrightarrow\widetilde E
+\]
+by inserting \(a t\) in coordinate \(p\) of the vector component of
+\((t,y)\), while leaving its leading coordinate \(t\) unchanged.
+Define \(S:\widetilde E\to E\) by deleting coordinate \(p\) from the
+vector component.  If \(x\in\mathcal C_{p=a}\), then
+\[
+ T(1,x\setminus p)=(1,x),
+ \qquad S(1,x)=(1,x\setminus p).
+\]
+The first equality uses \(x_p=a=a\cdot1\).
+
+It follows that \(T\) maps the span of the deleted augmented columns
+onto the span of the original augmented columns, and \(S\) maps the
+latter span onto the former.  Moreover, the displayed identities on
+generators show that the two restricted maps are inverse to each other.
+The two spans are therefore linearly isomorphic and have the same
+dimension.  By \(\noderef{AffineRank}\), those dimensions are exactly
+the two affine ranks in the statement.
+\end{proof}

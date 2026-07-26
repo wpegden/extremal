@@ -1,0 +1,32 @@
+\begin{lemma}[One-step rank bound for a slice]
+Let \(\mathcal C\subseteq F^{[n+1]}\), fix a row \(p\), and let
+\(a\ne b\).  If the \(b\)-slice is nonempty, then
+\[
+ \operatorname{arank}(\mathcal C_{p=a}\setminus p)+1
+ \leq \operatorname{arank}(\mathcal C).
+\]
+In particular, if \(\operatorname{arank}(\mathcal C)\leq R\), then the
+deleted \(a\)-slice has affine rank at most \(R-1\) whenever a different
+nonempty slice exists.
+\end{lemma}
+\begin{proof}
+Choose \(v\in\mathcal C_{p=b}\), which is possible by the nonemptiness
+hypothesis and the definition of \(\noderef{CoordinateSlice}\).  Every
+column of \(\mathcal C_{p=a}\) has \(p\)-th coordinate \(a\), whereas
+\(v_p=b\ne a\).  Applying \(\noderef{AffineRankPivot}\) gives
+\[
+ \operatorname{arank}(\mathcal C_{p=a}\cup\{v\})
+ =\operatorname{arank}(\mathcal C_{p=a})+1.
+\]
+The adjoined family is contained in \(\mathcal C\).  Inclusion of
+generating sets gives inclusion of their augmented spans, so its affine
+rank is at most \(\operatorname{arank}(\mathcal C)\).  Finally,
+\(\noderef{FixedCoordinateSliceDeletion}\) identifies
+\(\operatorname{arank}(\mathcal C_{p=a})\) with the affine rank of its
+row-\(p\) deletion.  Combining the equality and the span inclusion proves
+the displayed inequality.
+
+If the full affine rank is at most \(R\), the displayed inequality says
+\(d+1\leq R\), where \(d\) is the deleted-slice rank.  Natural-number
+arithmetic then gives \(d\leq R-1\), which is the stated consequence.
+\end{proof}
