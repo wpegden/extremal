@@ -52,6 +52,7 @@
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | open |
 | SupportRows | definition | - | closed |
 | SupportRowsCharacterization | proof | Nonzero-row semantics | closed |
+| TCo | proof | The eventual co-weight theorem | closed |
 | TCoNonzero | proof | The positive co-weight theorem | open |
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
@@ -61,4 +62,4 @@
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 28/56 closed
+**Summary:** 29/57 closed

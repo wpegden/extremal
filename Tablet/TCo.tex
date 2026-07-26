@@ -1,0 +1,50 @@
+\begin{theorem}[The eventual co-weight theorem]
+Let \(F\) be a finite field of order \(q\ne2\).  For every natural
+number \(k\), there is a natural number \(\overline R_{k,q}\) such that,
+for every \(r\geq\overline R_{k,q}\),
+\[
+ \overline{\operatorname{ex}}_F(r,\{k\})
+ =F_k^{(q)}(r)
+ =\binom rk(q-1)^{r-k}.
+\]
+\end{theorem}
+\begin{proof}
+Fix \(k\).  We distinguish the two possible cases.
+
+Suppose first that \(k=0\), and take \(\overline R_{0,q}=0\).  For every
+natural number \(r\), the numerical conclusion of
+\(\noderef{CKZero}\) gives
+\[
+ \overline{\operatorname{ex}}_F(r,\{0\})=(q-1)^r.
+\]
+By the definition in \(\noderef{CoWeightLayerSize}\),
+\[
+ F_0^{(q)}(r)=\binom r0(q-1)^{r-0}=(q-1)^r.
+\]
+Thus the required equality holds for every \(r\geq0\).
+
+Now suppose that \(k>0\), so \(k\geq1\), and set
+\[
+ \overline R_{k,q}
+ :=\max\{3q^2k,qk^3\}.
+\]
+Let \(r\geq\overline R_{k,q}\).  The first term in the maximum gives
+\[
+ 3q^2k\leq r. \tag{1}
+\]
+The second gives \(qk^3\leq r\).  A finite field has positive order, and
+\(k\geq1\), so \(qk^3>0\); consequently \(r>0\).  Hence
+\(r\leq r^2\), and therefore
+\[
+ qk^3\leq r\leq r^2. \tag{2}
+\]
+The hypotheses \(q\ne2\), \(k\geq1\), (1), and (2) are precisely the
+hypotheses of \(\noderef{TCoNonzero}\).  Its numerical conclusion yields
+\[
+ \overline{\operatorname{ex}}_F(r,\{k\})
+ =F_k^{(q)}(r).
+\]
+Using \(\noderef{CoWeightLayerSize}\) to expand the right-hand side gives
+\(F_k^{(q)}(r)=\binom rk(q-1)^{r-k}\), as required.  The two cases cover
+every natural number \(k\), completing the proof.
+\end{proof}
