@@ -1,0 +1,80 @@
+\begin{corollary}[The co-weight-zero extremal number and its rigidity]
+Let \(F\) be a finite field of order \(q\), and let \(r\geq0\).  Then
+\[
+ \overline{\operatorname{ex}}_F(r,\{0\})=(q-1)^r.
+\]
+Furthermore, let \(\mathcal C\subseteq F^{[n]}\) be the distinct column
+set of a matrix with no zero entries, linear rank exactly \(r\), and
+exactly \((q-1)^r\) columns.  There are distinct original row indices
+\(f(1),\ldots,f(r)\) such that their family rows
+\(u_{f(1)},\ldots,u_{f(r)}\) are linearly independent and every original
+row \(u_i\) is a scalar multiple of one of them.
+\end{corollary}
+\begin{proof}
+First apply \(\noderef{CoWeightIdealEquality}\) with \(k=0\).  A natural
+number is at most \(0\) exactly when it equals \(0\), and the sum in that
+lemma has only its \(i=0\) term.  Since
+\(\binom r0=1\) and \(r-0=r\), it gives
+\[
+ \overline{\operatorname{ex}}_F(r,\{0\})=(q-1)^r.
+\]
+
+Now let \(\mathcal C\) satisfy the structural hypotheses.  Apply
+\(\noderef{CoWeightZeroProjectionSaturation}\).  It gives distinct
+indices \(f(1),\ldots,f(r)\), linearly independent selected family rows,
+coefficients
+\[
+ u_i=\sum_{j=1}^r\lambda_j u_{f(j)}
+ \tag{1}
+\]
+for every original row \(i\), and the equality
+\[
+ \{(x_{f(1)},\ldots,x_{f(r)}):x\in\mathcal C\}
+   =(F^\times)^r.
+ \tag{2}
+\]
+It remains to show that the coefficient vector in (1) has at most one
+nonzero entry.  We handle the exceptional cases explicitly.
+
+If \(r=0\), then (1) says that every family row is the zero function,
+because the sum is empty.  On the other hand, the column count is
+\((q-1)^0=1\), so there is a column, and the no-zero-entry hypothesis
+says that every existing family row is nonzero on that column.  Hence
+there are no row indices at all.  The assertion that every original row
+is a multiple of a selected row is therefore vacuous.
+
+Suppose next that \(r>0\) and \(q=2\).  There is only one nonzero field
+element, and the column count is \((q-1)^r=1\).  Thus the unique column
+has every entry equal to \(1\).  It cannot be the zero vector because
+its span has the positive dimension \(r\); hence at least one row
+exists.  The span of one nonzero column has dimension \(1\), so \(r=1\).
+There is one selected row, and (1), which is now a one-term sum, makes
+every row a scalar multiple of it.
+
+We may therefore assume \(q\geq3\).  When \(r=1\), equation (1) is again
+a one-term sum, so the conclusion is immediate.  Assume finally that
+\(r\geq2\), and fix an original row \(u_i\) and coefficients
+\(\lambda_1,\ldots,\lambda_r\) as in (1).  For any
+\(v\in(F^\times)^r\), saturation (2) supplies a column \(x\) whose
+selected entries are \(v\).  Evaluating (1) at that column gives
+\[
+ u_i(x)=\sum_{j=1}^r\lambda_jv_j.
+\]
+The left side is nonzero by the no-zero-entry hypothesis.  Hence the
+functional with coefficient vector \(\lambda\) is nonzero on every
+point of \((F^\times)^r\), and
+\(\noderef{SparseTorusFunctional}\) shows that at most one
+\(\lambda_j\) is nonzero.
+
+The support cannot be empty.  Indeed, \((q-1)^r>0\), so
+\(\mathcal C\) contains a column; if all coefficients vanished, (1)
+would make \(u_i\) zero on that column, contradicting the no-zero-entry
+hypothesis.  Thus there is a unique \(j\) with \(\lambda_j\ne0\), and
+(1) reduces to
+\[
+ u_i=\lambda_j u_{f(j)}.
+\]
+This holds for every original row \(i\).  Together with the injectivity
+of \(f\) and the already established linear independence of the selected
+rows, it proves the structural conclusion.
+\end{proof}

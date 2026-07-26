@@ -1,0 +1,76 @@
+\begin{lemma}[Saturation at equality in the co-weight-zero projection]
+Let \(F\) be a finite field of order \(q\), and let
+\(\mathcal C\subseteq F^{[n]}\) have rank \(r\), have no zero entry, and
+have exactly \((q-1)^r\) distinct columns.  There are distinct row indices
+\(f(1),\ldots,f(r)\) with the following properties:
+\[
+ u_{f(1)},\ldots,u_{f(r)}
+ \quad\hbox{are linearly independent},
+\]
+every row \(u_i\) has an expression
+\[
+ u_i=\sum_{j=1}^r\lambda_j u_{f(j)}
+ \quad\text{for some }(\lambda_1,\ldots,\lambda_r)\in F^r,
+\]
+and the selected-coordinate projection is saturated:
+\[
+ \{(x_{f(1)},\ldots,x_{f(r)}):x\in\mathcal C\}
+   =(F^\times)^r.
+\]
+Here each \(u_i\) is the function on the column set defined in
+\(\noderef{FamilyRow}\).
+\end{lemma}
+\begin{proof}
+Put \(W=\langle\mathcal C\rangle\).  By \(\noderef{LinearRank}\), the
+hypothesis says that \(\dim_F W=r\).  Apply
+\(\noderef{CoordinateRestriction}\) and use this equality to obtain an
+injection \(f:[r]\hookrightarrow[n]\) for which
+\[
+ \rho:W\longrightarrow F^r,\qquad
+ \rho(w)=(w_{f(1)},\ldots,w_{f(r)})
+\]
+is injective.  Both its source and target have dimension \(r\), so
+\(\rho\) is an isomorphism.
+
+We first verify the two assertions about rows.  Suppose
+\(\sum_j a_j u_{f(j)}=0\) as a function on \(\mathcal C\).  The linear
+functional
+\[
+ \phi_a:F^r\longrightarrow F,\qquad
+ \phi_a(v)=\sum_j a_jv_j
+\]
+then vanishes on \(\rho(\mathcal C)\).  Since \(\mathcal C\) spans \(W\),
+\(\phi_a\circ\rho\) vanishes on all of \(W\).  Surjectivity of \(\rho\)
+implies that \(\phi_a\) vanishes on \(F^r\).  Evaluating it at the
+standard basis vectors gives \(a_j=0\) for every \(j\).  Thus the selected
+rows, interpreted via \(\noderef{FamilyRow}\), are linearly independent.
+
+For any original row index \(i\), coordinate evaluation
+\(e_i:W\to F\), \(e_i(w)=w_i\), is a linear functional.  Transport
+\(e_i\) across the isomorphism \(\rho\).  Every linear functional on
+\(F^r\) is a unique linear combination of its coordinate functionals, so
+there are coefficients \(\lambda_j\) such that
+\[
+ e_i(w)=\sum_j\lambda_j w_{f(j)}
+ \qquad(w\in W).
+\]
+Taking \(w\) successively to be each column \(x\in\mathcal C\) gives the
+claimed equality \(u_i=\sum_j\lambda_j u_{f(j)}\).
+
+It remains to prove saturation.  Because every matrix entry is nonzero,
+the restriction of every \(x\in\mathcal C\) lies in \((F^\times)^r\).
+The map
+\[
+ \pi:\mathcal C\longrightarrow(F^\times)^r,\qquad
+ x\longmapsto(x_{f(1)},\ldots,x_{f(r)})
+\]
+is injective: if two columns have the same image, their difference lies
+in \(W\), is killed by \(\rho\), and is therefore zero.  Its domain has
+cardinality \((q-1)^r\) by hypothesis.  By
+\(\noderef{CoWeight}\), its codomain is precisely the co-weight-zero
+layer of \(F^r\).  Therefore \(\noderef{ExactCoWeightCount}\) with
+co-weight \(0\) says that its codomain has cardinality
+\(\binom r0(q-1)^{r-0}=(q-1)^r\).  An injection between these two finite
+sets of the same cardinality is a bijection.  Hence \(\pi\) is
+surjective, which is precisely the asserted saturation.
+\end{proof}

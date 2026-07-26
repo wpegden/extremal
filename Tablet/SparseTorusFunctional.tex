@@ -1,0 +1,43 @@
+\begin{lemma}[A functional nonvanishing on the torus is one-sparse]
+Let \(F\) be a finite field of order \(q\geq3\), and let
+\(\lambda=(\lambda_1,\ldots,\lambda_r)\in F^r\).  If
+\[
+ \sum_{i=1}^r\lambda_i v_i\ne0
+ \qquad\text{for every }v\in(F^\times)^r,
+\]
+then at most one coefficient \(\lambda_i\) is nonzero.
+\end{lemma}
+\begin{proof}
+Suppose instead that two coefficients are nonzero.  Choose distinct
+indices \(j,j'\) with \(\lambda_j\ne0\) and \(\lambda_{j'}\ne0\).
+For \(\alpha,\beta\in F\), let \(v(\alpha,\beta)\) have \(j\)-th
+coordinate \(\alpha\), \(j'\)-th coordinate \(\beta\), and every other
+coordinate equal to \(1\).
+
+Fix any \(\beta\in F^\times\).  As \(\alpha\) ranges over
+\(F^\times\), all vectors \(v(\alpha,\beta)\) lie in
+\((F^\times)^r\), so all \(q-1\) values
+\[
+ d_\beta(\alpha):=
+ \sum_i\lambda_i v(\alpha,\beta)_i
+\]
+are nonzero.  They are pairwise distinct: for
+\(\alpha\ne\alpha'\), their difference is
+\(\lambda_j(\alpha-\alpha')\ne0\).  Consequently these \(q-1\) values
+exhaust \(F^\times\).
+
+The affine map \(\alpha\mapsto d_\beta(\alpha)\) is injective on all of
+\(F\), again because its coefficient \(\lambda_j\) is nonzero.  Hence
+\(d_\beta(0)\) differs from the \(q-1\) already listed values.  Those
+values exhaust all nonzero elements, so \(d_\beta(0)=0\).
+
+Apply this conclusion first with \(\beta=1\).  Since \(q\geq3\), there
+is also a \(\beta\in F^\times\) with \(\beta\ne1\), and the same
+conclusion applies to it.  Subtracting the two equations gives
+\[
+ 0=d_1(0)-d_\beta(0)=(1-\beta)\lambda_{j'}.
+\]
+Both factors on the right are nonzero, a contradiction.  Thus two
+nonzero coefficients cannot exist, and the coefficient support has size
+at most one.
+\end{proof}
