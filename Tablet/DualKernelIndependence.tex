@@ -1,0 +1,27 @@
+\begin{lemma}[Common kernel and dual independence]
+Let \(V\) be an \(r\)-dimensional vector space over a field \(F\), and
+let \(f_1,\ldots,f_r\in V^*\).  If
+\[
+ \bigcap_{j=1}^r\ker f_j=\{0\},
+\]
+then \(f_1,\ldots,f_r\) are linearly independent.
+\end{lemma}
+\begin{proof}
+Define the linear map
+\[
+T:V\longrightarrow F^r,\qquad
+T(v)=(f_1(v),\ldots,f_r(v)).
+\]
+The common-kernel hypothesis says exactly that \(\ker T=\{0\}\), so
+\(T\) is injective.  Its domain and codomain both have dimension \(r\);
+rank--nullity therefore makes \(T\) surjective as well.
+
+For each \(i\), choose \(v_i\in V\) with \(T(v_i)=e_i\).  If
+\(\sum_jc_jf_j=0\) as a functional on \(V\), evaluation at \(v_i\)
+gives
+\[
+0=\sum_jc_jf_j(v_i)=c_i.
+\]
+Every coefficient is zero, which is precisely linear independence of
+the family \((f_j)_{j\in[r]}\).
+\end{proof}

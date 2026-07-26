@@ -1,0 +1,35 @@
+\begin{lemma}[Alternating sum of a unimodal sequence]
+Let \(a_0,\ldots,a_k\) be nonnegative integers.  Suppose that for some
+\(t\in[0,k]\) the sequence is nondecreasing through \(a_t\) and
+nonincreasing thereafter.  Then
+\[
+ \left|\sum_{s=0}^k(-1)^sa_s\right|\leq a_t.
+\]
+\end{lemma}
+\begin{proof}
+Extend \(a_s\) by zero outside \([0,k]\).  Group terms in pairs on the
+two sides of the peak:
+\[
+\sum_s(-1)^sa_s
+=(-1)^t\left[
+ \sum_{j\geq0}(a_{t-2j}-a_{t-2j-1})
+ -
+ \sum_{j\geq0}(a_{t+2j+1}-a_{t+2j+2})
+\right].                                                     \tag{1}
+\]
+Only finitely many terms are nonzero.  Monotonicity up to \(t\) makes
+each difference in the first sum nonnegative, and monotonicity after
+\(t\) makes each difference in the second sum nonnegative.
+
+Writing the first sum from its initial term outward gives
+\[
+ a_t-(a_{t-1}-a_{t-2})-(a_{t-3}-a_{t-4})-\cdots\leq a_t.
+\]
+Similarly the second sum is
+\[
+ a_{t+1}-(a_{t+2}-a_{t+3})-\cdots\leq a_{t+1}\leq a_t.
+\]
+Thus the bracket in (1) is the difference of two numbers in
+\([0,a_t]\), so its absolute value is at most \(a_t\).  Multiplication
+by the sign \((-1)^t\) does not change absolute value.
+\end{proof}

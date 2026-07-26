@@ -1,0 +1,62 @@
+\begin{lemma}[A noncoordinate hyperplane forces a strict deficit]
+Let \(F\) be a finite field of order \(q\ne2\), let \(k\geq1\), and let
+\(r\geq3q^2k\).  Suppose a finite vector family \(\mathcal C\) has a
+row-hyperplane encoding with parameters \(r,k\), and that one of its
+normals has at least two nonzero coordinates.  Then
+\[
+|\mathcal C|<F_k^{(q)}(r).
+\]
+\end{lemma}
+\begin{proof}
+Use the notation of \(\noderef{RowHyperplaneEncoding}\).  Let
+\[
+t=|\{i:a_i=0\}|,\qquad \kappa=k-t.
+\]
+The encoding gives \(0\leq\kappa\leq k\).  Let \(A\subseteq F^r\) be
+the projection of the column set onto the selected rows.  Projection is
+injective, so \(|A|=|\mathcal C|\).  Every projected column lies in
+exactly \(\kappa\) of the nontrivial hyperplanes \(a_i^\perp\), counted
+with row multiplicity.  Since the selected normals are the standard
+basis vectors, the coordinate hyperplanes already record every zero
+coordinate.  Therefore every \(x\in A\) has at most \(\kappa\) zero
+coordinates.
+
+Choose a normal \(v=a_i\) of support size at least two and put
+\(W=v^\perp\).  A vector with exactly \(\kappa\) zero coordinates that
+also lies in \(W\) lies in at least \(\kappa+1\) encoded hyperplanes,
+whereas a vector with more than \(\kappa\) zeros already lies in too many
+coordinate hyperplanes.  Hence
+\[
+A\subseteq
+\bigl(\{x:\operatorname{cowt}(x)=\kappa\}\setminus W\bigr)
+\cup\{x:\operatorname{cowt}(x)<\kappa\}.       \tag{1}
+\]
+
+The size assumption implies \(r\geq2(q-1)\kappa\).  Thus
+\(\noderef{HyperplaneCoWeightLowerBound}\) gives, for
+\[
+N=|\{x:\operatorname{cowt}(x)=\kappa,\ x\in W\}|,
+\]
+the cleared inequality
+\[
+q(q-1)N\geq(q-2)F_\kappa^{(q)}(r).            \tag{2}
+\]
+The lower-tail estimate in \(\noderef{CoWeightLayerEstimates}\) bounds the
+lower co-weight tail in (1) by \(2F_{\kappa-1}^{(q)}(r)\) when
+\(\kappa>0\), and by \(0\) when \(\kappa=0\).  In the positive case its
+final estimate says
+\[
+q(q-1)\,2F_{\kappa-1}^{(q)}(r)
+<(q-2)F_\kappa^{(q)}(r)\leq q(q-1)N.
+\]
+Thus the added tail is strictly smaller than the part of the main layer
+deleted by \(W\).  When \(\kappa=0\), the tail is empty, while (2) has a
+positive right side because \(q\geq3\) and \(F_0^{(q)}(r)>0\), so again
+\(N>0\).  Taking cardinalities in (1) yields
+\[
+|A|<F_\kappa^{(q)}(r).
+\]
+Finally, the monotonicity estimate in
+\(\noderef{CoWeightLayerEstimates}\) gives
+\(F_\kappa^{(q)}(r)\leq F_k^{(q)}(r)\), proving the strict deficit.
+\end{proof}

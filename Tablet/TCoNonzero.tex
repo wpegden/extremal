@@ -1,0 +1,72 @@
+\begin{theorem}[The positive co-weight theorem]
+Let \(F\) be a finite field of order \(q\ne2\), let \(k\geq1\), and
+suppose
+\[
+ 3q^2k\leq r,\qquad qk^3\leq r^2.
+\]
+Then
+\[
+\overline{\operatorname{ex}}_F(r,\{k\})
+=\binom rk(q-1)^{r-k}=F_k^{(q)}(r).
+\]
+Furthermore, if a finite vector family \(\mathcal C\), with arbitrary
+original row count, has every column of co-weight \(k\), has linear rank
+at most \(r\), and has exactly \(F_k^{(q)}(r)\) columns, then its row
+count is \(r\) and
+\[
+x\in\mathcal C\quad\Longleftrightarrow\quad
+\operatorname{cowt}(x)=k
+\]
+for every vector on its original rows.
+\end{theorem}
+\begin{proof}
+Let \(F_k^{(q)}(r)\) have the meaning fixed in
+\(\noderef{CoWeightLayerSize}\).  Take all vectors in \(F^r\) with
+co-weight \(k\).  Their number is \(F_k^{(q)}(r)\) by
+\(\noderef{ExactCoWeightCount}\), and their span has dimension at most
+the ambient dimension \(r\).  This family is therefore admissible in
+the definition \(\noderef{CoWeightExtremal}\), giving the lower bound
+\[
+\overline{\operatorname{ex}}_F(r,\{k\})\geq F_k^{(q)}(r).      \tag{1}
+\]
+The first size hypothesis implies \(k\leq r\), so this layer is nonempty.
+
+For the upper bound, let \(\mathcal C\) be any admissible family in the
+sense of \(\noderef{CoWeightExtremal}\), with co-weight understood as in
+\(\noderef{CoWeight}\) and rank as in \(\noderef{LinearRank}\).  If it
+is empty, its size is strictly below the positive right side.  Otherwise
+put \(d=\operatorname{rank}(\mathcal C)\leq r\).  If \(d<r\), then
+\(\noderef{RankDeficientCoWeightDeficit}\) gives
+\[
+|\mathcal C|<F_k^{(q)}(r).                    \tag{2}
+\]
+Suppose \(d=r\).  By
+\(\noderef{ExistsRowHyperplaneEncoding}\), the family has a
+row-hyperplane encoding \(E\).  If some normal of \(E\) has support size
+at least two, \(\noderef{NoncoordinateHyperplaneDeficit}\) again gives
+(2).  Otherwise every normal is zero or has singleton support, and
+\(\noderef{CoordinateHyperplaneBound}\) gives
+\[
+|\mathcal C|\leq F_k^{(q)}(r).                \tag{3}
+\]
+Thus every attainable cardinality is bounded by \(F_k^{(q)}(r)\).
+Together with the attaining construction in (1), the natural supremum
+in \(\noderef{CoWeightExtremal}\) is exactly that value.
+
+It remains to prove rigidity.  Let \(\mathcal C\) satisfy the three
+equality-family hypotheses in the statement.  Its column set is nonempty
+because \(F_k^{(q)}(r)>0\).  The strict rank-deficient bound
+\(\noderef{RankDeficientCoWeightDeficit}\) rules out
+\(\operatorname{rank}(\mathcal C)<r\); combined with rank at most \(r\),
+this gives rank exactly \(r\).  Choose an encoding using
+\(\noderef{ExistsRowHyperplaneEncoding}\).  Its having a normal of
+support at least two would contradict equality by
+\(\noderef{NoncoordinateHyperplaneDeficit}\).  Hence all its nonzero
+normals have singleton support.  The equality clause of
+\(\noderef{CoordinateHyperplaneBound}\) now yields both
+\(\mathcal C.\operatorname{rowCount}=r\) and the asserted equivalence
+between column membership and co-weight \(k\).  The second threshold
+\(qk^3\leq r^2\) is retained exactly as in the paper's theorem; the
+estimates above establish the conclusion under the stated pair of
+hypotheses.
+\end{proof}

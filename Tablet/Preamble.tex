@@ -8,11 +8,21 @@ range only over the displayed finite indexing set.
 
 \begin{proposition}
 We use the following standard finite-dimensional and finite-set facts.  A
-finite-dimensional subspace of \(F^n\) has a basis; Gaussian elimination on
-a basis matrix selects as many pivot coordinates as the dimension, and
-restriction to those coordinates is injective on the subspace.  An injection
-of finite sets gives the corresponding cardinality inequality.  The product
-rule and multinomial rule count assignments to disjoint labelled classes.
-Finally, a nonempty bounded set of natural numbers has a largest element,
-equal to its natural supremum.
+finite-dimensional vector space has a basis and has the same dimension as
+its dual.  An injection of finite sets gives the corresponding cardinality
+inequality.  The product rule and multinomial rule count assignments to
+disjoint labelled classes.  A nonempty bounded set of natural numbers has a
+largest element, equal to its natural supremum.
+\end{proposition}
+
+\begin{proposition}
+We use the Boolean Lubell--Yamamoto--Meshalkin inequality available in
+Mathlib.  If \(\mathcal A\) is an antichain of subsets of a finite
+\(r\)-element set, then
+\[
+ \sum_{j=0}^{r}
+ \frac{|\{A\in\mathcal A:|A|=j\}|}{\binom rj}\leq1.
+\]
+Equivalently, a uniformly random maximal chain has expected intersection
+with \(\mathcal A\) at most one.
 \end{proposition}

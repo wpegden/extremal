@@ -1,0 +1,58 @@
+\begin{lemma}[Exact co-weight layer count in a hyperplane]
+Let \(F\) be a finite field of order \(q\), let \(0\leq k\leq r\), and
+let \(v\in F^r\) have support size \(i\).  Put
+\[
+ W=v^\perp=\{x\in F^r:v\mathbin{\cdot}x=0\}.
+\]
+Then the following integer identity holds:
+\[
+ q\,|\{x\in W:\operatorname{cowt}(x)=k\}|
+ =F_k^{(q)}(r)+E(q,r,k,i),                    \tag{1}
+\]
+where \(E\) is the guarded correction of
+\(\noderef{HyperplaneCorrection}\).  Explicitly,
+\[
+E(q,r,k,i)=
+\sum_{\substack{0\leq s\leq k\\i+k\leq r+1+s}}
+(-1)^{i+s}(q-1)^{r+1+s-i-k}
+\binom is\binom{r-i}{k-s}.
+\]
+\end{lemma}
+\begin{proof}
+By \(\noderef{CoWeight}\), co-weight is the cardinality of the zero set.
+Partition the co-weight-\(k\) vectors by their zero set
+\(S\subseteq[r]\), where \(|S|=k\).  Write
+\(s=|S\cap\operatorname{supp}(v)|\) and \(t=i-s\).  On the \(t\)
+surviving support coordinates of \(v\), every coefficient and every
+coordinate of \(x\) is nonzero, and the orthogonality equation is a
+nonzero-coefficient dot-product equation with right side zero.  By
+\(\noderef{NonzeroDotProductCount}\), the number \(A_t^0\) of choices
+on those coordinates satisfies
+\[
+qA_t^0=(q-1)^t+(-1)^t(q-1).                  \tag{2}
+\]
+The remaining \(r-k-t\) nonzero coordinates lie outside the support of
+\(v\), so they may be chosen freely in \((q-1)^{r-k-t}\) ways.
+Multiplying (2) by this factor gives
+\[
+q\,N_S=(q-1)^{r-k}
+ +(-1)^{i+s}(q-1)^{r+1+s-i-k}.               \tag{3}
+\]
+Whenever a zero set with this value of \(s\) exists, \(t\leq r-k\), so
+the exponent in (3) is nonnegative.  This is precisely the guard
+\(i+k\leq r+1+s\) in
+\(\noderef{HyperplaneCorrection}\); when the guard fails, at least one
+of the corresponding binomial coefficients is zero.
+
+There are
+\(\binom is\binom{r-i}{k-s}\) zero sets \(S\) with intersection size
+\(s\).  Summing the first term of (3) over all \(\binom rk\) zero sets
+gives
+\[
+\binom rk(q-1)^{r-k}=F_k^{(q)}(r)
+\]
+by \(\noderef{CoWeightLayerSize}\).  Summing the second terms gives
+exactly the guarded correction \(E(q,r,k,i)\).  This proves (1), and
+the argument also covers \(t=0\), where the unique empty assignment is
+counted by (2).
+\end{proof}

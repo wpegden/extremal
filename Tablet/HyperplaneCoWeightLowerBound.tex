@@ -1,0 +1,64 @@
+\begin{lemma}[The \(l.\mathrm{spacecount}\) lower bound]
+Let \(F\) be a finite field of order \(q\), let \(0\leq k\leq r\), and
+let \(v\in F^r\) have \(i\geq2\) nonzero entries.  If
+\(r\geq2(q-1)k\), then
+\[
+ q(q-1)\,
+ |\{x\in v^\perp:\operatorname{cowt}(x)=k\}|
+ \geq(q-2)F_k^{(q)}(r).                       \tag{1}
+\]
+This is the paper's lower bound with its positive denominator cleared.
+\end{lemma}
+\begin{proof}
+Use \(\noderef{CoWeightLayerSize}\) for the notation
+\(F_k^{(q)}(r)\).  Set
+\[
+ a_s=\binom is\binom{r-i}{k-s}(q-1)^s,\qquad
+ d=\max\{0,i+k-r-1\}.
+\]
+If \(a_s\ne0\), then \(s\geq i+k-r\), so \(s\geq d\).  Consequently
+every \(a_s\) is divisible by \((q-1)^d\); put
+\[
+b_s=a_s/(q-1)^d.
+\]
+Division by this fixed positive factor preserves all comparisons.
+Thus \(\noderef{HyperplaneAlternatingShape}\) makes \(b_s\) unimodal,
+and \(\noderef{UnimodalAlternatingSumBound}\) gives
+\[
+\left|\sum_{s=0}^k(-1)^sb_s\right|\leq\max_s b_s.              \tag{2}
+\]
+The hypotheses \(i\geq2\) and \(r\geq2(q-1)k\) allow
+\(\noderef{HyperplaneAlternatingTermBound}\) to be applied to every
+summand, and hence
+\[
+\max_s b_s\leq\binom rk(q-1)^{i-2-d}.         \tag{3}
+\]
+The exponent is nonnegative: if \(k=0\), then \(d=0\), while if
+\(k>0\), the size hypothesis gives \(r\geq2k\) and hence
+\(d\leq i-2\).
+
+Let \(E=E(q,r,k,i)\) be the guarded correction in
+\(\noderef{ExactHyperplaneCoWeightCount}\).  If \(d=0\), its common
+nonnegative power is \((q-1)^{r+1-i-k}\); (2)--(3) therefore give
+\[
+(q-1)|E|\leq\binom rk(q-1)^{r-k}=F_k^{(q)}(r).
+\]
+If \(d>0\), then \(d=i+k-r-1\); cancellation of the factor
+\((q-1)^d\) from the \(a_s\)'s shows that \(E\), up to the harmless
+sign \((-1)^i\), is exactly the alternating sum in (2).  Now
+\(i-2-d=r-k-1\), so the same displayed inequality follows from (3).
+Thus it holds in all cases, without a negative exponent.
+
+Finally, the exact identity says \(qN=F_k^{(q)}(r)+E\).  Multiplying by
+\(q-1>0\) and using the last bound gives
+\[
+\begin{aligned}
+q(q-1)N
+&\geq(q-1)F_k^{(q)}(r)-F_k^{(q)}(r)\\
+&=(q-2)F_k^{(q)}(r).
+\end{aligned}
+\]
+For \(q=2\), the right side is zero and the same cleared inequality is
+immediate; for \(q>2\), the calculation above is exactly the asserted
+positive lower bound.
+\end{proof}

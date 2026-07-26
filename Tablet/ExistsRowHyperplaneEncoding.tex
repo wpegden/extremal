@@ -1,0 +1,46 @@
+\begin{lemma}[Encoding arbitrary original rows by hyperplanes]
+Let \(F\) be a finite field, and let
+\(\mathcal C\subseteq F^{[n]}\) be a nonempty finite set of distinct
+columns of linear rank \(r\), every one of co-weight \(k\).  Then
+\(\mathcal C\) admits a row-hyperplane encoding in the sense of
+\(\noderef{RowHyperplaneEncoding}\).
+\end{lemma}
+\begin{proof}
+Let \(V=\langle\mathcal C\rangle\leq F^n\), so
+\(\dim V=r\) by \(\noderef{LinearRank}\).  Apply
+\(\noderef{CoordinateRestriction}\) to choose distinct coordinates
+\(f(1),\ldots,f(r)\) for which
+\[
+T:V\longrightarrow F^r,\qquad T(x)=(x_{f(1)},\ldots,x_{f(r)})
+\]
+is injective.  Since both spaces have dimension \(r\), \(T\) is an
+isomorphism.  Equivalently, the restricted selected coordinate
+functionals have common kernel zero; their linear independence also
+follows directly from \(\noderef{DualKernelIndependence}\).
+
+For each original row \(i\), restrict the \(i\)-th coordinate functional
+to \(V\) and transport it across \(T^{-1}\).  Every functional on \(F^r\)
+has a unique coefficient vector \(a_i\), so
+\[
+x_i=\sum_{j=1}^r(a_i)_j x_{f(j)}              \tag{1}
+\]
+for every \(x\in V\).  For a selected row \(i=f(\ell)\), uniqueness in
+(1) gives \(a_i=e_\ell\).  The map \(T\) is injective on \(V\), hence
+also on the column subset, establishing the encoding's projection
+condition.
+
+The normal \(a_i\) is zero exactly when the \(i\)-th coordinate
+functional vanishes on all of \(V\), equivalently when row \(i\) is
+trivial on every column.  Let \(t\) count these rows.  Nonemptiness
+provides a column \(x\); all \(t\) trivial rows are zero in \(x\), while
+\(\operatorname{cowt}(x)=k\), so \(t\leq k\).
+
+For an arbitrary column \(x\), equation (1) says that its \(i\)-th entry
+is zero exactly when either \(a_i=0\), or \(a_i\ne0\) and the projected
+point \(T(x)\) lies in \(a_i^\perp\).  These alternatives are disjoint,
+and there are exactly \(k\) zero entries.  Counting them gives
+\[
+t+|\{i:a_i\ne0,\ a_i\mathbin{\cdot}T(x)=0\}|=k,
+\]
+which supplies the final encoding property.
+\end{proof}

@@ -1,0 +1,54 @@
+\begin{lemma}[Nonzero dot-product count]
+Let \(F\) be a finite field of order \(q\), let \(n\geq0\), and let
+\(u_1,\ldots,u_n\in F^\times\).  For \(\beta\in F\), let
+\[
+ A_n^\beta
+ =|\{x\in(F^\times)^n:\textstyle\sum_{j=1}^n u_jx_j=\beta\}|.
+\]
+Then the following integer identities hold:
+\[
+ qA_n^0=(q-1)^n+(-1)^n(q-1)
+\]
+and, for every \(\beta\ne0\),
+\[
+ qA_n^\beta=(q-1)^n+(-1)^{n+1}.
+\]
+\end{lemma}
+\begin{proof}
+Multiplication by a nonzero scalar carries the solution set for right-hand
+side \(1\) bijectively to the solution set for any prescribed nonzero
+right-hand side.  Thus all \(A_n^\beta\) with \(\beta\ne0\) have one
+common value, denoted \(A_n^1\).
+
+Fix \(\alpha\in F\).  A solution \(x\in(F^\times)^n\) with partial sum
+\(\beta\) extends uniquely to a solution with total sum \(\alpha\) exactly
+when \(\beta\ne\alpha\): the last coordinate must be
+\((\alpha-\beta)u_{n+1}^{-1}\), which is nonzero precisely in that case.
+Partitioning by \(\beta\) therefore gives
+\[
+ A_{n+1}^0=(q-1)A_n^1,\qquad
+ A_{n+1}^1=A_n^0+(q-2)A_n^1.                 \tag{1}
+\]
+For \(n=0\), the empty vector has sum \(0\), so \(A_0^0=1\) and
+\(A_0^1=0\).  The displayed formulas give \(q\) and \(0\), respectively,
+after multiplication by \(q\), and hence hold in the base case.
+
+Assume both formulas at \(n\).  Multiplying the first recurrence in (1)
+by \(q\) gives
+\[
+ qA_{n+1}^0
+ =(q-1)\big((q-1)^n+(-1)^{n+1}\big)
+ =(q-1)^{n+1}+(-1)^{n+1}(q-1).
+\]
+For the second recurrence, the induction hypotheses give
+\[
+\begin{aligned}
+qA_{n+1}^1
+&=(q-1)^n+(-1)^n(q-1)\\
+&\quad +(q-2)\big((q-1)^n+(-1)^{n+1}\big)\\
+&=(q-1)^{n+1}+(-1)^{n+2}.
+\end{aligned}
+\]
+This completes the induction and proves both integer identities, including
+the boundary case \(n=0\).
+\end{proof}

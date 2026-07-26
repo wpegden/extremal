@@ -1,0 +1,55 @@
+\begin{lemma}[Shape of the hyperplane alternating sequence]
+Let \(q\geq2\), \(i\leq r\), and \(k\geq0\), and put
+\[
+ a_s=\binom is\binom{r-i}{k-s}(q-1)^s
+ \qquad(0\leq s\leq k).
+\]
+The positive support of \((a_s)_{s=0}^k\) is an interval.  Whenever
+\(a_s,a_{s+1}>0\),
+\[
+ a_s(i-s)(k-s)(q-1)
+ =
+ a_{s+1}(s+1)(r-k-i+s+1).                    \tag{1}
+\]
+Moreover, there is \(t\in[0,k]\) such that \(a_s\) is nondecreasing for
+\(s<t\) and nonincreasing for \(s\geq t\); in particular the sequence is
+unimodal.
+\end{lemma}
+\begin{proof}
+By \(\noderef{HyperplaneAltTerm}\), \(a_s>0\) exactly when all three
+factors are positive.  Since \(q-1>0\), this is equivalent to
+\[
+ 0\leq s\leq i,\qquad 0\leq k-s\leq r-i.
+\]
+Thus the positive indices are precisely
+\[
+ \max\{0,k-(r-i)\}\leq s\leq\min\{i,k\},
+\]
+an interval.  This proves the first assertion, including the possibility
+of empty support.
+
+At consecutive positive indices, the factorial identities for binomial
+coefficients give
+\[
+ \frac{\binom is}{\binom i{s+1}}=\frac{s+1}{i-s},
+ \qquad
+ \frac{\binom{r-i}{k-s}}{\binom{r-i}{k-s-1}}
+ =\frac{r-k-i+s+1}{k-s}.
+\]
+Multiplying these equalities and accounting for the additional factor
+\(q-1\) in \(a_{s+1}\) gives (1), without division.
+
+On the positive interval, the ratio
+\[
+ \frac{a_s}{a_{s+1}}
+ =\frac{(s+1)(r-k-i+s+1)}
+        {(i-s)(k-s)(q-1)}
+\]
+is nondecreasing in \(s\): both numerator factors are nondecreasing and
+both positive denominator factors are nonincreasing.  Hence the comparison
+\(a_s\leq a_{s+1}\) can change to \(a_s\geq a_{s+1}\) at most once.
+Choose \(t\) at a maximum of the finite sequence.  The interval-support
+description handles the zero terms before and after the positive interval,
+and the monotone-ratio observation gives the asserted monotonicity on both
+sides of \(t\).
+\end{proof}

@@ -1,0 +1,41 @@
+\begin{lemma}[Rank-deficient families have a strict deficit]
+Let \(F\) be a finite field of order \(q\ne2\), let \(k\geq1\), and let
+\(r\geq3q^2k\).  If a finite vector family \(\mathcal C\), of arbitrary
+row count, has every column of co-weight \(k\) and has linear rank
+strictly less than \(r\), then
+\[
+|\mathcal C|<F_k^{(q)}(r).
+\]
+\end{lemma}
+\begin{proof}
+Put \(d=\operatorname{rank}(\mathcal C)<r\), using
+\(\noderef{LinearRank}\).  Since \(F\) is a field,
+\(q\geq2\), and \(q\ne2\) therefore gives \(q\geq3\).
+Every column of exact co-weight \(k\) has co-weight at most \(k\).
+The equality in \(\noderef{CoWeightIdealEquality}\), together with
+\(\noderef{AttainableCardinalities}\) and the natural-supremum definition
+\(\noderef{CoWeightExtremal}\), bounds the family by
+\[
+|\mathcal C|\leq\sum_{j=0}^k
+\binom dj(q-1)^{d-j}.                          \tag{1}
+\]
+Indeed, the cardinality of \(\mathcal C\) is one of the attainable
+cardinalities whose natural supremum defines the extremal number, and
+the cited finite equality supplies a bound for that set.
+
+Because \(d\leq r-1\), repeatedly append a fixed nonzero coordinate.
+The co-weight does not change, so the co-weight part of
+\(\noderef{LengthMonotonicity}\), iterated \(r-1-d\) times, gives
+\[
+\sum_{j=0}^k\binom dj(q-1)^{d-j}
+\leq
+\sum_{j=0}^k\binom{r-1}j(q-1)^{r-1-j}.        \tag{2}
+\]
+Here \(\noderef{ExactCoWeightCount}\) identifies the cardinality of each
+exact layer with its displayed binomial term, and the layers are disjoint.
+The first inequality of \(\noderef{CoWeightLayerEstimates}\) makes the
+right side of (2) strictly smaller than \(F_k^{(q)}(r)\).  Combining
+(1) and (2) proves the claim.  The argument includes the empty family,
+whose cardinality is zero while the stated size hypotheses ensure
+\(k\leq r\) and hence \(F_k^{(q)}(r)>0\).
+\end{proof}

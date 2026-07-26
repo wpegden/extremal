@@ -1,0 +1,22 @@
+\begin{definition}
+Let \(\mathcal C\subseteq F^{[n]}\) be a finite vector family, and let
+\(r,k\geq0\).  A \emph{row-hyperplane encoding} consists of distinct
+selected row indices \(f(1),\ldots,f(r)\) and a normal vector
+\(a_i\in F^r\) for every original row \(i\), with the following
+properties.
+\[
+a_{f(j)}=e_j,\qquad
+x_i=a_i\mathbin{\cdot}(x_{f(1)},\ldots,x_{f(r)})
+\quad(x\in\mathcal C).
+\]
+Projection of the column set onto the selected rows is injective.  If
+\(t=|\{i:a_i=0\}|\), then \(t\leq k\), and for every column \(x\),
+\[
+t+
+|\{i:a_i\ne0,\ 
+a_i\mathbin{\cdot}(x_{f(1)},\ldots,x_{f(r)})=0\}|=k.
+\]
+Thus the nonzero normals encode, with multiplicity, the hyperplanes
+containing each projected column, while the zero normals encode the
+trivial rows.
+\end{definition}

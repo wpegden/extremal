@@ -1,0 +1,12 @@
+\begin{definition}
+For natural numbers \(q,r,k,i\), define the guarded integer correction
+\[
+ E(q,r,k,i):=
+ \sum_{\substack{0\leq s\leq k\\ i+k\leq r+1+s}}
+ (-1)^{i+s}(q-1)^{r+1+s-i-k}
+ \binom is\binom{r-i}{k-s}.
+\]
+The guard ensures that every exponent is a natural number.  Terms failing
+the guard are declared to be zero; whenever the two binomial coefficients
+are nonzero, the guard holds automatically.
+\end{definition}

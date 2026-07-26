@@ -1,0 +1,87 @@
+\begin{lemma}[Geometric estimates for co-weight layers]
+Let \(q\geq3\), \(k\geq1\), and \(r\geq3q^2k\).  With
+\(F_j(r)=\binom rj(q-1)^{r-j}\), the following hold:
+\[
+ \sum_{j=0}^kF_j(r-1)<F_k(r),                 \tag{1}
+\]
+\[
+ F_j(r)<F_{j+1}(r)\quad(0\leq j<k),                           \tag{2}
+\]
+and consequently
+\[
+ F_\kappa(r)\leq F_k(r)\quad(0\leq\kappa\leq k),              \tag{3}
+\]
+\[
+ \sum_{j=0}^{\kappa-1}F_j(r)
+ \leq
+ \begin{cases}0,&\kappa=0,\\2F_{\kappa-1}(r),&\kappa>0,
+ \end{cases}                                                     \tag{4}
+\]
+and, for \(1\leq\kappa\leq k\),
+\[
+ q(q-1)\,2F_{\kappa-1}(r)<(q-2)F_\kappa(r).   \tag{5}
+\]
+\end{lemma}
+\begin{proof}
+All layer sizes are those of \(\noderef{CoWeightLayerSize}\).  For
+\(1\leq j\leq k\), cancellation gives
+\[
+\frac{F_{j-1}(r-1)}{F_j(r-1)}
+=\frac{j(q-1)}{r-j}
+\leq\frac18.                                  \tag{5}
+\]
+Indeed \(j\leq k\), \(q-1<q\), and
+\(r-j\geq(3q^2-1)k\geq8qk\) for \(q\geq3\).
+Summing the backwards geometric series from \(F_k(r-1)\) gives
+\[
+\sum_{j=0}^kF_j(r-1)\leq\frac87F_k(r-1).
+\]
+Moreover,
+\[
+F_k(r-1)=\frac{r-k}{r(q-1)}F_k(r).
+\]
+Since \(q-1\geq2\), the coefficient on the right is at most \(4/7<1\).
+This proves (1).
+
+For \(0\leq j<k\),
+\[
+\frac{F_{j+1}(r)}{F_j(r)}
+=\frac{r-j}{(j+1)(q-1)}>1,                   \tag{6}
+\]
+because \(r\geq qk\) and
+\((j+1)(q-1)\leq k(q-1)<qk-j\leq r-j\).
+Thus the layers are strictly increasing through \(k\), proving (2), and
+iteration gives (3).
+
+For \(1\leq j\leq\kappa-1\), the reverse ratio
+\[
+\frac{F_{j-1}(r)}{F_j(r)}
+=\frac{j(q-1)}{r-j}\leq\frac12
+\]
+under the same hypotheses.  Summing this geometric tail yields (4);
+for \(\kappa=0\) the sum is empty.
+
+Finally, for \(\kappa\geq1\), direct cancellation gives
+\[
+\frac{2F_{\kappa-1}(r)}{F_\kappa(r)}
+=\frac{2\kappa(q-1)}{r-\kappa+1}
+\leq\frac{2\kappa(q-1)}{r-\kappa}.
+\]
+It therefore suffices to prove
+\[
+\frac{2\kappa(q-1)}{r-\kappa}
+<\frac{q-2}{q(q-1)}.                          \tag{7}
+\]
+The left side is at most
+\[
+\frac{2(q-1)}{3q^2-1}.
+\]
+Cross-multiplication by the positive denominators shows that this is
+strictly smaller than the right side of (7), since
+\[
+2q(q-1)^2<(q-2)(3q^2-1)
+\]
+for every \(q\geq3\) (expansion leaves
+\(q^3-2q^2-3q+2>0\), which is \(2\) at \(q=3\) and increases
+thereafter).  This proves (5).
+\end{proof}

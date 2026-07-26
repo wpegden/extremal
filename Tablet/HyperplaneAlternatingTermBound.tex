@@ -1,0 +1,53 @@
+\begin{lemma}[Uniform bound for the alternating summands]
+Let \(q\geq2\), \(2\leq i\leq r\), and
+\(r\geq2(q-1)k\).  For every \(0\leq s\leq k\),
+\[
+ a_s(q,r,k,i)
+ \leq \binom rk(q-1)^{i-2}.
+\]
+\end{lemma}
+\begin{proof}
+Recall the summands from \(\noderef{HyperplaneAltTerm}\).  If \(s\leq
+i-2\), Vandermonde's identity implies
+\[
+ \binom is\binom{r-i}{k-s}\leq\binom rk.
+\]
+Since \(q-1\geq1\), it follows that
+\[
+ a_s\leq\binom rk(q-1)^s
+ \leq\binom rk(q-1)^{i-2}.                    \tag{1}
+\]
+Thus only \(s=i-1\) and \(s=i\) can remain.
+
+If \(a_i\ne0\), then \(i\leq k\).  Cancelling factorials gives
+\[
+ \frac{\binom rk}{\binom{r-i}{k-i}}
+ =\frac{\binom ri}{\binom ki}
+ =\prod_{m=0}^{i-1}\frac{r-m}{k-m}
+ \geq\left(\frac rk\right)^i.
+\]
+Here \(k>0\), and each factor is at least \(r/k\), since
+\((r-m)k\geq r(k-m)\) follows from \(r\geq k\).  The hypothesis gives
+\(r/k\geq2(q-1)\), hence in particular the product is at least
+\((q-1)^2\).  Therefore
+\[
+\binom{r-i}{k-i}(q-1)^i
+\leq\binom rk(q-1)^{i-2}.                     \tag{2}
+\]
+
+If \(a_{i-1}\ne0\), then \(i\leq k+1\), and cancellation similarly gives
+\[
+\frac{\binom rk}{i\binom{r-i}{k-i+1}}
+=\frac{r-i+1}{i(r-k)}
+ \frac{\binom r{i-1}}{\binom k{i-1}}
+\geq\frac1i\left(\frac rk\right)^{i-1}.        \tag{3}
+\]
+Here \(i\leq k+1\) gives \(r-i+1\geq r-k\), while the quotient of
+binomial coefficients is a product of \(i-1\) factors, each at least
+\(r/k\).
+Since \(r/k\geq2(q-1)\), the right side of (3) is at least
+\((2(q-1))^{i-1}/i\).  For \(i\geq2\), induction on \(i\) gives
+\(2^{i-1}\geq i\), so this is at least \(q-1\).  Multiplying by
+\(i(q-1)^{i-1}\binom{r-i}{k-i+1}\) yields the desired bound for
+\(a_{i-1}\).  Together with (1) and (2), this covers every index.
+\end{proof}

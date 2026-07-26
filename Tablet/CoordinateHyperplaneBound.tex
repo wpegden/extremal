@@ -1,0 +1,82 @@
+\begin{lemma}[Coordinate hyperplanes: bound and equality rigidity]
+Let \(F\) be a finite field of order \(q\ne2\), let \(k\geq1\), and let
+\(r\geq3q^2k\).  Suppose a finite vector family \(\mathcal C\) has a
+row-hyperplane encoding with parameters \(r,k\), and every nonzero normal
+has support size one.  Then
+\[
+|\mathcal C|\leq F_k^{(q)}(r).
+\]
+If equality holds, the original row count is \(r\), and
+\(\mathcal C\) is exactly the set of all vectors on those original rows
+having co-weight \(k\).
+\end{lemma}
+\begin{proof}
+Again use the notation of \(\noderef{RowHyperplaneEncoding}\).  Put
+\[
+t=|\{i:a_i=0\}|,\qquad\kappa=k-t,
+\]
+so \(0\leq\kappa\leq k\).  A nonzero normal with singleton support has
+the same kernel as the corresponding coordinate functional.  Let
+\(m_j\) be the number of nontrivial original rows whose normal is
+supported at coordinate \(j\).  Since the selected normal
+\(a_{f(j)}=e_j\), every \(m_j\geq1\).
+
+Let \(A\subseteq F^r\) be the injective selected-row projection of
+\(\mathcal C\).  For \(x\in A\), write
+\[
+Z_x=\{j:x_j=0\},\qquad w(x)=\sum_{j\in Z_x}m_j.
+\]
+The encoding's zero-count identity says \(w(x)=\kappa\).  If
+\(Z_x\supsetneq Z_y\), positivity of every \(m_j\) gives
+\(w(x)>w(y)\).  Consequently \(A\) is an antichain under proper reverse
+inclusion of zero sets.  Also \(|Z_x|\leq w(x)=\kappa\), so every member
+has co-weight at most \(\kappa\).
+
+Apply \(\noderef{WeightedZeroSetLYM}\) to \(A\).  Partitioning by
+co-weight \(j\) rewrites its conclusion as
+\[
+1\geq\sum_{j=0}^{\kappa}
+\frac{|\{x\in A:\operatorname{cowt}(x)=j\}|}
+     {F_j^{(q)}(r)}.                           \tag{1}
+\]
+By \(\noderef{CoWeightLayerEstimates}\), the denominators are strictly
+increasing through \(k\), and \(\kappa\leq k\).  Hence every denominator
+in (1) is at most \(F_\kappa^{(q)}(r)\), giving
+\[
+1\geq\frac{|A|}{F_\kappa^{(q)}(r)}.
+\]
+Thus
+\[
+|\mathcal C|=|A|\leq F_\kappa^{(q)}(r)
+\leq F_k^{(q)}(r).                             \tag{2}
+\]
+
+Suppose equality holds in (2).  Strict increase of the layer sizes forces
+\(\kappa=k\), hence \(t=0\): there are no trivial original rows.
+Equality in (1) also forces every point of \(A\) to have co-weight
+exactly \(k\).  Indeed, a point in a smaller layer has denominator
+strictly below \(F_k^{(q)}(r)\), which would make the middle comparison
+strict.  The exact count \(\noderef{ExactCoWeightCount}\) gives
+\[
+|\{x\in F^r:\operatorname{cowt}(x)=k\}|=F_k^{(q)}(r).
+\]
+Since \(A\) is a subset of this layer of the same size, it is the whole
+layer.
+
+For every \(k\)-subset \(Z\subseteq[r]\), choose \(x\in A\) with zero
+set \(Z\).  Then
+\[
+\sum_{j\in Z}m_j=w(x)=k.
+\]
+The sum has \(k\) positive integer terms, so each term is one.  The size
+hypothesis gives \(1\leq k<r\), and hence every coordinate belongs to
+some \(k\)-subset; therefore \(m_j=1\) for all \(j\).  There are exactly
+\(r\) nontrivial rows and no trivial rows, so the original row count is
+\(r\).
+
+The selected injection is now a bijection between the selected indices
+and all original rows.  Under this coordinate permutation the projected
+column set \(A\) is the full co-weight-\(k\) layer.  Co-weight is invariant
+under coordinate permutation, so on the original rows a vector belongs
+to \(\mathcal C\) exactly when its co-weight is \(k\), as claimed.
+\end{proof}

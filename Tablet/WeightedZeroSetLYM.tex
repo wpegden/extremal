@@ -1,0 +1,39 @@
+\begin{lemma}[Weighted zero-set LYM inequality]
+Let \(F\) be a finite field of order \(q\), and let
+\(B\subseteq F^r\) be a finite family such that no zero set of one member
+properly contains the zero set of another.  Writing
+\[
+X^{=i}=\{x\in F^r:\operatorname{wt}(x)=i\},
+\]
+one has
+\[
+\sum_{i=0}^r
+\frac{|B\cap X^{=i}|}{\binom ri(q-1)^i}\leq1. \tag{1}
+\]
+The factor \((q-1)^i\) accounts for all nonzero labels on a fixed
+support.
+\end{lemma}
+\begin{proof}
+Choose a uniformly random ordering \(\pi\) of the \(r\) coordinates and,
+independently, choose a uniformly random nonzero value \(c_j\in F^\times\)
+for each coordinate.  Starting at the zero vector, expose coordinates in
+the order \(\pi\), assigning the exposed coordinate \(j\) the value
+\(c_j\).  This gives a maximal chain for reverse inclusion of zero sets.
+
+At level \(i\), each vector of weight \(i\) occurs with the same
+probability.  Indeed, its support occurs as the first \(i\) coordinates
+with probability \(\binom ri^{-1}\), and its prescribed nonzero labels
+occur with probability \((q-1)^{-i}\).  Hence a fixed
+\(x\in X^{=i}\) lies on the random chain with probability
+\[
+\frac1{\binom ri(q-1)^i}.                     \tag{2}
+\]
+The zero-set hypothesis makes \(B\) an antichain along every such chain,
+so a chain contains at most one member of \(B\).  Taking expectations
+and using (2) gives exactly (1).
+
+This is also the labelled form of the Boolean LYM inequality imported in
+the preamble: condition on the nonzero labels, apply Boolean LYM to the
+supports, and average over the \((q-1)^i\) equally likely labelings at
+level \(i\).  Thus no multiplicity coming from equal supports is lost.
+\end{proof}
