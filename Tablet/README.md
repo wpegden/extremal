@@ -5,7 +5,10 @@
 | Name | Kind | Title | Status |
 |------|------|-------|--------|
 | AdjoinColumn | definition | - | closed |
+| AffineProfileDefectMonotone | proof | Nonnegative and monotone affine defect | open |
 | AffineProfileExtremal | definition | - | closed |
+| AffineProfileShift | definition | - | closed |
+| AffineProfileStrictEquality | proof | Strict equality forces the full common support | open |
 | AffineRank | definition | - | closed |
 | AffineRankPivot | proof | Affine pivot | open |
 | AffineRankSandwich | proof | Linear--affine rank sandwich | open |
@@ -26,6 +29,7 @@
 | DistinctColumns | proof | Distinct-column semantics | closed |
 | DownSetProfileEquality | proof | Down-set profile ideal bound | open |
 | DualKernelIndependence | proof | Common kernel and dual independence | open |
+| EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | open |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
 | ExactProfileCount | proof | Exact profile count | open |
@@ -49,6 +53,7 @@
 | LinearRank | definition | - | closed |
 | NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | open |
 | NonzeroDotProductCount | proof | Nonzero dot-product count | open |
+| ProfileBaseCount | definition | - | closed |
 | ProfileBox | definition | - | closed |
 | ProfileBoxSum | definition | - | closed |
 | ProfileCountPascal | proof | Guarded profile Pascal recurrence | open |
@@ -61,11 +66,13 @@
 | ProfileSliceRankBound | proof | One-step rank bound for a slice | open |
 | RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | open |
 | RowHyperplaneEncoding | definition | - | closed |
+| ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | open |
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | open |
 | SupportRows | definition | - | closed |
 | SupportRowsCharacterization | proof | Nonzero-row semantics | closed |
 | TCo | proof | The eventual co-weight theorem | closed |
 | TCoNonzero | proof | The positive co-weight theorem | open |
+| TEven | proof | The eventual affine profile theorem | open |
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
 | VectorFamily | definition | - | closed |
@@ -74,4 +81,4 @@
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 34/69 closed
+**Summary:** 37/76 closed

@@ -1,0 +1,182 @@
+\begin{theorem}[The eventual affine profile theorem]
+Fix \(s\geq1\), a profile
+\(\mathbf k\in\mathbb Z_{\geq0}^{s}\), and a vector of positive label
+cardinalities \(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\).
+There is an integer
+\[
+ Q=Q(\mathbf k,\boldsymbol\lambda)\geq1
+\]
+with the following property, uniformly over the field.  Let \(F\) be
+an arbitrary field and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family over \(F\) satisfying
+\(|L_i|=\lambda_i\).  Suppose either \(s=1\) or every
+\(\lambda_i=1\).  For every \(r\geq Q\):
+\[
+ \operatorname{aex}_{F,\mathcal L}(r,\{\mathbf k\})=
+ \begin{cases}
+ \displaystyle
+ \binom{r-1}{k_1}|L_1|^{k_1},
+   &s=1,\ |L_1|>1,\\[6pt]
+ \displaystyle
+ \binom r{\mathbf k},
+   &\text{every }|L_i|=1.
+ \end{cases}
+\]
+If \(\mathbf k=\mathbf0\), the common value is \(1\).  If instead
+\(\sum_i k_i>0\), then every extremal exact-profile family, on an
+arbitrary original row set, has exactly \(r-1\) support rows in the
+first case and exactly \(r\) support rows in the second case.
+\end{theorem}
+\begin{proof}
+For a fixed label family write
+\[
+ \delta=\delta(\mathcal L),\qquad
+ A_t(\mathbf h)=
+ \operatorname{aex}_{F,\mathcal L}
+      (t+\delta,\{\mathbf h\}),\qquad
+ B_t(\mathbf h)=B_{\mathcal L,\mathbf h}(t),
+\]
+using \(\noderef{AffineProfileShift}\) and
+\(\noderef{ProfileBaseCount}\).  We prove, by induction on
+\(m=\sum_i k_i\), a threshold depending only on
+\(\mathbf k\) and the numbers \(\lambda_i\) such that
+\[
+ A_t(\mathbf k)=B_t(\mathbf k)
+ \tag{1}
+\]
+for every later \(t\), with support size \(t\) for every extremal family
+when \(m>0\).
+
+If \(m=0\), every \(k_i=0\).  By \(\noderef{IsProfile}\), the zero
+vector is the only exact-profile vector.  Its one-column family has
+affine rank \(1\), directly from \(\noderef{AffineRank}\), so for every
+budget at least \(1\) the affine extremal number is \(1\).  This proves
+(1); the support assertion is not required.
+
+Suppose \(m=1\).  First assume every label set is a singleton.  There
+is a unique active index \(i\), with \(k_i=1\), and every admissible
+column has the form \(\ell_i e_j\).  For a family using \(d\) support
+rows, the augmented columns \((1,\ell_i e_j)\) are linearly independent:
+in a linear relation, the \(j\)-th coordinate gives
+\(\ell_i c_j=0\), hence \(c_j=0\), since \(\ell_i\ne0\).
+Thus its affine rank and cardinality are both \(d\).  At budget \(r\)
+the maximum is consequently \(r=\binom r{\mathbf k}\), and equality
+forces exactly \(r\) support rows.
+
+Now assume \(s=1\) and \(|L_1|>1\), still with \(k_1=1\).  If a family
+uses \(d\) rows and contains at most one column on each row, its
+cardinality is \(d\) and its affine rank is \(d\), by the same
+independence argument.  If some row carries two distinct labels, choose
+one column on every support row.  They have affine rank \(d\), and the
+second label on the repeated row raises it to \(d+1\) by
+\(\noderef{AffineRankPivot}\); every remaining column lies in this
+\((d+1)\)-dimensional augmented span.  Hence an affine-rank-\(\leq r\)
+family has at most \(|L_1|(r-1)\) columns for \(r\geq2\).  The full
+family on \(r-1\) rows from \(\noderef{FullProfileConstruction}\)
+attains that number and has affine rank at most \(r\).  Equality forces
+all labels on each of exactly \(r-1\) rows.  Thus the formula and
+rigidity hold for \(m\leq1\), with a uniform threshold at most \(2\).
+
+Assume now \(m\geq2\) and that the result, including rigidity, has been
+proved for every profile of total weight \(m-1\).  For each active
+\(i\), apply the induction hypothesis to
+\(\mathbf k-\mathbf e_i\), with the same cardinality vector
+\(\boldsymbol\lambda\), and call the resulting threshold \(Q_i\).
+These \(Q_i\) depend only on \(\mathbf k\) and
+\(\boldsymbol\lambda\), not on \(F\) or on the actual labels.  Choose
+\[
+ Q'=\max\bigl(\{2m+1\}\cup
+       \{Q_i+2:k_i>0\}\bigr).
+ \tag{2}
+\]
+
+For \(t\geq Q'\), all decremented profiles have their exact inductive
+values at the two budgets needed below.  Define the natural-number
+defect
+\[
+ \alpha_t=A_t(\mathbf k)-B_t(\mathbf k).
+\]
+The full family in \(\noderef{FullProfileConstruction}\) makes
+\(B_t(\mathbf k)\leq A_t(\mathbf k)\), so this is ordinary
+nonnegative subtraction.  The shifted recurrence
+\(\noderef{ShiftedAffineSliceRecurrence}\), the exact count recurrence
+\(\noderef{ProfileCountPascal}\), and the decremented-profile formulas
+give, exactly as packaged in
+\(\noderef{AffineProfileDefectMonotone}\),
+\[
+ 0\leq\alpha_t\leq\alpha_{t-1}
+ \qquad(t\geq Q').
+ \tag{3}
+\]
+
+If equality holds in (3), apply
+\(\noderef{AffineProfileStrictEquality}\) to an arbitrary extremal
+family.  Its hypotheses at \(t-1\) and \(t-2\) follow from (2) and the
+induction hypothesis, including the required rigidity at \(t-1\);
+also \(t>2m\).  That node proves
+\[
+ \alpha_t=0
+ \quad\text{and}\quad
+ |\operatorname{supp}(M)|=t
+ \tag{4}
+\]
+for every extremal \(M\).  The statement of that node is for a family
+on \(n+1\) rows.  This loses no generality here: since \(m>0\), the
+full-family lower bound is nonzero, so an extremal family has a
+nonzero column and therefore a nonempty row type; its arbitrary finite
+row count can be written as \(n+1\).
+
+To make the stabilization index uniform in the field, we bound the
+initial defect before applying the descent argument.  Put
+\[
+ \Lambda=\max_i\lambda_i.
+\]
+By \(\noderef{AffineRankSandwich}\), a family counted by
+\(A_{Q'}(\mathbf k)\) has linear rank at most \(Q'+1\), since
+\(\delta\leq1\).  The profile inequality in
+\(\noderef{CIdealBound}\), applied at rank \(Q'+1\), bounds its size by
+the sum of the exact-profile counts in the box
+\(\mathbf h\preceq\mathbf k\).  Expanding those counts with
+\(\noderef{ProfileBaseCount}\), using
+\(|L_i|=\lambda_i\leq\Lambda\), and bounding the number and size of the
+terms by the elementary multinomial estimate gives the paper's uniform
+bound
+\[
+ 0\leq\alpha_{Q'}\leq
+ H:=\bigl(2\Lambda(Q'+1)\bigr)^m.
+ \tag{5}
+\]
+Every quantity on the right depends only on
+\(\mathbf k\) and \(\boldsymbol\lambda\).
+
+Apply \(\noderef{EventuallyZeroOfStrictDescent}\) to the sequence
+\(\alpha_t\), using (3) and the implication
+\(\alpha_{t+1}=\alpha_t\Rightarrow\alpha_{t+1}=0\) from (4).  It gives
+\(\alpha_t=0\) once
+\[
+ t\geq Q'+\alpha_{Q'}.
+\]
+By (5), this holds in particular for every \(t\geq Q'+H\).  Increase
+the threshold once, to \(Q^{*}=Q'+H+1\).  Then both
+\(\alpha_t\) and \(\alpha_{t-1}\) vanish for \(t\geq Q^{*}\).
+Applying \(\noderef{AffineProfileStrictEquality}\) once more yields the
+support assertion for every extremal family, while
+\(\alpha_t=0\) is exactly (1).
+
+Finally translate from the normalized budget \(t+\delta\) back to the
+paper's variable \(r\).  If \(s=1\) and \(|L_1|>1\), then
+\(\delta=1\), so \(t=r-1\), and
+\[
+ B_{r-1}(\mathbf k)
+ =\binom{r-1}{k_1}|L_1|^{k_1};
+\]
+the normalized support size is \(r-1\).  If every label set is a
+singleton, then \(\delta=0\) and
+\(\mathcal L^{\mathbf k}=1\), so
+\[
+ B_r(\mathbf k)=\binom r{\mathbf k}
+\]
+and the support size is \(r\).  Taking the larger translated threshold
+if necessary gives \(Q(\mathbf k,\boldsymbol\lambda)\geq1\), chosen
+before \(F\) and \(\mathcal L\), as asserted.
+\end{proof}

@@ -1,0 +1,31 @@
+\begin{lemma}[Stabilization of a strict natural descent]
+Let \((a_n)_{n\geq0}\) be a sequence of nonnegative integers and let
+\(Q\geq0\).  Suppose that, for every \(n\geq Q\),
+\[
+ a_{n+1}\leq a_n,
+ \qquad
+ a_{n+1}=a_n\Longrightarrow a_{n+1}=0.
+\]
+Then there is \(R\geq Q\) such that \(a_n=0\) for every \(n\geq R\).
+More precisely, one may take \(R=Q+a_Q\).
+\end{lemma}
+\begin{proof}
+We prove the asserted explicit bound by induction on \(a_Q\).  If
+\(a_Q=0\), monotonicity and
+nonnegativity give \(0\leq a_n\leq a_Q=0\) for every \(n\geq Q\), so
+the conclusion holds from \(Q+a_Q=Q\).
+
+Suppose \(a_Q>0\).  If \(a_{Q+1}=a_Q\), the second hypothesis gives
+\(a_{Q+1}=0\), and monotonicity then makes every later term zero; take
+\(R=Q+1\leq Q+a_Q\).  Otherwise monotonicity gives
+\(a_{Q+1}<a_Q\).  Apply the induction hypothesis to the same sequence
+with starting index \(Q+1\).  Both required assumptions remain valid
+for every \(n\geq Q+1\), and its initial value is strictly smaller.
+It makes the sequence zero from
+\[
+ (Q+1)+a_{Q+1}\leq Q+a_Q,
+\]
+where the inequality is the natural-number form of
+\(a_{Q+1}<a_Q\).  Thus every \(n\geq Q+a_Q\) has \(a_n=0\), completing
+the induction.
+\end{proof}

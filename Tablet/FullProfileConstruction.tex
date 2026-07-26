@@ -1,5 +1,5 @@
 \begin{lemma}[Full-profile lower constructions]
-Let \(F\) be a finite field and let
+Let \(F\) be an arbitrary field and let
 \(\mathcal V_n(\mathcal L,\mathbf k)\) be the full exact-profile family
 on \(n\) rows.  Its cardinality is
 \[
@@ -18,12 +18,18 @@ Moreover, if \(0<\sum_i k_i\leq n\), then every one of the \(n\) rows is
 a support row of \(\mathcal V_n(\mathcal L,\mathbf k)\).
 \end{lemma}
 \begin{proof}
-The columns in \(\noderef{FullProfileFamily}\) are exactly the vectors
-counted by \(\noderef{ExactProfileCount}\).  Since \(F\) and the
-coordinate set are finite, the filtered finite set and the corresponding
-finite set in that counting lemma have the same cardinality.  The latter
-lemma, with the notation of \(\noderef{ProfileMultinomial}\) and
-\(\noderef{LabelProduct}\), gives the first displayed equality.
+By \(\noderef{FullProfileFamily}\), the columns are obtained by filtering
+the finite Cartesian power of
+\(A=\{0\}\cup\bigcup_iL_i\) by the predicate in
+\(\noderef{IsProfile}\).  Every retained column is therefore an
+exact-profile vector.  Conversely, the final clause of
+\(\noderef{IsProfile}\) says that every coordinate of an exact-profile
+vector is either zero or lies in one of the \(L_i\), hence lies in
+\(A\); such a vector occurs in the Cartesian power and passes the
+filter.  Thus the columns are exactly the set counted by
+\(\noderef{ExactProfileCount}\), even when \(F\) is infinite.  That
+counting lemma, with the notation of \(\noderef{ProfileMultinomial}\)
+and \(\noderef{LabelProduct}\), gives the first displayed equality.
 
 Suppose now that \(n>0\) and every \(L_i\) has cardinality one.
 Nonemptiness in \(\noderef{LabelFamily}\) gives a unique element

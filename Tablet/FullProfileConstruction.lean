@@ -8,7 +8,7 @@ import Tablet.ProfileMultinomial
 import Tablet.SupportRows
 
 -- [TABLET NODE: FullProfileConstruction]
-theorem FullProfileConstruction {F : Type} [Field F] [Fintype F]
+theorem FullProfileConstruction {F : Type} [Field F]
     {s : Nat} (L : LabelFamily F s) (n : Nat) (k : Fin s → Nat) :
     (FullProfileFamily L n k).columns.card =
         ProfileMultinomial n k * LabelProduct L k ∧

@@ -1,9 +1,16 @@
 \begin{definition}
-Let \(F\) be a finite field, let
+Let \(F\) be a type with a distinguished zero, let
 \(\mathcal L=(L_i)_{i\in[s]}\) be a label family, and let
 \(\mathbf k\) be a profile.  The \emph{full profile family on \(n\)
 rows}, denoted
 \(\mathcal V_n(\mathcal L,\mathbf k)\), is the finite vector family whose
-columns are all vectors in \(F^{[n]}\) of exact profile
-\((\mathcal L,\mathbf k)\).
+columns are obtained as follows.  Form the finite alphabet
+\[
+ A=\{0\}\cup\bigcup_{i\in[s]}L_i,
+\]
+enumerate the finite Cartesian power \(A^{[n]}\), and retain exactly
+the vectors of exact profile \((\mathcal L,\mathbf k)\).  Equivalently,
+its columns are precisely all exact-profile vectors in \(F^{[n]}\);
+the displayed finite-alphabet construction makes this a finite family
+without requiring \(F\) itself to be finite.
 \end{definition}

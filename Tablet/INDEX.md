@@ -3,7 +3,10 @@
 | Name | Env | Kind | Status | Labels | Title | Imports |
 |------|-----|------|--------|--------|-------|---------|
 | AdjoinColumn | definition | definition | closed | - | - | VectorFamily |
+| AffineProfileDefectMonotone | lemma | proof | open | - | Nonnegative and monotone affine defect | AffineProfileShift, FullProfileConstruction, FullProfileFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence |
 | AffineProfileExtremal | definition | definition | closed | - | - | AffineRank, AttainableCardinalities, IsProfileUnion |
+| AffineProfileShift | definition | definition | closed | - | - | LabelFamily |
+| AffineProfileStrictEquality | lemma | proof | open | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | AffineRank | definition | definition | closed | - | - | VectorFamily |
 | AffineRankPivot | lemma | proof | open | - | Affine pivot | AdjoinColumn, AffineRank |
 | AffineRankSandwich | lemma | proof | open | - | Linear--affine rank sandwich | AffineRank, LinearRank |
@@ -24,6 +27,7 @@
 | DistinctColumns | lemma | proof | closed | - | Distinct-column semantics | VectorFamily |
 | DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, IsDownSet, LengthMonotonicity, ProfileCountSum, ProfileExtremal, ProfileProjection |
 | DualKernelIndependence | lemma | proof | open | - | Common kernel and dual independence | Preamble |
+| EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
 | ExactCoWeightCount | lemma | proof | open | - | Exact co-weight count | CoWeight |
 | ExactHyperplaneCoWeightCount | lemma | proof | open | - | Exact co-weight layer count in a hyperplane | CoWeight, CoWeightLayerSize, HyperplaneCorrection, NonzeroDotProductCount |
 | ExactProfileCount | lemma | proof | open | - | Exact profile count | IsProfile, LabelFamily, LabelProduct, ProfileMultinomial |
@@ -48,6 +52,7 @@
 | NoncoordinateHyperplaneDeficit | lemma | proof | open | - | A noncoordinate hyperplane forces a strict deficit | CoWeightLayerEstimates, CoWeightLayerSize, HyperplaneCoWeightLowerBound, RowHyperplaneEncoding |
 | NonzeroDotProductCount | lemma | proof | open | - | Nonzero dot-product count | Preamble |
 | Preamble | preamble | preamble | closed | - | - | - |
+| ProfileBaseCount | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
 | ProfileBox | definition | definition | closed | - | - | Preamble |
 | ProfileBoxSum | definition | definition | closed | - | - | LabelProduct, ProfileBox, ProfileMultinomial |
 | ProfileCountPascal | lemma | proof | open | - | Guarded profile Pascal recurrence | ExactProfileCount, FixedCoordinateSliceDeletion, LabelFamily, LabelProduct, ProfileDecrement, ProfileMultinomial, ProfileSliceDecomposition |
@@ -60,11 +65,13 @@
 | ProfileSliceRankBound | lemma | proof | open | - | One-step rank bound for a slice | AffineRankPivot, FixedCoordinateSliceDeletion |
 | RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
+| ShiftedAffineSliceRecurrence | lemma | proof | open | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound |
 | SparseTorusFunctional | lemma | proof | open | - | A functional nonvanishing on the torus is one-sparse | Preamble |
 | SupportRows | definition | definition | closed | - | - | VectorFamily |
 | SupportRowsCharacterization | lemma | proof | closed | - | Nonzero-row semantics | SupportRows |
 | TCo | theorem | proof | closed | - | The eventual co-weight theorem | CKZero, CoWeightLayerSize, TCoNonzero |
 | TCoNonzero | theorem | proof | open | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
+| TEven | theorem | proof | open | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineRank, AffineRankPivot, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence, SupportRows |
 | TruncatedProfiles | definition | definition | closed | - | - | Preamble |
 | UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
 | VectorFamily | definition | definition | closed | - | - | Preamble |
@@ -73,4 +80,4 @@
 | WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, WeightExtremal |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 
-**Total:** 69 nodes | **Closed:** 34 | **Open:** 35
+**Total:** 76 nodes | **Closed:** 37 | **Open:** 39

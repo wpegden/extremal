@@ -1,0 +1,197 @@
+\begin{lemma}[Strict equality forces the full common support]
+Let \(F\) be an arbitrary field, let \(s\geq1\), and suppose either
+\(s=1\) or every label set in \(\mathcal L\) is a singleton.  Put
+\(\delta=\delta(\mathcal L)\) and \(m=\sum_i k_i\), where \(m\geq2\).
+Let \(r>2m\), and let \(M\subseteq F^{[n+1]}\) be an exact-profile
+\(\mathbf k\) family of affine rank at most \(r+\delta\) which realizes
+\(\operatorname{aex}(r+\delta,\{\mathbf k\})\).
+
+Assume that the defect at \(r\) equals the defect at \(r-1\), and that
+for every active \(i\) the inductive formula holds for
+\(\mathbf k-\mathbf e_i\) at \(r-1\) and \(r-2\).  Also assume the
+inductive rigidity assertion at \(r-1\): every full-sized
+\((\mathbf k-\mathbf e_i)\)-family of the allowed affine rank has
+exactly \(r-1\) support rows.
+
+Then
+\[
+ \operatorname{aex}(r+\delta,\{\mathbf k\})
+ =B_{\mathcal L,\mathbf k}(r)
+ \quad\text{and}\quad
+ |\operatorname{supp}(M)|=r.
+\]
+More precisely, there is a row \(p\) containing both zero and a label
+such that equality holds in every slice bound:
+\[
+ |M_0|=\operatorname{aex}(r-1+\delta,\{\mathbf k\}),
+ \qquad
+ |M_a|=B_{\mathcal L,\mathbf k-\mathbf e_i}(r-1)
+ \quad(a\in L_i,\ k_i>0).
+\]
+After deleting \(p\), all nonzero slices have one common support
+\(S_0\) of size \(r-1\), and the deleted zero slice is supported inside
+\(S_0\).
+\end{lemma}
+\begin{proof}
+Set \(A_t(\mathbf h)=
+\operatorname{aex}_{F,\mathcal L}(t+\delta,\{\mathbf h\})\) and
+\(B_t(\mathbf h)=B_{\mathcal L,\mathbf h}(t)\).  The assumed
+decrement formulas, \(\noderef{AffineProfileDefectMonotone}\), and
+\(\noderef{ProfileCountPascal}\) give
+\[
+ A_r(\mathbf k)\leq A_{r-1}(\mathbf k)+
+ \sum_{i:k_i>0}|L_i|B_{r-1}(\mathbf k-\mathbf e_i)
+ \tag{1}
+\]
+and the analogous equality for \(B_r(\mathbf k)\).  Because the two
+defects are assumed equal, inequality (1) is equality.
+
+Choose the extremal family \(M\) from the statement.  The degenerate
+case in which every support row is nonzero in every column is
+impossible.  Indeed, the argument in
+\(\noderef{ShiftedAffineSliceRecurrence}\) then gives
+\[
+ |M|\leq B_{r-1}(\mathbf k)<B_r(\mathbf k)\leq A_r(\mathbf k).
+\]
+The strict middle inequality follows by embedding the full family on
+\(r-1\) rows into \(r\) rows with a new zero coordinate and observing
+that, since \(m>0\), \(m<r\), and every active label set is nonempty,
+there are also exact-profile vectors using the new coordinate.  The
+last inequality is the full construction from
+\(\noderef{FullProfileConstruction}\).  This contradicts extremality.
+
+Consequently there is a row \(p\) with both a zero entry and a nonzero
+label entry.  Decompose \(M\) into \(M_0\) and \(M_a\), \(a\in L_i\),
+at that row.  By \(\noderef{ProfileSliceDecomposition}\), these form a
+disjoint partition; after deleting \(p\), their profiles are
+\(\mathbf k\) and \(\mathbf k-\mathbf e_i\), respectively.
+By \(\noderef{ProfileSliceRankBound}\), using an entry from a different
+nonempty slice as pivot, each deleted slice has affine rank at most
+\(r-1+\delta\).  Hence
+\[
+ |M_0|\leq A_{r-1}(\mathbf k),\qquad
+ |M_a|\leq B_{r-1}(\mathbf k-\mathbf e_i).
+ \tag{2}
+\]
+Cardinality is unchanged by deletion, by
+\(\noderef{FixedCoordinateSliceDeletion}\).  Summing (2) gives the
+right side of (1).  Since (1) is equality and all summands are
+nonnegative integers, equality must hold in every individual bound:
+\[
+ |M_0|=A_{r-1}(\mathbf k),\qquad
+ |M_a|=B_{r-1}(\mathbf k-\mathbf e_i)
+ \tag{3}
+\]
+for every active \(i\) and every \(a\in L_i\).
+
+The inductive rigidity hypothesis applied to (3) says that every
+deleted nonzero slice has \(r-1\) support rows.  Moreover, its
+cardinality is the number of all exact
+\((\mathbf k-\mathbf e_i)\)-vectors on those rows, by
+\(\noderef{FullProfileConstruction}\).  Since its columns are distinct
+and form a subset of that full family, equality of cardinalities shows
+that it is the entire full family on its support.
+
+We next prove that these supports coincide, without assuming this in
+advance.  If there is only one nonzero slice, there is nothing to
+compare.  Otherwise take slices \(M_a,M_b\) whose deleted supports
+\(S_a,S_b\) differ, and choose \(t\in S_b\setminus S_a\).
+The deleted \(b\)-slice is the full family on \(S_b\).  Its profile has
+weight \(m-1\geq1\), while \(|S_b|=r-1>m-1\).  It therefore contains
+columns \(u',v'\) with \(u'_t\ne0\) and \(v'_t=0\): distribute the
+required nonzero entries once using \(t\), and once avoiding \(t\).
+
+Lift these columns back to \(M_b\).  Adjoin first \(v'\) to \(M_a\).
+The entries \(a\) and \(b\) in row \(p\) differ, so
+\(\noderef{AffineRankPivot}\) raises affine rank by one.  Next adjoin
+\(u'\).  Row \(t\) is zero on the support-\(S_a\) slice and on \(v'\),
+but is nonzero on \(u'\), so a second application of the same pivot
+lemma raises rank by one again.  Thus
+\[
+ \operatorname{arank}(M)\geq
+ \operatorname{arank}(M_a\setminus p)+2.
+\]
+It follows that the deleted \(a\)-slice has affine rank at most
+\(r-2+\delta\).  The inductive formula at \(r-2\) bounds its size by
+\(B_{r-2}(\mathbf k-\mathbf e_h)\), where \(a\in L_h\).  This is
+strictly smaller than
+\(B_{r-1}(\mathbf k-\mathbf e_h)=|M_a|\), by the same
+new-coordinate injection used above, now for the positive weight
+\(m-1\).  This contradiction proves that all deleted nonzero slices
+have one common support \(S_0\), of size \(r-1\).
+
+It remains to prove that \(M_0\setminus p\) is supported on \(S_0\).
+Suppose not.  Choose \(u\in M_0\) and a row \(t\notin S_0\) with
+\(u_t\ne0\).  Exactly one of the following three cases occurs.
+
+\emph{Case 1: every column of \(M_0\) is nonzero in row \(t\), and the
+entry is not constant.}
+Partition \(M_0\) by that entry and delete \(t\).  Every nonempty part
+has another part with a different entry, so
+\(\noderef{ProfileSliceRankBound}\) bounds its deleted affine rank by
+\(r-1+\delta\).  Its profile is decremented once, by
+\(\noderef{ProfileSliceDecomposition}\), and the inductive formulas
+therefore give
+\[
+ |M_0|\leq\sum_{i:k_i>0}|L_i|
+ B_{r-1}(\mathbf k-\mathbf e_i)
+ =B_{r-1}(\mathbf k)\frac{m}{r-m}
+ <B_{r-1}(\mathbf k).
+\]
+The last inequality uses \(r>2m\); the displayed ratio follows directly
+by cancelling the factorial and label-product expressions in
+\(\noderef{ProfileBaseCount}\).  This contradicts (3) and the lower
+bound \(A_{r-1}(\mathbf k)\geq B_{r-1}(\mathbf k)\).
+
+\emph{Case 2: every column of \(M_0\) has the same entry
+\(a\in L_i\) in row \(t\).}
+Choose a column from a nonzero slice at row \(p\), which exists by the
+choice of \(p\).  Row \(p\) distinguishes it from every column of
+\(M_0\), so \(\noderef{AffineRankPivot}\) gives
+\(\operatorname{arank}(M_0)\leq r-1+\delta\).  Deleting the constant
+row \(t\) preserves affine rank by
+\(\noderef{FixedCoordinateSliceDeletion}\), and leaves profile
+\(\mathbf k-\mathbf e_i\).  Hence
+\[
+ |M_0|\leq B_{r-1}(\mathbf k-\mathbf e_i),\qquad
+ \frac{B_{r-1}(\mathbf k-\mathbf e_i)}
+      {B_{r-1}(\mathbf k)}
+ =\frac{k_i}{|L_i|(r-m)}<1.
+\]
+Again \(r>2m\) gives the strict inequality, contradicting (3) and the
+full-family lower bound.
+
+\emph{Case 3: some \(v\in M_0\) has \(v_t=0\).}
+Choose any active \(h\) and \(b\in L_h\), possible because
+\(m>0\) and label sets are nonempty.  By (3),
+\[
+ |M_b|=B_{r-1}(\mathbf k-\mathbf e_h)
+       >B_{r-2}(\mathbf k-\mathbf e_h)
+       =A_{r-2}(\mathbf k-\mathbf e_h).
+\]
+Therefore the deleted \(b\)-slice has affine rank at least
+\(r-1+\delta\); otherwise it would be admissible at budget
+\(r-2+\delta\).  In the original family, adjoining \(v\) to \(M_b\)
+raises affine rank once because row \(p\) changes from \(b\) to zero.
+Adjoining \(u\) raises it again because row \(t\) is zero on \(M_b\)
+and on \(v\), but nonzero on \(u\).  Two applications of
+\(\noderef{AffineRankPivot}\) give
+\[
+ \operatorname{arank}(M)\geq r-1+\delta+2
+ =r+\delta+1,
+\]
+contrary to the assumed rank bound.
+
+All three alternatives are impossible, so the deleted zero slice is
+supported inside \(S_0\).  Hence every column of \(M\) is supported on
+\(S_0\cup\{p\}\), a set of \(r\) rows.  The exact-profile count on
+these rows is \(B_r(\mathbf k)\), so
+\[
+ A_r(\mathbf k)=|M|\leq B_r(\mathbf k).
+\]
+The reverse inequality is \(\noderef{FullProfileConstruction}\);
+therefore equality holds.  Finally the nonzero slices use row \(p\),
+and each uses every row of \(S_0\), so the support of \(M\) has exactly
+\(r\) rows.  The row \(p\), the equalities (3), and \(S_0\) give all
+the more precise conclusions in the statement.
+\end{proof}

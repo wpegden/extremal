@@ -1,0 +1,89 @@
+\begin{lemma}[Shifted affine slice recurrence]
+Let \(F\) be an arbitrary field, let \(s\geq1\), and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family.  Suppose either
+\(s=1\) or every \(L_i\) is a singleton.  Put
+\[
+ \delta=\delta(\mathcal L),\qquad
+ m=\sum_i k_i,
+\]
+and assume \(m\geq2\) and \(r\geq m+1\).  Then
+\[
+ \operatorname{aex}_{F,\mathcal L}
+       (r+\delta,\{\mathbf k\})
+ \leq
+ \operatorname{aex}_{F,\mathcal L}
+       (r-1+\delta,\{\mathbf k\})
+ +\sum_{\substack{i\in[s]\\k_i>0}}|L_i|\,
+   \operatorname{aex}_{F,\mathcal L}
+       (r-1+\delta,\{\mathbf k-\mathbf e_i\}).
+\]
+\end{lemma}
+\begin{proof}
+Write \(A_r(\mathbf h)\) for
+\(\operatorname{aex}_{F,\mathcal L}
+(r+\delta,\{\mathbf h\})\).  The set of attainable cardinalities in
+\(\noderef{AffineProfileExtremal}\) is nonempty, since it contains the
+empty family.  It is bounded: by \(\noderef{AffineRankSandwich}\), an
+affine-rank-\(\leq r+\delta\) family has linear rank at most
+\(r+\delta\), and the profile clause of \(\noderef{CIdealBound}\)
+bounds the cardinality of every such exact-profile family.  A bounded
+nonempty set of natural numbers has a maximum, so choose an extremal
+family \(M\) with
+\[
+ |M|=A_r(\mathbf k),\qquad
+ \operatorname{arank}(M)\leq r+\delta.
+\]
+
+First suppose every support row of \(M\) is nonzero in every column.
+Every column has exactly \(m\) nonzero entries, by
+\(\noderef{IsProfile}\), so \(M\) has exactly \(m\) support rows.
+Restriction to them injects \(M\) into the full set of exact-profile
+vectors on \(m\) rows.  Hence
+\[
+ |M|\leq B_{\mathcal L,\mathbf k}(m)
+       \leq B_{\mathcal L,\mathbf k}(r-1).
+\]
+The second inequality follows by adjoining \(r-1-m\) zero coordinates
+to each full-profile vector.  The lower construction in
+\(\noderef{FullProfileConstruction}\), together with the definition of
+\(\delta\) in \(\noderef{AffineProfileShift}\), has affine rank at most
+\(r-1+\delta\).  Therefore
+\[
+ B_{\mathcal L,\mathbf k}(r-1)\leq A_{r-1}(\mathbf k),
+\]
+and the required recurrence follows in this case.
+
+Otherwise some support row \(p\) is zero in one column and nonzero in
+another.  Partition \(M\) by its entry in row \(p\), writing \(M_0\)
+for the zero slice and \(M_a\) for the slice with entry \(a\in L_i\).
+These slices are disjoint and exhaust \(M\) by
+\(\noderef{ProfileSliceDecomposition}\).  Delete row \(p\) from each
+slice.  The same node shows that the deleted zero slice has profile
+\(\mathbf k\), whereas the deleted \(a\)-slice has profile
+\(\mathbf k-\mathbf e_i\).
+
+For every slice there is a nonempty slice with a different entry:
+\(M_0\) is opposed by the chosen nonzero column, and every nonzero
+slice is opposed by the chosen zero column.  Thus
+\(\noderef{ProfileSliceRankBound}\) gives
+\[
+ \operatorname{arank}(M_0\setminus p)\leq r-1+\delta,
+ \qquad
+ \operatorname{arank}(M_a\setminus p)\leq r-1+\delta.
+\]
+Here \(r+\delta-1=r-1+\delta\), since \(r\geq m+1\geq3\).
+By the definition of the affine extremal number,
+\[
+ |M_0|\leq A_{r-1}(\mathbf k),\qquad
+ |M_a|\leq A_{r-1}(\mathbf k-\mathbf e_i).
+\]
+Deletion preserves each slice cardinality by
+\(\noderef{FixedCoordinateSliceDeletion}\).  Summing these inequalities
+over the disjoint partition, and observing that slices with \(k_i=0\)
+are empty, gives
+\[
+ |M|\leq A_{r-1}(\mathbf k)+
+ \sum_{i:k_i>0}|L_i|A_{r-1}(\mathbf k-\mathbf e_i).
+\]
+Since \(|M|=A_r(\mathbf k)\), this is the claimed recurrence.
+\end{proof}

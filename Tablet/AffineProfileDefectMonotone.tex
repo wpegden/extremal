@@ -1,0 +1,74 @@
+\begin{lemma}[Nonnegative and monotone affine defect]
+Retain the hypotheses and notation of the shifted affine slice
+recurrence, and assume in addition that for every \(i\) with \(k_i>0\),
+\[
+ \operatorname{aex}_{F,\mathcal L}
+ (r-1+\delta,\{\mathbf k-\mathbf e_i\})
+ =B_{\mathcal L,\mathbf k-\mathbf e_i}(r-1).
+\]
+Then the two lower-construction inequalities
+\[
+ B_{\mathcal L,\mathbf k}(r)
+ \leq\operatorname{aex}_{F,\mathcal L}(r+\delta,\{\mathbf k\}),
+ \qquad
+ B_{\mathcal L,\mathbf k}(r-1)
+ \leq\operatorname{aex}_{F,\mathcal L}(r-1+\delta,\{\mathbf k\})
+\]
+hold, and the natural-number defects satisfy
+\[
+\begin{split}
+ &\operatorname{aex}_{F,\mathcal L}(r+\delta,\{\mathbf k\})
+       -B_{\mathcal L,\mathbf k}(r)\\
+ &\qquad\leq
+ \operatorname{aex}_{F,\mathcal L}(r-1+\delta,\{\mathbf k\})
+       -B_{\mathcal L,\mathbf k}(r-1).
+\end{split}
+\]
+\end{lemma}
+\begin{proof}
+Take the full family on \(r\) rows from
+\(\noderef{FullProfileFamily}\).  Its cardinality is
+\(B_{\mathcal L,\mathbf k}(r)\) by
+\(\noderef{FullProfileConstruction}\).  In the singleton-list regime
+its affine rank is at most \(r\).  In the one-list regime with more
+than one label its affine rank is at most \(r+1\).  By the definition of
+the shift in \(\noderef{AffineProfileShift}\), these are both the bound
+\(r+\delta\).  Thus it is admissible for the first affine extremal
+number and proves the first lower bound.  The same argument on \(r-1\)
+rows proves the second lower bound; here \(r-1>0\) follows from
+\(r\geq m+1\) and \(m\geq2\).
+
+Apply \(\noderef{ShiftedAffineSliceRecurrence}\) and substitute the
+assumed exact values for every decremented profile.  This gives
+\[
+\begin{split}
+ \operatorname{aex}(r+\delta,\mathbf k)
+ \leq{}&\operatorname{aex}(r-1+\delta,\mathbf k)\\
+ &+\sum_{i:k_i>0}|L_i|\,
+       B_{\mathcal L,\mathbf k-\mathbf e_i}(r-1).
+\end{split}
+\]
+On the other hand, \(\noderef{ProfileCountPascal}\), with its guarded
+decrement convention, and the definition in
+\(\noderef{ProfileBaseCount}\) give the exact identity
+\[
+ B_{\mathcal L,\mathbf k}(r)
+ =B_{\mathcal L,\mathbf k}(r-1)
+ +\sum_{i:k_i>0}|L_i|\,
+       B_{\mathcal L,\mathbf k-\mathbf e_i}(r-1).
+\]
+Denote the common sum by \(S\), the two affine extremal values by
+\(A_r,A_{r-1}\), and the two base counts by \(B_r,B_{r-1}\).
+We have
+\[
+ A_r\leq A_{r-1}+S,\qquad B_r=B_{r-1}+S,
+\qquad B_r\leq A_r,\qquad B_{r-1}\leq A_{r-1}.
+\]
+Subtracting the same \(S\) from the first two right-hand sides, and
+using the last two inequalities to ensure that natural subtraction is
+ordinary subtraction, yields
+\[
+ A_r-B_r\leq A_{r-1}-B_{r-1}.
+\]
+This proves the defect inequality and all assertions.
+\end{proof}
