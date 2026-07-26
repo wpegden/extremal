@@ -1,0 +1,31 @@
+\begin{lemma}[Monotonicity under adjoining a coordinate]
+Let \(\mathcal L\) be a label family over a field \(F\), let \(S\) be any
+set of profiles, and let \(n\geq0\).  The number of
+\((\mathcal L,S)\)-vectors of length \(n\) is at most the corresponding
+number of length \(n+1\).
+
+If \(K\) is a finite field and \(k\geq0\), the number of length-\(n\)
+vectors of weight at most \(k\), and separately the number of length-\(n\)
+vectors of co-weight at most \(k\), are each at most their length-\(n+1\)
+counterparts.
+\end{lemma}
+\begin{proof}
+For the profile assertion, append one zero coordinate to each vector.
+Because zero lies in no label set by \(\noderef{LabelFamily}\), appending
+zero changes none of the label counts and preserves every exact profile
+in the sense of \(\noderef{IsProfile}\).  It consequently preserves the
+union predicate of \(\noderef{IsProfileUnion}\).  Deleting the final
+coordinate is a left inverse, so this map is injective and gives the
+cardinality inequality.
+
+The same append-zero map preserves the number of nonzero coordinates, by
+\(\noderef{Weight}\), and hence injects the set of vectors of weight at
+most \(k\) into the corresponding set one dimension higher.
+
+For co-weight, append the fixed field element \(1\).  Since a field is
+nontrivial, \(1\ne0\); thus the appended coordinate is not counted by
+\(\noderef{CoWeight}\), and the co-weight is unchanged.  Again deletion
+of the final coordinate is a left inverse.  The finite-field vector sets
+are finite, so each injection gives the displayed natural-cardinality
+inequality.
+\end{proof}

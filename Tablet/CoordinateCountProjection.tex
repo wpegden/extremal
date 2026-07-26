@@ -1,0 +1,22 @@
+\begin{lemma}[Weight and co-weight under restriction]
+Let \(f:[t]\hookrightarrow[n]\) be an injection and \(x\in F^{[n]}\).
+Then
+\[
+ \operatorname{wt}(x|_f)\leq\operatorname{wt}(x)
+ \quad\text{and}\quad
+ \operatorname{cwt}(x|_f)\leq\operatorname{cwt}(x).
+\]
+\end{lemma}
+\begin{proof}
+Let \(A=\{j\in[t]:x_{f(j)}\ne0\}\) and
+\(B=\{i\in[n]:x_i\ne0\}\).  Restriction of \(f\) gives an injection
+\(A\hookrightarrow B\), so \(|A|\leq|B|\).  By
+\(\noderef{Weight}\), these two cardinalities are respectively the weight
+of \(x|_f\) and the weight of \(x\), proving the first inequality.
+
+Likewise, with \(A_0=\{j:x_{f(j)}=0\}\) and
+\(B_0=\{i:x_i=0\}\), restriction of \(f\) is an injection
+\(A_0\hookrightarrow B_0\).  The definition in
+\(\noderef{CoWeight}\) identifies their cardinalities with the two
+co-weights, proving the second inequality.
+\end{proof}

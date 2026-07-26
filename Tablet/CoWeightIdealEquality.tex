@@ -1,0 +1,36 @@
+\begin{lemma}[Co-weight ideal equality]
+Let \(F\) be a finite field of order \(q\), and let \(r,k\geq0\).  Then
+\[
+ \overline{\operatorname{ex}}_F(r,\{0,1,\ldots,k\})
+ =
+ \sum_{0\leq i\leq k}\binom ri(q-1)^{r-i}.
+\]
+\end{lemma}
+\begin{proof}
+Let \(\mathcal C\subseteq F^{[n]}\) be any family occurring in
+\(\noderef{CoWeightExtremal}\), with all co-weights at most \(k\), and put
+\(t=\operatorname{rank}(\mathcal C)\leq r\).  Choose an injective
+coordinate restriction \(f:[t]\hookrightarrow[n]\) from
+\(\noderef{CoordinateRestriction}\).  It is injective on
+\(\mathcal C\).  By the co-weight clause of
+\(\noderef{CoordinateCountProjection}\), every restricted column still
+has co-weight at most \(k\).  Hence \(|\mathcal C|\) is at most the number
+of such vectors of length \(t\).
+
+Iterate the co-weight clause of \(\noderef{LengthMonotonicity}\) from
+length \(t\) to length \(r\).  The resulting length-\(r\) set is the
+disjoint union of its exact co-weight-\(i\) layers for
+\(0\leq i\leq k\); layers with \(i>r\) are empty.  By
+\(\noderef{ExactCoWeightCount}\), layer \(i\) has size
+\(\binom ri(q-1)^{r-i}\).  This proves that every attainable cardinality
+is bounded by the displayed sum.
+
+Conversely, take all length-\(r\) vectors of co-weight at most \(k\) as
+columns.  Their span lies in \(F^{[r]}\), so the rank is at most \(r\),
+and the same disjoint-layer count shows that their number is exactly the
+displayed sum.  Thus the upper bound is attained.  The attainable set is
+nonempty because it contains the empty family and is bounded by the
+upper-bound argument.  A nonempty bounded set of natural numbers has
+natural supremum equal to its largest element, so the supremum in
+\(\noderef{CoWeightExtremal}\) equals the attained sum.
+\end{proof}

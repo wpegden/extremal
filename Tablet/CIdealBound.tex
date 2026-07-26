@@ -1,0 +1,55 @@
+\begin{corollary}[The three ideal bounds]
+Let \(K\) be a finite field of order \(q\), let \(r,k\geq0\), let \(F\)
+be any field, let \(s\geq1\), let \(\mathcal L\) be a label family of
+length \(s\), and let
+\(\mathbf k\in\mathbb Z_{\geq0}^{s}\).  Then
+\[
+ \overline{\operatorname{ex}}_K(r,\{k\})
+ \leq\sum_{0\leq i\leq k}\binom ri(q-1)^{r-i},
+\]
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ \leq
+ \sum_{\mathbf k'\preceq\mathbf k}
+ \binom r{\mathbf k'}\mathcal L^{\mathbf k'},
+\]
+and
+\[
+ \operatorname{ex}_K(r,\{k\})
+ \leq\sum_{0\leq i\leq k}\binom ri(q-1)^i.
+\]
+Here coefficients outside their usual ranges are zero.  Since every
+finite field has prime-power order, this is the finite-field formulation
+of Corollary \(c.\mathrm{idealbd}\).
+\end{corollary}
+\begin{proof}
+Every exact co-weight-\(k\) column has co-weight at most \(k\).  Thus
+every family admissible for the left side of the first inequality is
+admissible for
+\(\overline{\operatorname{ex}}_K(r,\{0,\ldots,k\})\).  Applying
+\(\noderef{CoWeightIdealEquality}\) gives the first bound.
+
+For the profile inequality, let
+\[
+ S_{\mathbf k}=\{\mathbf k':\mathbf k'\preceq\mathbf k\}.
+\]
+Coordinatewise transitivity of \(\leq\) shows directly that
+\(S_{\mathbf k}\) is a down-set as defined in
+\(\noderef{IsDownSet}\).  Exact-profile families for \(\mathbf k\) are
+admissible for the union problem with profile set \(S_{\mathbf k}\).
+Therefore \(\noderef{DownSetProfileEquality}\) bounds their cardinality
+by \(N_{\mathcal L,S_{\mathbf k}}(r)\).
+
+It remains only to identify that finite count with the displayed
+principal-box sum.  By \(\noderef{ProfileCountSum}\), its nonzero terms
+are exactly the profiles \(\mathbf k'\preceq\mathbf k\) satisfying
+\(\sum_i k'_i\leq r\).  By \(\noderef{ProfileBoxSum}\), the displayed
+sum ranges over every \(\mathbf k'\preceq\mathbf k\); the additional
+terms with \(\sum_i k'_i>r\) vanish by the guard in
+\(\noderef{ProfileMultinomial}\).  Hence the two finite sums agree,
+which proves the second inequality.
+
+Finally, every exact weight-\(k\) family is admissible for the problem
+with weights in \(\{0,\ldots,k\}\).  The equality in
+\(\noderef{WeightIdealEquality}\) gives the third bound.
+\end{proof}

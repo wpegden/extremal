@@ -1,0 +1,19 @@
+\begin{lemma}[Exact weight count]
+Let \(F\) be a finite field of order \(q\).  For \(n,k\geq0\), the number
+of vectors in \(F^{[n]}\) of weight exactly \(k\) is
+\[
+ \binom nk(q-1)^k,
+\]
+with the binomial coefficient interpreted as zero when \(k>n\).
+\end{lemma}
+\begin{proof}
+By \(\noderef{Weight}\), a weight-\(k\) vector is determined first by its
+set \(A\) of nonzero coordinates and then by its values on \(A\).
+If \(k>n\), no \(k\)-element subset of \([n]\) exists and both sides are
+zero.  If \(k\leq n\), there are \(\binom nk\) choices for \(A\).
+At every coordinate of \(A\) there are exactly \(q-1\) nonzero field
+elements, and these choices are independent, giving \((q-1)^k\)
+assignments.  Coordinates outside \(A\) are forced to be zero.  The
+support and its values recover the vector uniquely, so multiplication
+gives the asserted exact count.
+\end{proof}

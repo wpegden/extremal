@@ -1,0 +1,40 @@
+\begin{lemma}[Exact profile count]
+Let \(\mathcal L=(L_i)_{i\in[s]}\) be a label family over a field \(F\).
+For \(n\geq0\) and
+\(\mathbf k\in\mathbb Z_{\geq0}^{s}\), the number of vectors in
+\(F^{[n]}\) having exact profile \((\mathcal L,\mathbf k)\) is
+\[
+ \binom n{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+\end{lemma}
+\begin{proof}
+Put \(K=\sum_i k_i\).  First suppose \(K>n\).  If an exact-profile vector
+existed, the sets of coordinates carrying labels from \(L_i\) would have
+sizes \(k_i\).  These sets are pairwise disjoint because the label sets
+are pairwise disjoint by \(\noderef{LabelFamily}\).  Their union would
+therefore contain \(K>n\) coordinates, a contradiction.  Thus the vector
+set is empty.  The guarded coefficient in
+\(\noderef{ProfileMultinomial}\) is also zero, so the displayed formula
+holds in this case.
+
+Now suppose \(K\leq n\).  To construct a vector of the required profile,
+partition its coordinate set into ordered disjoint parts
+\[
+ A_1,\ldots,A_s,A_0
+\]
+of sizes \(k_1,\ldots,k_s,n-K\).  There are
+\(\binom n{\mathbf k}\) such ordered partitions, by the multinomial
+count recorded in \(\noderef{ProfileMultinomial}\).  For each
+\(a\in A_i\), independently choose one of the \(|L_i|\) labels, and put
+zero on \(A_0\).  The product rule gives
+\(\prod_i|L_i|^{k_i}=\mathcal L^{\mathbf k}\) choices by
+\(\noderef{LabelProduct}\).
+
+This construction is bijective.  Indeed, \(\noderef{IsProfile}\) assigns
+to any exact-profile vector the coordinate part \(A_i\) on which its
+entry lies in \(L_i\), and the remaining coordinates form \(A_0\).
+Disjointness of the \(L_i\), and the fact that none contains zero, make
+these parts unique.  The labels chosen on them are the entries of the
+vector itself.  Hence the product of the two counts is exactly the
+cardinality of the exact-profile vector set.
+\end{proof}

@@ -1,0 +1,34 @@
+\begin{lemma}[Weight ideal equality]
+Let \(F\) be a finite field of order \(q\), and let \(r,k\geq0\).  Then
+\[
+ \operatorname{ex}_F(r,\{0,1,\ldots,k\})
+ =
+ \sum_{0\leq i\leq k}\binom ri(q-1)^i.
+\]
+\end{lemma}
+\begin{proof}
+Let \(\mathcal C\subseteq F^{[n]}\) be any family occurring in
+\(\noderef{WeightExtremal}\), with all weights at most \(k\), and put
+\(t=\operatorname{rank}(\mathcal C)\leq r\).  By
+\(\noderef{CoordinateRestriction}\), restriction to suitable \(t\)
+coordinates is injective on \(\mathcal C\).  The weight clause of
+\(\noderef{CoordinateCountProjection}\) shows that every image column
+still has weight at most \(k\).  Therefore \(|\mathcal C|\) is at most
+the number of length-\(t\) vectors of weight at most \(k\).
+
+Iterating the weight clause of \(\noderef{LengthMonotonicity}\) compares
+this count to the length-\(r\) count.  Partition that set into its exact
+weight-\(i\) layers for \(0\leq i\leq k\).  These layers are disjoint,
+and \(\noderef{ExactWeightCount}\) gives size
+\(\binom ri(q-1)^i\) for layer \(i\).  Hence every attainable
+cardinality is at most the displayed sum.
+
+For equality, take all length-\(r\) vectors of weight at most \(k\) as
+the columns.  Their rank is at most the dimension \(r\) of the ambient
+space, and the exact-layer count gives precisely the displayed number of
+columns.  The attainable-cardinality set is nonempty, since it contains
+the empty family, and the preceding argument bounds it.  Since the
+natural supremum of a nonempty bounded set of naturals is its largest
+element, the definition \(\noderef{WeightExtremal}\) identifies this
+supremum with the attained sum.
+\end{proof}

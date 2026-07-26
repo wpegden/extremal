@@ -1,0 +1,17 @@
+\begin{lemma}[Exact co-weight count]
+Let \(F\) be a finite field of order \(q\).  For \(n,k\geq0\), the number
+of vectors in \(F^{[n]}\) of co-weight exactly \(k\) is
+\[
+ \binom nk(q-1)^{n-k},
+\]
+with the binomial coefficient interpreted as zero when \(k>n\).
+\end{lemma}
+\begin{proof}
+By \(\noderef{CoWeight}\), a co-weight-\(k\) vector is determined first
+by its set \(Z\) of zero coordinates and then by its nonzero values off
+\(Z\).  If \(k>n\), no such set \(Z\) exists, while
+\(\binom nk=0\).  If \(k\leq n\), there are \(\binom nk\) choices for
+\(Z\).  The complementary \(n-k\) coordinates each have \(q-1\)
+independent nonzero choices, while coordinates in \(Z\) are forced to
+zero.  Thus there are \(\binom nk(q-1)^{n-k}\) vectors, as claimed.
+\end{proof}

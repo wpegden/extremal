@@ -1,0 +1,63 @@
+\begin{lemma}[Down-set profile ideal bound]
+Let \(F\) be a field, let \(\mathcal L\) be a label family of length
+\(s\), let \(S\subseteq\mathbb Z_{\geq0}^{s}\) be a down-set, and let
+\(r\geq0\).  Then
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,S)
+ =
+ \sum_{\substack{\mathbf k\in S\\\sum_i k_i\leq r}}
+ \binom r{\mathbf k}\mathcal L^{\mathbf k}
+ =N_{\mathcal L,S}(r).
+\]
+\end{lemma}
+\begin{proof}
+We first prove a universal upper bound.  Let \(\mathcal C\subseteq F^{[n]}\)
+be any attainable column set in the definition
+\(\noderef{ProfileExtremal}\), and put
+\(t=\operatorname{rank}(\mathcal C)\leq r\).  By
+\(\noderef{CoordinateRestriction}\), there is an injection
+\(f:[t]\hookrightarrow[n]\) for which coordinate restriction is
+injective on the span of \(\mathcal C\), hence on \(\mathcal C\) itself.
+
+For \(x\in\mathcal C\), choose a profile \(\mathbf k\in S\) witnessing
+that it is an \((\mathcal L,S)\)-vector.  By
+\(\noderef{ProfileProjection}\), \(x|_f\) has some profile
+\(\mathbf k'\preceq\mathbf k\).  Since \(S\) is a down-set in the sense
+of \(\noderef{IsDownSet}\), \(\mathbf k'\in S\).  Consequently,
+restriction injects \(\mathcal C\) into the set \(V_t\) of all
+length-\(t\) \((\mathcal L,S)\)-vectors, and
+\(|\mathcal C|\leq|V_t|\).
+
+Iterating the profile part of \(\noderef{LengthMonotonicity}\) exactly
+\(r-t\) times gives \(|V_t|\leq|V_r|\).  We now count \(V_r\).
+Each vector has a unique profile: its \(i\)-th entry is the number of
+coordinates lying in \(L_i\), and pairwise disjointness of the label sets
+makes these counts simultaneous and unambiguous.  A length-\(r\) profile
+necessarily has \(\sum_i k_i\leq r\).  Thus \(V_r\) is the disjoint union,
+over \(\mathbf k\in S\) with \(\sum_i k_i\leq r\), of its exact-profile
+parts.  By \(\noderef{ExactProfileCount}\), the part indexed by
+\(\mathbf k\) has size
+\(\binom r{\mathbf k}\mathcal L^{\mathbf k}\).  Summing the disjoint
+parts gives
+\[
+ |V_r|=N_{\mathcal L,S}(r)
+\]
+with precisely the finite truncation specified in
+\(\noderef{ProfileCountSum}\).  Hence every attainable cardinality is at
+most \(N_{\mathcal L,S}(r)\).
+
+For the reverse inequality, take row count exactly \(r\) and take
+\(\mathcal C=V_r\), all length-\(r\) \((\mathcal L,S)\)-vectors.  It is
+finite because every coordinate belongs to the finite set
+\(\{0\}\cup\bigcup_iL_i\).  Its span is a subspace of \(F^{[r]}\), so
+its rank is at most \(r\), and the preceding exact count gives
+\(|\mathcal C|=N_{\mathcal L,S}(r)\).  Thus this value is attainable.
+
+The attainable set is nonempty even when \(V_r\) is empty, because the
+empty column family has cardinality zero and rank zero.  We have proved
+that it is bounded above and contains \(N_{\mathcal L,S}(r)\).
+For a nonempty bounded set of natural numbers, the natural supremum is its
+largest element.  Together with the definition in
+\(\noderef{ProfileExtremal}\), this shows that the supremum is exactly
+\(N_{\mathcal L,S}(r)\).
+\end{proof}

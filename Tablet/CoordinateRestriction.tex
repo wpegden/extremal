@@ -1,0 +1,31 @@
+\begin{lemma}[Injective coordinate restriction]
+Let \(\mathcal C\subseteq F^{[n]}\) be a finite vector family over a
+field \(F\), put \(W=\langle\mathcal C\rangle\), and let
+\(t=\operatorname{rank}(\mathcal C)\).  There is an injection
+\(f:[t]\hookrightarrow[n]\) such that
+\[
+ W\longrightarrow F^{[t]},\qquad
+ x\longmapsto (x_{f(j)})_{j\in[t]},
+\]
+is injective.
+\end{lemma}
+\begin{proof}
+By \(\noderef{LinearRank}\), \(t=\dim_F W\).  If \(t=0\), take the unique
+map from the empty coordinate set; a zero-dimensional space contains only
+the zero vector, so the restriction map is injective.
+
+Suppose \(t>0\).  Choose a basis \(b_1,\ldots,b_t\) of the
+\(t\)-dimensional space \(W\), and form the \(n\)-by-\(t\) matrix \(A\)
+whose \(j\)-th column is \(b_j\).  Its
+columns are linearly independent, so \(A\) has column rank \(t\).
+Row reduction of this rank-\(t\) matrix has \(t\) pivot rows: equivalently,
+some \(t\) distinct rows \(f(1),\ldots,f(t)\) form a \(t\)-by-\(t\)
+submatrix \(A_f\) of rank \(t\).  Thus \(f\) is injective and \(A_f\) is
+invertible.
+
+If \(x\in W\) restricts to zero on the selected coordinates, write
+\(x=\sum_{j=1}^{t}a_jb_j\).  Restricting this equality gives
+\(A_f(a_1,\ldots,a_t)^{\mathsf T}=0\).  Invertibility of \(A_f\) forces
+every \(a_j=0\), and hence \(x=0\).  The kernel of the restriction map on
+\(W\) is therefore zero, which proves its injectivity.
+\end{proof}

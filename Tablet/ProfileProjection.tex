@@ -1,0 +1,30 @@
+\begin{lemma}[Profiles under coordinate restriction]
+Let \(\mathcal L=(L_i)_{i\in[s]}\) be a label family over a field \(F\),
+let \(f:[t]\hookrightarrow[n]\), and let \(x\in F^{[n]}\) have exact
+profile \((\mathcal L,\mathbf k)\).  Then the restricted vector
+\(x|_f=(x_{f(j)})_{j\in[t]}\) has exact profile
+\((\mathcal L,\mathbf k')\) for some
+\(\mathbf k'\preceq\mathbf k\).
+\end{lemma}
+\begin{proof}
+For each \(i\in[s]\), let
+\[
+ A_i=\{a\in[n]:x_a\in L_i\}.
+\]
+By \(\noderef{IsProfile}\), \(|A_i|=k_i\), and each coordinate of \(x\)
+is either zero or belongs to one of the \(L_i\).  Define
+\[
+ A'_i=\{j\in[t]:x_{f(j)}\in L_i\}
+      =f^{-1}(A_i)
+\quad\text{and}\quad k'_i=|A'_i|.
+\]
+Since \(f\) is injective, its restriction maps \(A'_i\) injectively into
+\(A_i\), so \(k'_i\leq k_i\) for every \(i\).  Hence
+\(\mathbf k'\preceq\mathbf k\).
+
+The set \(A'_i\) is exactly the set of coordinates of \(x|_f\) lying in
+\(L_i\), so that label occurs exactly \(k'_i\) times.  Moreover, every
+coordinate of \(x|_f\) is an unchanged coordinate of \(x\); the final
+clause of \(\noderef{IsProfile}\) therefore says it is either zero or lies
+in some \(L_i\).  Thus \(x|_f\) has the claimed exact profile.
+\end{proof}
