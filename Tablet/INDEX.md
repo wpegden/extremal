@@ -43,7 +43,7 @@
 | ExactProfileExtremalSandwich | lemma | proof | open | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileSaturation | lemma | proof | open | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
 | ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
-| ExactWeightCount | lemma | proof | open | - | Exact weight count | Preamble |
+| ExactWeightCount | lemma | proof | closed | - | Exact weight count | Preamble |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
 | FiniteProfileThreshold | lemma | proof | open | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 55 | **Open:** 55
+**Total:** 110 nodes | **Closed:** 56 | **Open:** 54
