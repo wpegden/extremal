@@ -16,7 +16,7 @@
 | AffineProfileStrictEquality | lemma | proof | open | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, ShiftedAffineSliceRecurrence, SupportRows |
 | AffineRank | definition | definition | closed | - | - | VectorFamily |
 | AffineRankPivot | lemma | proof | closed | - | Affine pivot | AffineRank |
-| AffineRankSandwich | lemma | proof | open | - | Linear--affine rank sandwich | AffineRank, LinearRank |
+| AffineRankSandwich | lemma | proof | closed | - | Linear--affine rank sandwich | AffineRank, LinearRank |
 | AttainableCardinalities | definition | definition | closed | - | - | VectorFamily |
 | CIdealBound | corollary | proof | open | - | The three ideal bounds | CoWeightExtremal, CoWeightIdealEquality, DownSetProfileEquality, IsProfileUnion, ProfileBoxSum, ProfileCountSum, ProfileExtremal, ProfileMultinomial, WeightExtremal, WeightIdealEquality |
 | CKZero | corollary | proof | open | - | The co-weight-zero extremal number and its rigidity | CoWeightIdealEquality, CoWeightZeroProjectionSaturation, FamilyRow, LinearRank, SparseTorusFunctional |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 69 | **Open:** 42
+**Total:** 111 nodes | **Closed:** 70 | **Open:** 41
