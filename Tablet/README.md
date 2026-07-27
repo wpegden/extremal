@@ -64,7 +64,6 @@
 | HyperplaneAlternatingTermBound | proof | Uniform bound for the alternating summands | open |
 | HyperplaneCoWeightLowerBound | proof | The \(l.\mathrm{spacecount}\) lower bound | open |
 | HyperplaneCorrection | definition | - | closed |
-| IsDownSet | definition | - | closed |
 | IsProfile | definition | - | closed |
 | IsProfileUnion | definition | - | closed |
 | IsShiftedProfile | definition | - | closed |
@@ -118,4 +117,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 56/113 closed
+**Summary:** 55/112 closed

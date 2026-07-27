@@ -18,7 +18,7 @@
 | AffineRankPivot | lemma | proof | open | - | Affine pivot | AffineRank |
 | AffineRankSandwich | lemma | proof | open | - | Linear--affine rank sandwich | AffineRank, LinearRank |
 | AttainableCardinalities | definition | definition | closed | - | - | VectorFamily |
-| CIdealBound | corollary | proof | open | - | The three ideal bounds | CoWeightIdealEquality, DownSetProfileEquality, IsDownSet, ProfileBoxSum, ProfileCountSum, ProfileMultinomial, WeightIdealEquality |
+| CIdealBound | corollary | proof | open | - | The three ideal bounds | CoWeightIdealEquality, DownSetProfileEquality, ProfileBoxSum, ProfileCountSum, ProfileMultinomial, WeightIdealEquality |
 | CKZero | corollary | proof | open | - | The co-weight-zero extremal number and its rigidity | CoWeightIdealEquality, CoWeightZeroProjectionSaturation, FamilyRow, SparseTorusFunctional |
 | CMultipleWeights | corollary | proof | open | - | Finite sets of profiles | FiniteProfileUnionUpperRigidity, FullProfileUnionCount, FullProfileUnionRankBounds, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | CoWeight | definition | definition | closed | - | - | Preamble |
@@ -33,7 +33,7 @@
 | CoordinateSlice | definition | definition | closed | - | - | VectorFamily |
 | CoordinateSumZero | definition | definition | closed | - | - | Preamble |
 | DeleteCoordinate | definition | definition | closed | - | - | VectorFamily |
-| DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, IsDownSet, LengthMonotonicity, ProfileCountSum, ProfileExtremal, ProfileProjection |
+| DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, LengthMonotonicity, ProfileCountSum, ProfileExtremal, ProfileProjection |
 | DualKernelIndependence | lemma | proof | open | - | Common kernel and dual independence | Preamble |
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
 | ExactCoWeightCount | lemma | proof | open | - | Exact co-weight count | CoWeight |
@@ -62,7 +62,6 @@
 | HyperplaneAlternatingTermBound | lemma | proof | open | - | Uniform bound for the alternating summands | HyperplaneAltTerm |
 | HyperplaneCoWeightLowerBound | lemma | proof | open | - | The \(l.\mathrm{spacecount}\) lower bound | CoWeightLayerSize, ExactHyperplaneCoWeightCount, HyperplaneAlternatingShape, HyperplaneAlternatingTermBound, UnimodalAlternatingSumBound |
 | HyperplaneCorrection | definition | definition | closed | - | - | Preamble |
-| IsDownSet | definition | definition | closed | - | - | Preamble |
 | IsProfile | definition | definition | closed | - | - | LabelFamily |
 | IsProfileUnion | definition | definition | closed | - | - | IsProfile |
 | IsShiftedProfile | definition | definition | closed | - | - | LabelFamily |
@@ -117,4 +116,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 113 nodes | **Closed:** 56 | **Open:** 57
+**Total:** 112 nodes | **Closed:** 55 | **Open:** 57

@@ -1,6 +1,5 @@
 import Tablet.CoWeightIdealEquality
 import Tablet.DownSetProfileEquality
-import Tablet.IsDownSet
 import Tablet.ProfileBoxSum
 import Tablet.ProfileCountSum
 import Tablet.ProfileMultinomial
