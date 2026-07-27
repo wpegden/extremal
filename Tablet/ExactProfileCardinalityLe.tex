@@ -1,0 +1,62 @@
+\begin{lemma}[Exact-profile families are bounded by the extremal number]
+Let \(F\) be a field, let \(\mathcal L\) be a label family, and let
+\(\mathcal C\) be a finite vector family all of whose columns have exact
+profile \((\mathcal L,\mathbf k)\).  If
+\(\operatorname{rank}(\mathcal C)\leq r\), then
+\[
+ |\mathcal C|
+ \leq\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\}).
+\]
+\end{lemma}
+\begin{proof}
+Set
+\[
+ A=\operatorname{AttainableCardinalities}
+   \bigl(\operatorname{rank},
+     \text{ ``exact profile in }\{\mathbf k\}\text{''},r\bigr).
+\]
+The family \(\mathcal C\), its rank hypothesis, and its exact-profile
+hypothesis witness directly from
+\(\noderef{AttainableCardinalities}\) that
+\(|\mathcal C|\in A\): an exact-\(\mathbf k\) column is an
+\((\mathcal L,\{\mathbf k\})\)-vector by
+\(\noderef{IsProfileUnion}\).
+
+We verify the boundedness needed for the natural supremum.  If
+\(m\in A\), choose a witnessing family \(\mathcal D\).  Since the
+profile set is the singleton \(\{\mathbf k\}\), every column of
+\(\mathcal D\) has exact profile \(\mathbf k\).  Put
+\(u=\operatorname{rank}(\mathcal D)\leq r\).  By
+\(\noderef{CoordinateRestriction}\), there are \(u\) ambient
+coordinates such that restriction to those coordinates is injective on
+the span of \(\mathcal D\), and hence on its column set.  Thus \(m\) is
+at most the number of possible restricted columns.
+
+For each restricted column, \(\noderef{ProfileProjection}\) supplies an
+exact profile \(\mathbf h\) with
+\(\mathbf h\preceq\mathbf k\).  These profiles range over the finite box
+\(\noderef{ProfileBox}\).  Iterating the append-zero injection of
+\(\noderef{LengthMonotonicity}\) from \(u\) rows to \(r\) rows shows
+that the number of such restricted vectors is at most the number of
+length-\(r\) vectors whose exact profile belongs to that box.  Exact
+profiles are disjoint by \(\noderef{ExactProfileUnique}\), so their
+cardinalities add.  Applying \(\noderef{ExactProfileCount}\) to every
+box profile yields
+\[
+ m\leq
+ \sum_{\mathbf h\preceq\mathbf k}
+   \binom r{\mathbf h}\mathcal L^{\mathbf h}
+ =B_{\mathcal L,\mathbf k}(r),
+\]
+where the last expression is \(\noderef{ProfileBoxSum}\).  This is a
+single finite bound independent of the row count of \(\mathcal D\), so
+\(A\) is bounded.
+
+We already know that \(A\) is nonempty because it contains
+\(|\mathcal C|\).  A nonempty bounded set of natural numbers has a
+largest element equal to its natural supremum.  Therefore every member
+of \(A\), in particular \(|\mathcal C|\), is at most \(\sup A\).
+By \(\noderef{ProfileExtremal}\), this supremum is
+\(\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})\), proving the
+claim.
+\end{proof}

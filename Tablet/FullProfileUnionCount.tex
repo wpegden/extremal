@@ -1,0 +1,40 @@
+\begin{lemma}[Counting a full finite profile union]
+Let \(F\) be a field, let \(\mathcal L\) be a label family, and let
+\(S\subseteq\mathbb Z_{\geq0}^{s}\) be finite.  A vector \(x\in F^{[n]}\)
+belongs to \(\mathcal V_n(\mathcal L,S)\) if and only if it is an
+\((\mathcal L,S)\)-vector.  Moreover,
+\[
+ |\mathcal V_n(\mathcal L,S)|
+ =
+ \sum_{\mathbf k\in S}
+   \binom n{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+\end{lemma}
+\begin{proof}
+Unfold the union in \(\noderef{FullProfileUnionFamily}\).
+A vector \(x\) belongs to it exactly when there is a
+\(\mathbf k\in S\) such that \(x\) belongs to
+\(\mathcal V_n(\mathcal L,\mathbf k)\).  By
+\(\noderef{FullProfileFamily}\), the latter membership is equivalent
+to \(x\) having exact profile \((\mathcal L,\mathbf k)\).  This is
+precisely the existential condition in
+\(\noderef{IsProfileUnion}\), proving the first assertion.
+
+For distinct \(\mathbf k,\mathbf h\in S\), the two full exact-profile
+families are disjoint.  Indeed, a vector in their intersection would
+have both exact profiles, contrary to
+\(\noderef{ExactProfileUnique}\).  The defining union is therefore a
+finite disjoint union, and its cardinality is the sum of the
+cardinalities of its exact-profile terms.  More explicitly, enumerate
+\(S\) and insert its full-profile terms one at a time.  Disjointness
+shows at every insertion that the union cardinality increases by the
+cardinality of the new term, and induction gives the sum over \(S\).
+
+For each \(\mathbf k\), \(\noderef{FullProfileFamily}\) identifies that
+term with the finite set of all exact-\(\mathbf k\) vectors, and
+\(\noderef{ExactProfileCount}\) gives its cardinality as
+\(\binom n{\mathbf k}\mathcal L^{\mathbf k}\).  Substitution in the
+finite disjoint-union sum proves the displayed formula.  In particular,
+the \(\mathbf0\)-summand, when present, is the single zero column
+identified in \(\noderef{ZeroProfileContribution}\).
+\end{proof}

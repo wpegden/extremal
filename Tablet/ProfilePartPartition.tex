@@ -1,0 +1,52 @@
+\begin{lemma}[Partition into exact-profile parts]
+Let \(S\subseteq\mathbb Z_{\geq0}^{s}\) be finite, and let every column
+of a finite vector family \(\mathcal C\) be an
+\((\mathcal L,S)\)-vector.  For \(\mathbf k\in S\), let
+\(\mathcal C_{\mathbf k}\) be its exact-\(\mathbf k\) part.  Then:
+\[
+\begin{gathered}
+ \operatorname{rows}(\mathcal C_{\mathbf k})
+   =\operatorname{rows}(\mathcal C),\qquad
+ x\in\mathcal C_{\mathbf k}
+ \Longleftrightarrow
+ x\in\mathcal C\ \hbox{and }x\hbox{ has exact profile }\mathbf k,\\
+ \operatorname{rank}(\mathcal C_{\mathbf k})
+   \leq\operatorname{rank}(\mathcal C),\\
+ \mathcal C_{\mathbf k}\cap\mathcal C_{\mathbf h}=\varnothing
+   \quad\text{for distinct }\mathbf k,\mathbf h\in S,\\
+ x\in\mathcal C
+ \Longleftrightarrow
+ \text{there is a }\mathbf k\in S
+   \text{ with }x\in\mathcal C_{\mathbf k},\\
+ |\mathcal C|=\sum_{\mathbf k\in S}|\mathcal C_{\mathbf k}|.
+\end{gathered}
+\]
+\end{lemma}
+\begin{proof}
+By \(\noderef{ProfilePart}\), filtering does not change the row count,
+and its membership rule is exactly the first displayed equivalence.
+In particular, the columns of each part form a subset of the columns of
+\(\mathcal C\).  Hence their span is a subspace of the span of
+\(\mathcal C\); taking dimensions in the definition
+\(\noderef{LinearRank}\) proves the rank inequality.
+
+If \(x\) belonged to both
+\(\mathcal C_{\mathbf k}\) and \(\mathcal C_{\mathbf h}\), the
+membership rule would give both exact profiles for the same vector.
+The uniqueness lemma \(\noderef{ExactProfileUnique}\) would then give
+\(\mathbf k=\mathbf h\).  Thus parts indexed by distinct profiles are
+disjoint.
+
+Now fix \(x\in\mathcal C\).  Its assumed
+\((\mathcal L,S)\)-admissibility and
+\(\noderef{IsProfileUnion}\) supply some \(\mathbf k\in S\) for which
+\(x\) has exact profile \(\mathbf k\).  The membership rule places
+\(x\) in \(\mathcal C_{\mathbf k}\).  Conversely, membership in any
+part includes membership in \(\mathcal C\) by that same rule.  This
+proves the covering equivalence.  The parts are finite, pairwise
+disjoint, and cover \(\mathcal C\), so finite additivity of cardinality
+gives the final sum.  Concretely, enumerate the finite set \(S\);
+at each insertion the new part is disjoint from the union of the
+preceding parts, so the cardinality increases by exactly the cardinality
+of that part.  Induction over the enumeration yields the displayed sum.
+\end{proof}

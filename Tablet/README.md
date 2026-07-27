@@ -42,15 +42,21 @@
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | open |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
+| ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | open |
 | ExactProfileCount | proof | Exact profile count | open |
 | ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | open |
+| ExactProfileUnique | proof | Uniqueness of exact profiles | closed |
 | ExactWeightCount | proof | Exact weight count | open |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
 | FamilyRow | definition | - | closed |
+| FiniteProfileThreshold | proof | A common threshold for finitely many nonzero profiles | open |
 | FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | closed |
 | FullProfileConstruction | proof | Full-profile lower constructions | open |
 | FullProfileFamily | definition | - | closed |
 | FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
+| FullProfileUnionCount | proof | Counting a full finite profile union | open |
+| FullProfileUnionFamily | definition | - | closed |
+| FullProfileUnionRankBounds | proof | Common-support rank bounds for finite profile unions | open |
 | HyperplaneAltTerm | definition | - | closed |
 | HyperplaneAlternatingShape | proof | Shape of the hyperplane alternating sequence | open |
 | HyperplaneAlternatingTermBound | proof | Uniform bound for the alternating summands | open |
@@ -83,6 +89,8 @@
 | ProfileDecrement | definition | - | closed |
 | ProfileExtremal | definition | - | closed |
 | ProfileMultinomial | definition | - | closed |
+| ProfilePart | definition | - | closed |
+| ProfilePartPartition | proof | Partition into exact-profile parts | open |
 | ProfileProjection | proof | Profiles under coordinate restriction | open |
 | ProfileSliceDecomposition | proof | Exact-profile slice decomposition | open |
 | ProfileSliceRankBound | proof | One-step rank bound for a slice | open |
@@ -108,5 +116,7 @@
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightZeroSpecialization | proof | Exact weight zero | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
+| ZeroProfileContribution | proof | Contribution of the zero profile | open |
+| ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 48/104 closed
+**Summary:** 52/114 closed

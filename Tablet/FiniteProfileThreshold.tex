@@ -1,0 +1,62 @@
+\begin{lemma}[A common threshold for finitely many nonzero profiles]
+Let \(S\subseteq\mathbb Z_{\geq0}^{s}\) be finite, let
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\) have positive entries, and
+suppose either \(s=1\) or every \(\lambda_i=1\).  There is an integer
+\(R\geq1\), chosen before the field and label family, such that
+\[
+ \|\mathbf k\|+2\leq R\qquad(\mathbf k\in S),
+\]
+and with the following uniform property.  For every field \(F\), every
+label family \(\mathcal L\) over \(F\) satisfying
+\(|L_i|=\lambda_i\), every \(r\geq R\), and every
+\(\mathbf k\in S\setminus\{\mathbf0\}\),
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =
+ \begin{cases}
+ \displaystyle\binom{r+1}{\mathbf k},
+   &(\mathcal L,\mathbf k)\text{ is shifted},\\[5pt]
+ \displaystyle\binom r{\mathbf k}\mathcal L^{\mathbf k},
+   &(\mathcal L,\mathbf k)\text{ is not shifted}.
+ \end{cases}
+\]
+In the shifted case, every exact-\(\mathbf k\) family of rank at most
+\(r\), on an arbitrary original row set, which attains this extremal
+cardinality has exactly \(r+1\) support rows.  In the nonshifted case,
+every such extremal family has exactly \(r\) support rows.
+\end{lemma}
+\begin{proof}
+Write \(S^*=S\setminus\{\mathbf0\}\).  If
+\(\mathbf k\in S^*\), then \(\|\mathbf k\|=\sum_i k_i>0\).  Indeed, a
+sum of nonnegative integers can vanish only when every summand
+vanishes, which would give \(\mathbf k=\mathbf0\), contrary to
+\(\mathbf k\in S^*\).
+
+For each \(\mathbf k\in S^*\), apply
+\(\noderef{TMainNonzero}\) to
+\(\mathbf k,\boldsymbol\lambda\).  Its hypotheses hold by the preceding
+positivity, the assumed positivity of every \(\lambda_i\), and the
+given one-list-or-all-singleton regime.  Choose one threshold
+\(Q_{\mathbf k}\geq1\) supplied by that theorem.  Crucially,
+\(Q_{\mathbf k}\) depends only on
+\(\mathbf k,\boldsymbol\lambda\), not on a field or a realization of
+the label sets.
+
+The sets \(S\) and \(S^*\) are finite.  Choose \(R\) to be the maximum
+of the finite set consisting of \(1\), all integers
+\(\|\mathbf k\|+2\) for \(\mathbf k\in S\), and all
+\(Q_{\mathbf k}\) for \(\mathbf k\in S^*\).  Thus \(R\geq1\), it
+satisfies the displayed size bound for every profile in \(S\), and
+\(R\geq Q_{\mathbf k}\) for every nonzero profile in \(S\).  Existence
+and the stated domination properties follow directly by taking the
+maximum of the displayed finite set of natural numbers.
+
+Now fix \(F,\mathcal L,r,\mathbf k\) as in the statement.  Since
+\(r\geq R\geq Q_{\mathbf k}\), both implications in
+\(\noderef{TMainNonzero}\) apply.  Its shifted implication gives the
+\(\binom{r+1}{\mathbf k}\) value and exactly \(r+1\) support rows for
+every arbitrary-row-count extremizer.  Its nonshifted implication gives
+the
+\(\binom r{\mathbf k}\mathcal L^{\mathbf k}\) value and exactly \(r\)
+support rows.  These are exactly the asserted uniform conclusions.
+\end{proof}

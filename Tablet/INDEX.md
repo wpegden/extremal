@@ -40,15 +40,21 @@
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
 | ExactCoWeightCount | lemma | proof | open | - | Exact co-weight count | CoWeight |
 | ExactHyperplaneCoWeightCount | lemma | proof | open | - | Exact co-weight layer count in a hyperplane | CoWeight, CoWeightLayerSize, HyperplaneCorrection, NonzeroDotProductCount |
+| ExactProfileCardinalityLe | lemma | proof | open | - | Exact-profile families are bounded by the extremal number | AttainableCardinalities, CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfileUnion, LengthMonotonicity, ProfileBox, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileCount | lemma | proof | open | - | Exact profile count | IsProfile, LabelFamily, LabelProduct, ProfileMultinomial |
 | ExactProfileExtremalSandwich | lemma | proof | open | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBox, ProfileBoxSum, ProfileExtremal, ProfileProjection |
+| ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
 | ExactWeightCount | lemma | proof | open | - | Exact weight count | Weight |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
+| FiniteProfileThreshold | lemma | proof | open | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
 | FixedCoordinateSliceDeletion | lemma | proof | closed | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
 | FullProfileConstruction | lemma | proof | open | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |
 | FullProfileFamily | definition | definition | closed | - | - | IsProfile, VectorFamily |
 | FullProfileLinearRankBound | lemma | proof | closed | - | Ambient rank bound for a full profile family | FullProfileFamily, LinearRank |
+| FullProfileUnionCount | lemma | proof | open | - | Counting a full finite profile union | ExactProfileCount, ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, IsProfileUnion, ZeroProfileContribution |
+| FullProfileUnionFamily | definition | definition | closed | - | - | FullProfileFamily |
+| FullProfileUnionRankBounds | lemma | proof | open | - | Common-support rank bounds for finite profile unions | FullProfileUnionFamily, IsShiftedProfile, LinearRank, ShiftedFullProfileRankBound, ZeroProfileContribution |
 | HyperplaneAltTerm | definition | definition | closed | - | - | Preamble |
 | HyperplaneAlternatingShape | lemma | proof | open | - | Shape of the hyperplane alternating sequence | HyperplaneAltTerm |
 | HyperplaneAlternatingTermBound | lemma | proof | open | - | Uniform bound for the alternating summands | HyperplaneAltTerm |
@@ -82,6 +88,8 @@
 | ProfileDecrement | definition | definition | closed | - | - | Preamble |
 | ProfileExtremal | definition | definition | closed | - | - | AttainableCardinalities, IsProfileUnion, LinearRank |
 | ProfileMultinomial | definition | definition | closed | - | - | Preamble |
+| ProfilePart | definition | definition | closed | - | - | IsProfile, VectorFamily |
+| ProfilePartPartition | lemma | proof | open | - | Partition into exact-profile parts | ExactProfileUnique, IsProfileUnion, LinearRank, ProfilePart |
 | ProfileProjection | lemma | proof | open | - | Profiles under coordinate restriction | IsProfile, LabelFamily |
 | ProfileSliceDecomposition | lemma | proof | open | - | Exact-profile slice decomposition | CoordinateSlice, DeleteCoordinate, IsProfile, LabelFamily, ProfileDecrement |
 | ProfileSliceRankBound | lemma | proof | open | - | One-step rank bound for a slice | AffineRankPivot, FixedCoordinateSliceDeletion |
@@ -107,5 +115,7 @@
 | WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, WeightExtremal |
 | WeightZeroSpecialization | lemma | proof | open | - | Exact weight zero | WeightExtremal, WeightIdealEquality |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
+| ZeroProfileContribution | lemma | proof | open | - | Contribution of the zero profile | ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, ProfilePart, ZeroProfileIff |
+| ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 104 nodes | **Closed:** 48 | **Open:** 56
+**Total:** 114 nodes | **Closed:** 52 | **Open:** 62

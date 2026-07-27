@@ -1,0 +1,60 @@
+\begin{lemma}[Common-support rank bounds for finite profile unions]
+Let \(F\) be a field, let \(\mathcal L\) be a label family, let \(S\) be
+a finite profile set, and let \(r\geq0\).  The full union on \(r\)
+common rows satisfies
+\[
+ \operatorname{rank}\bigl(\mathcal V_r(\mathcal L,S)\bigr)\leq r.
+\]
+If every \((\mathcal L,\mathbf k)\) with
+\(\mathbf k\in S\setminus\{\mathbf0\}\) is shifted, then every column
+of \(\mathcal V_{r+1}(\mathcal L,S)\) satisfies
+\[
+ \sum_{j\in[r+1]}x_j=0,
+\]
+and
+\[
+ \operatorname{rank}
+   \bigl(\mathcal V_{r+1}(\mathcal L,S)\bigr)\leq r.
+\]
+\end{lemma}
+\begin{proof}
+Every column of \(\mathcal V_r(\mathcal L,S)\) lies in the
+\(r\)-dimensional vector space \(F^{[r]}\).  Its span is a subspace of
+that ambient space, so its dimension is at most \(r\).  By the
+definition \(\noderef{LinearRank}\), this is the first rank inequality.
+
+Assume now that every nonzero profile in \(S\) is shifted, and take a
+column \(x\) of \(\mathcal V_{r+1}(\mathcal L,S)\).  The union
+definition \(\noderef{FullProfileUnionFamily}\) supplies
+\(\mathbf k\in S\) such that
+\[
+ x\in\mathcal V_{r+1}(\mathcal L,\mathbf k).
+\]
+If \(\mathbf k=\mathbf0\), the full zero-profile clause of
+\(\noderef{ZeroProfileContribution}\) gives \(x=\mathbf0\), so its
+coordinate sum is zero.  If \(\mathbf k\ne\mathbf0\), then
+\(\mathbf k\in S\setminus\{\mathbf0\}\) and the hypothesis says it is
+shifted.  The pointwise clause of
+\(\noderef{ShiftedFullProfileRankBound}\) applied to the displayed
+membership gives \(\sum_jx_j=0\).  Hence every column of the full union
+lies in the sum-zero hyperplane
+\[
+ H=\{y\in F^{[r+1]}:\sum_jy_j=0\}.
+\]
+
+Let \(\sigma(y)=\sum_jy_j\), and fix a standard coordinate vector
+\(e\), so that \(\sigma(e)=1\).  Every \(y\in F^{[r+1]}\) has the
+decomposition
+\[
+ y=\bigl(y-\sigma(y)e\bigr)+\sigma(y)e,
+\]
+whose first term lies in \(H=\ker\sigma\) and whose second term lies in
+\(Fe\).  The intersection \(H\cap Fe\) is zero, because
+\(\sigma(ae)=a\).  Thus
+\(F^{[r+1]}=H\oplus Fe\).  Additivity of dimension for this direct sum
+gives
+\((r+1)=\dim H+1\), hence \(\dim H=r\).  The span of all union columns
+is contained in \(H\), so its dimension is at most \(r\).
+\(\noderef{LinearRank}\) converts this dimension statement into the
+second rank inequality.
+\end{proof}

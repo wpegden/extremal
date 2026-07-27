@@ -1,0 +1,25 @@
+\begin{lemma}[The zero profile]
+Let \(\mathcal L=(L_i)_{i\in[s]}\) be a label family over a type with
+zero.  A vector \(x\in F^{[n]}\) has exact profile
+\((\mathcal L,\mathbf0)\) if and only if \(x=\mathbf0\).
+\end{lemma}
+\begin{proof}
+Suppose first that \(x\) has exact zero profile.  Fix a coordinate
+\(j\).  The final clause of \(\noderef{IsProfile}\) says that either
+\(x_j=0\), or \(x_j\in L_i\) for some \(i\).  In the latter case,
+\(j\) belongs to the set
+\[
+ A_i=\{a\in[n]:x_a\in L_i\}.
+\]
+But the first clause of \(\noderef{IsProfile}\) gives
+\(|A_i|=0\), which is impossible for a set containing \(j\).
+Consequently \(x_j=0\).  This holds for every \(j\), hence
+\(x=\mathbf0\).
+
+Conversely, let \(x=\mathbf0\).  No coordinate of \(x\) lies in any
+\(L_i\), because every label set excludes zero by
+\(\noderef{LabelFamily}\).  Every label-coordinate set therefore has
+cardinality zero, and every coordinate satisfies the zero alternative
+in the final clause of \(\noderef{IsProfile}\).  Thus \(x\) has exact
+profile \((\mathcal L,\mathbf0)\).
+\end{proof}
