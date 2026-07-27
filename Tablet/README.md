@@ -36,7 +36,7 @@
 | CoordinateSumZero | definition | - | closed |
 | DeleteCoordinate | definition | - | closed |
 | DownSetProfileEquality | proof | Down-set profile ideal bound | open |
-| DualKernelIndependence | proof | Common kernel and dual independence | open |
+| DualKernelIndependence | proof | Common kernel and dual independence | closed |
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | open |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 60/110 closed
+**Summary:** 61/110 closed
