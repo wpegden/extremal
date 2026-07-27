@@ -43,7 +43,7 @@
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
 | ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | closed |
 | ExactProfileCount | proof | Exact profile count | closed |
-| ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | open |
+| ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | closed |
 | ExactProfileSaturation | proof | Saturation on the support | open |
 | ExactProfileUnique | proof | Uniqueness of exact profiles | closed |
 | ExactWeightCount | proof | Exact weight count | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 78/111 closed
+**Summary:** 79/111 closed
