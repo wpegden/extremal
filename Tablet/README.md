@@ -35,13 +35,14 @@
 | CoordinateSlice | definition | - | closed |
 | CoordinateSumZero | definition | - | closed |
 | DeleteCoordinate | definition | - | closed |
+| DependentFunctionFiberCount | proof | Dependent function fiber count | closed |
 | DownSetProfileEquality | proof | Down-set profile ideal bound | open |
 | DualKernelIndependence | proof | Common kernel and dual independence | closed |
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | closed |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
 | ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | open |
-| ExactProfileCount | proof | Exact profile count | open |
+| ExactProfileCount | proof | Exact profile count | closed |
 | ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | open |
 | ExactProfileSaturation | proof | Saturation on the support | open |
 | ExactProfileUnique | proof | Uniqueness of exact profiles | closed |
@@ -115,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 66/110 closed
+**Summary:** 68/111 closed

@@ -1,0 +1,48 @@
+\begin{helper}[Dependent function fiber count]
+Let \(A\) and \(I\) be finite sets, let \((B_i)_{i\in I}\) be a
+family of finite sets, and let \(k_i\geq0\) satisfy
+\(\sum_{i\in I}k_i=|A|\).  The number of functions
+\[
+ f:A\longrightarrow\bigsqcup_{i\in I}B_i
+\]
+for which exactly \(k_i\) elements of \(A\) are sent into the summand
+\(B_i\), for every \(i\), is
+\[
+ \binom{|A|}{(k_i)_{i\in I}}\prod_{i\in I}|B_i|^{k_i}.
+\]
+\end{helper}
+\begin{proof}
+First count only the summand-index functions \(c:A\to I\) with fibers
+of sizes \(k_i\).  Choose one such function \(c_0\): identify \(A\)
+with the disjoint union of sets of sizes \(k_i\), and send the \(i\)-th
+part to \(i\).  The permutation group of \(A\) acts on functions
+\(A\to I\) by precomposition.  Its orbit through \(c_0\) is exactly the
+set of functions with the prescribed fiber sizes.  Indeed,
+precomposition preserves every fiber size.  Conversely, if \(c\) has
+the same fiber sizes as \(c_0\), choose a bijection from \(c^{-1}(i)\)
+to \(c_0^{-1}(i)\) for every \(i\); their disjoint union is a
+permutation of \(A\) carrying \(c_0\) to \(c\).
+
+The stabilizer of \(c_0\) consists precisely of the independent
+permutations within its fibers, so it has cardinality
+\(\prod_i k_i!\).  Orbit--stabilizer and \(|\operatorname{Sym}(A)|
+=|A|!\) therefore give
+\[
+ |\operatorname{Orb}(c_0)|\prod_i k_i!=|A|!.
+\]
+Since each factorial is positive, cancellation and the factorial
+formula for the multinomial coefficient show that the number of
+admissible index functions is
+\(\binom{|A|}{(k_i)_{i\in I}}\).
+
+Fix such an index function \(c\).  A function into the disjoint union
+lying over \(c\) is exactly an independent choice of an element of
+\(B_{c(a)}\) for every \(a\in A\).  Its number of choices is
+\[
+ \prod_{a\in A}|B_{c(a)}|
+ =\prod_{i\in I}|B_i|^{|c^{-1}(i)|}
+ =\prod_{i\in I}|B_i|^{k_i}.
+\]
+This number is the same for every admissible \(c\).  Multiplying it by
+the number of admissible index functions proves the formula.
+\end{proof}
