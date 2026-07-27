@@ -74,7 +74,7 @@
 | NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | open |
 | NonzeroDotProductCount | proof | Nonzero dot-product count | open |
 | NonzeroLabelFamily | definition | - | closed |
-| NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | open |
+| NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | closed |
 | NonzeroLabelSpecializationIdentities | proof | One-list cardinality and counting identities | closed |
 | NonzeroProfileWeightEquivalence | proof | Exact profile equals exact weight | closed |
 | OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | open |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 62/110 closed
+**Summary:** 63/110 closed
