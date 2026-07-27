@@ -1,0 +1,179 @@
+\begin{lemma}[Finite-profile upper bounds and equality structure]
+Let \(S\subseteq\mathbb Z_{\geq0}^{s}\) be finite and nonempty, let
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\) have positive entries,
+and suppose either \(s=1\) or every \(\lambda_i=1\).  There is an
+integer \(R\geq1\), chosen from \(S\) and
+\(\boldsymbol\lambda\) before the field, with the following property.
+For every field \(F\), every label family \(\mathcal L\) satisfying
+\(|L_i|=\lambda_i\), and every \(r\geq R\):
+
+If every \((\mathcal L,\mathbf k)\) with
+\(\mathbf k\in S\setminus\{\mathbf0\}\) is shifted, then
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,S)
+ \leq\sum_{\mathbf k\in S}\binom{r+1}{\mathbf k}.
+\tag{1}
+\]
+If an \((\mathcal L,S)\)-family \(\mathcal C\) of rank at most \(r\)
+attains the right side of (1), then for every nonzero
+\(\mathbf k\in S\),
+\[
+ |\mathcal C_{\mathbf k}|=\binom{r+1}{\mathbf k},\qquad
+ \operatorname{rank}(\mathcal C_{\mathbf k})=r,\qquad
+ |\operatorname{supp}(\mathcal C_{\mathbf k})|=r+1,
+\tag{2}
+\]
+and all the supports in (2) are identical.
+
+If instead every such nonzero profile is not shifted, then
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,S)
+ \leq\sum_{\mathbf k\in S}
+   \binom r{\mathbf k}\mathcal L^{\mathbf k}.
+\tag{3}
+\]
+Equality for an \((\mathcal L,S)\)-family \(\mathcal C\) of rank at
+most \(r\) implies, for every nonzero \(\mathbf k\in S\),
+\[
+ |\mathcal C_{\mathbf k}|
+   =\binom r{\mathbf k}\mathcal L^{\mathbf k},\qquad
+ \operatorname{rank}(\mathcal C_{\mathbf k})=r,\qquad
+ |\operatorname{supp}(\mathcal C_{\mathbf k})|=r,
+\tag{4}
+\]
+and again all these supports are identical.
+\end{lemma}
+\begin{proof}
+Take \(R\) from \(\noderef{FiniteProfileThreshold}\).  In addition to
+the exact-profile formulas and rigidity in that result, we shall use
+its inequality
+\[
+ \|\mathbf k\|+2\leq R\leq r
+ \qquad(\mathbf k\in S).
+\tag{5}
+\]
+Fix \(F,\mathcal L,r\) as in the statement.
+The assumed identities \(|L_i|=\lambda_i\) turn the cardinality regime
+into the realized-label regime needed below: either \(s=1\), or every
+\(|L_i|=1\).
+
+We first bound an arbitrary \((\mathcal L,S)\)-family
+\(\mathcal C\) of rank at most \(r\).  Apply
+\(\noderef{ProfilePartPartition}\).  It gives
+\[
+ |\mathcal C|=\sum_{\mathbf k\in S}|\mathcal C_{\mathbf k}|,
+\qquad
+ \operatorname{rank}(\mathcal C_{\mathbf k})
+ \leq\operatorname{rank}(\mathcal C)\leq r,
+\tag{6}
+\]
+and every column of \(\mathcal C_{\mathbf k}\) has exact profile
+\(\mathbf k\).  For \(\mathbf k\ne\mathbf0\),
+\(\noderef{ExactProfileCardinalityLe}\) and
+\(\noderef{FiniteProfileThreshold}\) therefore give
+\[
+ |\mathcal C_{\mathbf k}|
+ \leq
+ \begin{cases}
+ \binom{r+1}{\mathbf k},&
+   (\mathcal L,\mathbf k)\text{ shifted},\\[3pt]
+ \binom r{\mathbf k}\mathcal L^{\mathbf k},&
+   (\mathcal L,\mathbf k)\text{ not shifted}.
+ \end{cases}
+\tag{7}
+\]
+
+For \(\mathbf k=\mathbf0\), every column of the corresponding part is
+the zero vector by \(\noderef{ZeroProfileIff}\), so that part has at
+most one column.  This is exactly its proposed term in either sum:
+\(\binom{r+1}{\mathbf0}=1\), and
+\(\binom r{\mathbf0}\mathcal L^{\mathbf0}=1\), directly from
+\(\noderef{ProfileMultinomial}\) and \(\noderef{LabelProduct}\).
+Summing (7), together with this zero-profile bound, in (6) proves the
+claimed bound for every admissible family in each of the two uniform
+regimes.  Hence the attainable cardinalities in
+\(\noderef{ProfileExtremal}\) are bounded by the corresponding finite
+sum.  The attainable set is nonempty because the empty column family
+is admissible.  A nonempty bounded set of natural numbers has a largest
+element equal to its natural supremum, so that supremum is at most the
+same finite sum.  This gives (1) and (3).
+
+Assume equality in the shifted sum.  In (6)--(7) every summand is a
+natural number bounded above by its corresponding summand in (1), and
+the sums are equal.  Applying
+\(\noderef{FinsetSummandEquality}\) gives
+\[
+ |\mathcal C_{\mathbf k}|=\binom{r+1}{\mathbf k}
+ \quad\text{for every }\mathbf k\in S.
+\tag{8}
+\]
+For nonzero \(\mathbf k\), the shifted clause of
+\(\noderef{FiniteProfileThreshold}\), applied to the exact-profile
+part using (6) and (8), yields
+\[
+ |\operatorname{supp}(\mathcal C_{\mathbf k})|=r+1.
+\tag{9}
+\]
+Shiftedness in \(\noderef{IsShiftedProfile}\) says in particular that
+every label set is a singleton.  Thus
+\(\mathcal L^{\mathbf k}=1\) by
+\(\noderef{LabelProduct}\), and (8) equals
+\[
+ \binom{r+1}{\mathbf k}\mathcal L^{\mathbf k}.
+\tag{10}
+\]
+By (5), \(\|\mathbf k\|<r+1\).  The hypotheses (8)--(10), (9), and
+the exact-profile clause in (6) now meet
+\(\noderef{ExactProfileSaturation}\) with \(t=r+1\).  Its shifted
+rank conclusion gives
+\[
+ \operatorname{rank}(\mathcal C_{\mathbf k})=(r+1)-1=r.
+\tag{11}
+\]
+This proves all three numerical assertions in (2).
+
+The same argument in the uniformly nonshifted regime gives, by
+\(\noderef{FinsetSummandEquality}\),
+\[
+ |\mathcal C_{\mathbf k}|
+ =\binom r{\mathbf k}\mathcal L^{\mathbf k}.
+\tag{12}
+\]
+The nonshifted rigidity clause of
+\(\noderef{FiniteProfileThreshold}\) gives support size \(r\).
+Inequality (5) gives \(\|\mathbf k\|<r\), so
+\(\noderef{ExactProfileSaturation}\), now with \(t=r\), applies
+directly to (12) and gives rank \(r\).  This proves (4).
+
+It remains to prove the asserted coincidence of supports; the argument
+is identical in the two regimes.  Fix nonzero
+\(\mathbf k,\mathbf h\in S\).  By
+\(\noderef{ProfilePartPartition}\), the columns of each part are
+columns of \(\mathcal C\), so
+\[
+ \langle\mathcal C_{\mathbf k}\rangle
+ \subseteq\langle\mathcal C\rangle,\qquad
+ \langle\mathcal C_{\mathbf h}\rangle
+ \subseteq\langle\mathcal C\rangle.
+\tag{13}
+\]
+The part spans have dimension \(r\) by (11) or (4), while the total
+span has dimension at most \(r\).  Each inclusion in (13) is therefore
+an equality: a proper inclusion of finite-dimensional vector spaces
+strictly increases dimension.  Hence the two part spans are equal.
+
+Suppose a row \(j\) belongs to
+\(\operatorname{supp}(\mathcal C_{\mathbf h})\) but not to
+\(\operatorname{supp}(\mathcal C_{\mathbf k})\).
+By \(\noderef{SupportRowsCharacterization}\), some
+\(x\in\mathcal C_{\mathbf h}\) has \(x_j\ne0\), while every column of
+\(\mathcal C_{\mathbf k}\) is zero in row \(j\).  Evaluation at \(j\)
+is linear, so every vector in
+\(\langle\mathcal C_{\mathbf k}\rangle\) is zero there.  But
+\(x\in\langle\mathcal C_{\mathbf h}\rangle
+=\langle\mathcal C_{\mathbf k}\rangle\), a contradiction.  Thus the
+support for \(\mathbf h\) is contained in that for \(\mathbf k\);
+interchanging them gives the reverse containment.  Their supports are
+equal.  Since the pair was arbitrary, all nonzero-profile supports
+coincide, completing both equality analyses.
+\end{proof}

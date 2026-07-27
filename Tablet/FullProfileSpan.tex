@@ -1,0 +1,110 @@
+\begin{lemma}[Span of a full nonzero profile]
+Let \(F\) be a field, let \(\mathcal L=(L_i)_{i\in[s]}\) be a label
+family, and let \(\mathbf k\) have total weight
+\[
+ 0<\|\mathbf k\|:=\sum_i k_i<n.
+\]
+Suppose either \(s=1\) or every \(L_i\) is a singleton.  Then
+\[
+ H_n(F)\subseteq
+ \left\langle\mathcal V_n(\mathcal L,\mathbf k)\right\rangle .
+\]
+Moreover:
+\[
+\begin{array}{ll}
+(\mathcal L,\mathbf k)\text{ shifted}
+&\Longrightarrow\
+\left\langle\mathcal V_n(\mathcal L,\mathbf k)\right\rangle=H_n(F),
+\quad
+\operatorname{rank}\mathcal V_n(\mathcal L,\mathbf k)=n-1,\\[3pt]
+(\mathcal L,\mathbf k)\text{ not shifted}
+&\Longrightarrow\
+\left\langle\mathcal V_n(\mathcal L,\mathbf k)\right\rangle=F^{[n]},
+\quad
+\operatorname{rank}\mathcal V_n(\mathcal L,\mathbf k)=n.
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+Put \(m=\|\mathbf k\|\).  Since \(m>0\), choose an active index \(i\)
+with \(k_i>0\), and choose \(a\in L_i\), possible by
+\(\noderef{LabelFamily}\).  The same definition gives \(a\ne0\).
+Fix distinct coordinates \(p,q\in[n]\).  Place \(a\) at \(p\), reserve
+\(q\) for zero, and distribute the remaining \(m-1\) required labels
+over coordinates outside \(\{p,q\}\).  This is possible because
+\[
+ m<n\quad\Longrightarrow\quad m-1\leq n-2.
+\]
+More explicitly, use \(k_i-1\) of those coordinates for labels in
+\(L_i\), use \(k_h\) for labels in each \(L_h\) with \(h\ne i\), choose
+one label from every required nonempty label set, and put zero
+elsewhere.  The resulting vector \(x\) satisfies the two clauses of
+\(\noderef{IsProfile}\), hence belongs to the full family by
+\(\noderef{FullProfileFamily}\).
+
+Let \(x'\) be obtained by moving the entry \(a\) from \(p\) to the
+reserved coordinate \(q\), leaving every other coordinate fixed.
+It has the same exact profile, so it too is a column of the full
+family.  Their difference is
+\[
+ x-x'=a(e_p-e_q).
+\]
+Both columns lie in their linear span and \(a\ne0\); consequently
+\(e_p-e_q\) belongs to that span for every pair \(p\ne q\).
+
+These differences span \(H_n(F)\) from
+\(\noderef{CoordinateSumZero}\).  Indeed, fix a base coordinate
+\(q_0\).  If \(y\in H_n(F)\), then
+\[
+ y=\sum_{p\ne q_0}y_p(e_p-e_{q_0}),
+\]
+because the coefficient at \(p\ne q_0\) is \(y_p\), while the
+coefficient at \(q_0\) is
+\(-\sum_{p\ne q_0}y_p=y_{q_0}\).  This proves the first inclusion.
+It also shows directly that \(H_n(F)\) has basis
+\(\{e_p-e_{q_0}:p\ne q_0\}\), hence dimension \(n-1\).  Notice that
+\(m>0\) and \(m<n\) imply \(n\geq2\), so the chosen base coordinate
+exists.
+
+Suppose first that the profile is shifted.  By
+\(\noderef{IsShiftedProfile}\), there are labels \(\ell_i\) with
+\(L_i=\{\ell_i\}\) and \(\sum_i k_i\ell_i=0\).  For any exact-profile
+column, partitioning its coordinate sum by label set as prescribed by
+\(\noderef{IsProfile}\) gives
+\[
+ \sum_jx_j=\sum_i k_i\ell_i=0.
+\]
+Thus every column, and hence its span, lies in \(H_n(F)\).  Together
+with the already proved reverse inclusion this gives equality of
+spans.  The dimension computation above and
+\(\noderef{LinearRank}\) give rank \(n-1\).
+
+Now suppose the profile is not shifted.  If every \(L_i\) is a
+singleton, write \(L_i=\{\ell_i\}\), using nonemptiness and cardinality
+one from \(\noderef{LabelFamily}\).  Every exact-profile column has the
+same coordinate sum
+\[
+ c=\sum_i k_i\ell_i.
+\]
+The assumption of nonshiftedness and
+\(\noderef{IsShiftedProfile}\) give \(c\ne0\).  Choose any column \(x\);
+one exists by the explicit construction above.  Then
+\(x\notin H_n(F)\).  Since \(H_n(F)\) has codimension one and is
+already contained in the column span, adjoining \(x\) gives all of
+\(F^{[n]}\).
+
+It remains to handle the other permitted nonshifted case.  The regime
+then forces \(s=1\), and the unique label set contains two distinct
+elements \(a,b\): it is nonempty by \(\noderef{LabelFamily}\), and if
+it had cardinality one the preceding singleton case would apply.
+Choose an exact-profile column having label \(a\) at a fixed active
+coordinate \(p\), and keep its support fixed while changing just that
+entry to \(b\).  Both vectors have the same one-list exact profile by
+\(\noderef{IsProfile}\), and their difference is
+\((a-b)e_p\).  Since \(a-b\ne0\), the column span contains \(e_p\).
+This vector has coordinate sum \(1\), so it does not lie in
+\(H_n(F)\).  Again the already contained codimension-one subspace plus
+this vector is the full coordinate space.  In both nonshifted
+subcases the span is therefore \(F^{[n]}\), whose dimension is \(n\);
+\(\noderef{LinearRank}\) gives the asserted rank.
+\end{proof}

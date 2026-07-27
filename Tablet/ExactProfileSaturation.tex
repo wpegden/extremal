@@ -1,0 +1,97 @@
+\begin{lemma}[Saturation on the support]
+Let \(F\) be a field, let \(\mathcal L\) be a label family in the
+one-list or all-singleton regime, and let every column of a finite
+vector family \(\mathcal C\) have exact profile
+\((\mathcal L,\mathbf k)\).  Put
+\[
+ t=|\operatorname{supp}(\mathcal C)|.
+\]
+Suppose
+\[
+ 0<\|\mathbf k\|<t,\qquad
+ |\mathcal C|=\binom t{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+Then
+\[
+ \mathcal C|_{\operatorname{supp}}
+   =\mathcal V_t(\mathcal L,\mathbf k)
+\]
+as finite vector families on the reindexed support, and restriction
+preserves linear rank.  Consequently,
+\[
+\operatorname{rank}(\mathcal C)=
+\begin{cases}
+t-1,&(\mathcal L,\mathbf k)\text{ is shifted},\\
+t,&(\mathcal L,\mathbf k)\text{ is not shifted}.
+\end{cases}
+\]
+\end{lemma}
+\begin{proof}
+Use the support equivalence fixed in
+\(\noderef{SupportRestriction}\), and denote the resulting coordinate
+restriction map by \(\rho\).  We first prove that \(\rho\) is injective
+on the columns of \(\mathcal C\).  If a row \(j\) is outside
+\(\operatorname{supp}(\mathcal C)\), the equivalence in
+\(\noderef{SupportRowsCharacterization}\) says that no column is
+nonzero at \(j\); hence every column is zero there.  If
+\(\rho(x)=\rho(y)\), then \(x\) and \(y\) agree on every support row,
+and both are zero on every other row.  Therefore \(x=y\).
+It follows that
+\[
+ |\mathcal C|_{\operatorname{supp}}|=|\mathcal C|.
+\tag{1}
+\]
+
+Coordinate reindexing preserves exact profiles.  Indeed, for every
+label index \(i\), \(\rho\) bijects the set of support coordinates at
+which \(x\) lies in \(L_i\) with the corresponding set for
+\(\rho(x)\).  Coordinates outside the support are zero, and zero lies
+in no \(L_i\) by \(\noderef{LabelFamily}\), so deleting them changes
+none of these counts.  The zero-or-label clause of
+\(\noderef{IsProfile}\) is also preserved coordinate by coordinate.
+Thus every column of
+\(\mathcal C|_{\operatorname{supp}}\) has exact profile
+\((\mathcal L,\mathbf k)\).  By the defining membership property of
+\(\noderef{FullProfileFamily}\),
+\[
+ \mathcal C|_{\operatorname{supp}}
+ \subseteq\mathcal V_t(\mathcal L,\mathbf k).
+\tag{2}
+\]
+
+The cardinality clause of
+\(\noderef{FullProfileConstruction}\) gives
+\[
+ |\mathcal V_t(\mathcal L,\mathbf k)|
+ =\binom t{\mathbf k}\mathcal L^{\mathbf k}
+ =|\mathcal C|.
+\tag{3}
+\]
+Equations (1)--(3) say that the finite set on the left of (2) is a
+subset of the finite set on the right with the same cardinality.
+Therefore (2) is equality.  This proves saturation.
+
+We next compare spans.  Restriction to the support is a linear map and
+sends the original columns onto the restricted columns.  Conversely,
+extend a vector on the support by zero on every nonsupport row.  This
+is a linear map, is inverse to restriction on the restricted
+coordinate space, and sends each restricted column back to its unique
+original column; uniqueness uses the injectivity already proved.
+The two maps consequently restrict to mutually inverse linear maps
+between the two column spans.  Their dimensions are equal, so
+\[
+ \operatorname{rank}(\mathcal C)
+ =\operatorname{rank}
+   (\mathcal C|_{\operatorname{supp}})
+\]
+by \(\noderef{LinearRank}\).
+
+Finally apply \(\noderef{FullProfileSpan}\) with \(n=t\).  Its positive
+weight and strict-fit hypotheses are exactly the two assumed
+inequalities, and its regime hypothesis is the one in this lemma.
+Saturation identifies the restricted family with the full family to
+which that result applies.  In the shifted case it has rank \(t-1\);
+in the nonshifted case it has rank \(t\).  The rank equality just
+proved transfers these two values back to \(\mathcal C\), completing
+the proof.
+\end{proof}

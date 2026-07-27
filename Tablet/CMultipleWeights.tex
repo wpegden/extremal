@@ -1,0 +1,148 @@
+\begin{corollary}[Finite sets of profiles]
+Fix a finite nonempty set
+\(S\subseteq\mathbb Z_{\geq0}^{s}\), put
+\(S^*=S\setminus\{\mathbf0\}\), and fix positive label cardinalities
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\).  Suppose either \(s=1\)
+or every \(\lambda_i=1\).  There is an integer
+\(R_S=R(S,\boldsymbol\lambda)\geq1\), chosen before the field, with the
+following property.
+
+Let \(F\) be any field and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family over \(F\) satisfying
+\(|L_i|=\lambda_i\).  Suppose further that either every
+\((\mathcal L,\mathbf k)\) with \(\mathbf k\in S^*\) is shifted, or
+every such pair is not shifted.  Then, for every \(r\geq R_S\),
+\[
+\operatorname{ex}_{F,\mathcal L}(r,S)=
+\begin{cases}
+1,&S^*=\varnothing,\\[4pt]
+\displaystyle\sum_{\mathbf k\in S}
+  \binom{r+1}{\mathbf k},
+&S^*\ne\varnothing\text{ and every }
+  (\mathcal L,\mathbf k),\ \mathbf k\in S^*,\text{ is shifted},\\[9pt]
+\displaystyle\sum_{\mathbf k\in S}
+  \binom r{\mathbf k}\mathcal L^{\mathbf k},
+&S^*\ne\varnothing\text{ and every }
+  (\mathcal L,\mathbf k),\ \mathbf k\in S^*,\text{ is not shifted}.
+\end{cases}
+\]
+Moreover, in the second case every extremal
+\((\mathcal L,S)\)-family, on an arbitrary original row set, has
+exactly \(r+1\) support rows; in the third case every such extremal
+family has exactly \(r\) support rows.
+\end{corollary}
+\begin{proof}
+Take \(R_S\) from
+\(\noderef{FiniteProfileUnionUpperRigidity}\).  It depends only on
+\(S\) and \(\boldsymbol\lambda\), is at least one, and is chosen before
+\(F\) and \(\mathcal L\).  Fix \(F,\mathcal L,r\) beyond this
+threshold.
+
+First suppose \(S^*=\varnothing\).  Since \(S\) is nonempty, this says
+\(S=\{\mathbf0\}\).  Every admissible column then has exact zero
+profile and hence is the zero vector by
+\(\noderef{ZeroProfileIff}\).  Thus every admissible finite family has
+at most one column.  Conversely, the one-column family
+\(\{\mathbf0\}\) has rank zero and is admissible.  Equivalently, it is
+the full union
+\(\mathcal V_r(\mathcal L,\{\mathbf0\})\):
+\(\noderef{FullProfileUnionCount}\) gives cardinality one and
+admissibility, while the first inequality of
+\(\noderef{FullProfileUnionRankBounds}\) gives rank at most \(r\).
+The attainable cardinalities defining
+\(\noderef{ProfileExtremal}\) are therefore bounded above by one and
+contain one.  Their natural supremum is one, proving the first case.
+
+Suppose now that \(S^*\ne\varnothing\) and every nonzero profile is
+shifted.  The shifted half of
+\(\noderef{FiniteProfileUnionUpperRigidity}\) gives
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,S)
+ \leq
+ \sum_{\mathbf k\in S}\binom{r+1}{\mathbf k}.
+\tag{1}
+\]
+For the reverse inequality, take the full union
+\[
+ \mathcal U=\mathcal V_{r+1}(\mathcal L,S)
+\]
+on one common set of \(r+1\) rows.  The shifted clause of
+\(\noderef{FullProfileUnionRankBounds}\) gives
+\(\operatorname{rank}(\mathcal U)\leq r\), and
+\(\noderef{FullProfileUnionCount}\) says that its columns are precisely
+the \((\mathcal L,S)\)-vectors and that
+\[
+ |\mathcal U|
+ =\sum_{\mathbf k\in S}
+   \binom{r+1}{\mathbf k}\mathcal L^{\mathbf k}.
+\tag{2}
+\]
+Choose \(\mathbf k_0\in S^*\).  Its shiftedness and
+\(\noderef{IsShiftedProfile}\) imply that every \(L_i\) is a singleton.
+Consequently
+\(\mathcal L^{\mathbf k}=1\) for every \(\mathbf k\), by
+\(\noderef{LabelProduct}\).  Equation (2) is therefore exactly the
+right side of (1).  Thus this cardinality is attainable at rank at
+most \(r\).  The upper bound (1) makes the attainable set bounded.
+Its nonempty bounded set of natural cardinalities has a largest element
+equal to its natural supremum, and the attaining family therefore gives
+the reverse inequality.  Equality follows.
+
+Let \(\mathcal C\) be any extremal family in this shifted case, on an
+arbitrary original row set.  Its cardinality is now the right side of
+(1), so the equality clause of
+\(\noderef{FiniteProfileUnionUpperRigidity}\) applies.  It gives, for
+every \(\mathbf k\in S^*\), rank \(r\), support size \(r+1\), and a
+support common to all nonzero profile parts.  Fix
+\(\mathbf k_0\in S^*\) and call this common support \(T\).
+
+We show that \(T\) is the support of all of \(\mathcal C\).
+The part-membership clause of
+\(\noderef{ProfilePartPartition}\) makes
+\(\mathcal C_{\mathbf k_0}\) a subfamily of \(\mathcal C\), so
+\(T\subseteq\operatorname{supp}(\mathcal C)\).  Conversely, take a
+support row \(j\) of \(\mathcal C\).  By
+\(\noderef{SupportRowsCharacterization}\), some column
+\(x\in\mathcal C\) has \(x_j\ne0\).  The covering clause of
+\(\noderef{ProfilePartPartition}\) puts \(x\) in
+\(\mathcal C_{\mathbf h}\) for some \(\mathbf h\in S\).  This
+\(\mathbf h\) cannot be zero, since
+\(\noderef{ZeroProfileIff}\) would then give \(x=\mathbf0\), contrary
+to \(x_j\ne0\).  Hence \(\mathbf h\in S^*\), and the equality clause
+above gives
+\(\operatorname{supp}(\mathcal C_{\mathbf h})=T\).  Since \(x_j\ne0\),
+we have \(j\in T\).  Thus
+\(\operatorname{supp}(\mathcal C)=T\), whose cardinality is \(r+1\).
+This proves shifted rigidity without imposing any condition on the
+original row count.
+
+Finally suppose \(S^*\ne\varnothing\) and every nonzero profile is not
+shifted.  The nonshifted half of
+\(\noderef{FiniteProfileUnionUpperRigidity}\) gives
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,S)
+ \leq
+ \sum_{\mathbf k\in S}
+   \binom r{\mathbf k}\mathcal L^{\mathbf k}.
+\tag{3}
+\]
+Take the full union
+\(\mathcal V_r(\mathcal L,S)\) on \(r\) common rows.
+Its rank is at most \(r\) by the first clause of
+\(\noderef{FullProfileUnionRankBounds}\); its admissibility and
+cardinality, from \(\noderef{FullProfileUnionCount}\), are exactly the
+right side of (3).  It is therefore an attaining family, and the same
+bounded-natural-supremum argument gives equality in (3).
+
+For an arbitrary-row-count extremal family, the equality clause of
+\(\noderef{FiniteProfileUnionUpperRigidity}\) now gives rank \(r\),
+support size \(r\), and a common support for all its nonzero profile
+parts.  Repeating verbatim the preceding two-inclusion argument, using
+\(\noderef{ProfilePartPartition}\),
+\(\noderef{SupportRowsCharacterization}\), and
+\(\noderef{ZeroProfileIff}\), identifies the support of the whole
+family with that common support.  Its cardinality is therefore \(r\).
+This proves the third formula and its rigidity assertion.  The
+assumed uniform shifted-or-nonshifted alternative exhausts exactly
+the three displayed cases; no mixed-profile formula has been asserted.
+\end{proof}

@@ -25,6 +25,7 @@
 | AttainableCardinalities | definition | - | closed |
 | CIdealBound | proof | The three ideal bounds | open |
 | CKZero | proof | The co-weight-zero extremal number and its rigidity | open |
+| CMultipleWeights | proof | Finite sets of profiles | open |
 | CoWeight | definition | - | closed |
 | CoWeightExtremal | definition | - | closed |
 | CoWeightIdealEquality | proof | Co-weight ideal equality | open |
@@ -35,6 +36,7 @@
 | CoordinateHyperplaneBound | proof | Coordinate hyperplanes: bound and equality rigidity | open |
 | CoordinateRestriction | proof | Injective coordinate restriction | open |
 | CoordinateSlice | definition | - | closed |
+| CoordinateSumZero | definition | - | closed |
 | DeleteCoordinate | definition | - | closed |
 | DistinctColumns | proof | Distinct-column semantics | closed |
 | DownSetProfileEquality | proof | Down-set profile ideal bound | open |
@@ -45,15 +47,19 @@
 | ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | open |
 | ExactProfileCount | proof | Exact profile count | open |
 | ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | open |
+| ExactProfileSaturation | proof | Saturation on the support | open |
 | ExactProfileUnique | proof | Uniqueness of exact profiles | closed |
 | ExactWeightCount | proof | Exact weight count | open |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
 | FamilyRow | definition | - | closed |
 | FiniteProfileThreshold | proof | A common threshold for finitely many nonzero profiles | open |
+| FiniteProfileUnionUpperRigidity | proof | Finite-profile upper bounds and equality structure | open |
+| FinsetSummandEquality | proof | Equality in a finite sum of termwise bounds | closed |
 | FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | closed |
 | FullProfileConstruction | proof | Full-profile lower constructions | open |
 | FullProfileFamily | definition | - | closed |
 | FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
+| FullProfileSpan | proof | Span of a full nonzero profile | open |
 | FullProfileUnionCount | proof | Counting a full finite profile union | open |
 | FullProfileUnionFamily | definition | - | closed |
 | FullProfileUnionRankBounds | proof | Common-support rank bounds for finite profile unions | open |
@@ -100,6 +106,7 @@
 | ShiftedFullProfileRankBound | proof | Shifted full profiles lie in the sum-zero hyperplane | open |
 | SingletonProfileRankEquality | proof | Affine rank equals rank in the nonshifted singleton case | open |
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | open |
+| SupportRestriction | definition | - | closed |
 | SupportRows | definition | - | closed |
 | SupportRowsCharacterization | proof | Nonzero-row semantics | closed |
 | TCo | proof | The eventual co-weight theorem | closed |
@@ -119,4 +126,4 @@
 | ZeroProfileContribution | proof | Contribution of the zero profile | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 52/114 closed
+**Summary:** 55/121 closed
