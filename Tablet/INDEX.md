@@ -111,8 +111,8 @@
 | UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
 | VectorFamily | definition | definition | closed | - | - | Preamble |
 | WeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, LinearRank |
-| WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, LinearRank, WeightExtremal |
+| WeightIdealEquality | lemma | proof | closed | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, LinearRank, WeightExtremal |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 71 | **Open:** 40
+**Total:** 111 nodes | **Closed:** 72 | **Open:** 39
