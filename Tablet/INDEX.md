@@ -73,7 +73,7 @@
 | NonzeroDotProductCount | lemma | proof | open | - | Nonzero dot-product count | Preamble |
 | NonzeroLabelFamily | definition | definition | closed | - | - | LabelFamily |
 | NonzeroLabelShiftedIff | lemma | proof | open | - | Shiftedness for all nonzero field labels | IsShiftedProfile, NonzeroLabelFamily, NonzeroLabelSpecializationIdentities |
-| NonzeroLabelSpecializationIdentities | lemma | proof | open | - | One-list cardinality and counting identities | LabelProduct, NonzeroLabelFamily, ProfileMultinomial |
+| NonzeroLabelSpecializationIdentities | lemma | proof | closed | - | One-list cardinality and counting identities | LabelProduct, NonzeroLabelFamily, ProfileMultinomial |
 | NonzeroProfileWeightEquivalence | lemma | proof | closed | - | Exact profile equals exact weight | IsProfile, NonzeroLabelFamily |
 | OrdinaryOneListNonsingletonCase | lemma | proof | open | - | The nonsingleton one-list case | AffineRankSandwich, AttainableCardinalities, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, ProfileExtremal, SupportRows, TEven |
 | OrdinaryShiftedSingletonCase | lemma | proof | open | - | The shifted singleton-label case | AffineRankSandwich, AttainableCardinalities, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsShiftedProfile, LabelProduct, ProfileExtremal, ShiftedFullProfileRankBound, SupportRows, TEven |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 57 | **Open:** 53
+**Total:** 110 nodes | **Closed:** 58 | **Open:** 52

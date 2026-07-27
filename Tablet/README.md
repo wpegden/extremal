@@ -75,7 +75,7 @@
 | NonzeroDotProductCount | proof | Nonzero dot-product count | open |
 | NonzeroLabelFamily | definition | - | closed |
 | NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | open |
-| NonzeroLabelSpecializationIdentities | proof | One-list cardinality and counting identities | open |
+| NonzeroLabelSpecializationIdentities | proof | One-list cardinality and counting identities | closed |
 | NonzeroProfileWeightEquivalence | proof | Exact profile equals exact weight | closed |
 | OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | open |
 | OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | open |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 57/110 closed
+**Summary:** 58/110 closed
