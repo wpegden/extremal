@@ -10,8 +10,15 @@ Suppose either \(s=1\), or every \(L_i\) has cardinality one.  Then
 \]
 \end{lemma}
 \begin{proof}
-Let \(t=|I(\mathbf k)|\) and
-\(\rho=\rho_{\mathbf k}:[t]\to I(\mathbf k)\).
+By \(\noderef{ActiveProfileIndex}\), let
+\(I(\mathbf k)=\{i\in[s]:k_i>0\}\).  Thus, if \(i\) lies outside
+\(I(\mathbf k)\), then \(k_i=0\); this justifies deleting inactive
+summands below.  Let \(t=|I(\mathbf k)|\).  By
+\(\noderef{ActiveProfileReindex}\), the map
+\(\rho=\rho_{\mathbf k}:[t]\to I(\mathbf k)\) is a bijection onto the
+active index set.  Its bijectivity justifies both finite-sum
+reindexings below and the pullback of active labels in the reverse
+direction.
 
 Suppose first that \((\mathcal L,\mathbf k)\) is shifted.  By
 \(\noderef{IsShiftedProfile}\), choose labels \(\ell_i\) with
