@@ -13,7 +13,7 @@ theorem HyperplaneAlternatingShape
         HyperplaneAltTerm q r k i s *
             ((i - s) * (k - s) * (q - 1)) =
           HyperplaneAltTerm q r k i (s + 1) *
-            ((s + 1) * (r - k - i + s + 1))) ∧
+            ((s + 1) * ((r - i) - (k - s) + 1))) ∧
       ∃ t, t ≤ k ∧
         (∀ s, s < t →
           HyperplaneAltTerm q r k i s ≤
