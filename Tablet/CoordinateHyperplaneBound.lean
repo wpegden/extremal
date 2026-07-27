@@ -1,3 +1,4 @@
+import Tablet.CoWeight
 import Tablet.CoWeightLayerEstimates
 import Tablet.CoWeightLayerSize
 import Tablet.ExactCoWeightCount

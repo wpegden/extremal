@@ -28,7 +28,7 @@
 | CoWeightLayerSize | definition | definition | closed | - | - | Preamble |
 | CoWeightZeroProjectionSaturation | lemma | proof | open | - | Saturation at equality in the co-weight-zero projection | CoWeight, CoordinateRestriction, ExactCoWeightCount, FamilyRow, LinearRank |
 | CoordinateCountProjection | lemma | proof | closed | - | Weight and co-weight under restriction | CoWeight |
-| CoordinateHyperplaneBound | lemma | proof | open | - | Coordinate hyperplanes: bound and equality rigidity | CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, RowHyperplaneEncoding, WeightedZeroSetLYM |
+| CoordinateHyperplaneBound | lemma | proof | open | - | Coordinate hyperplanes: bound and equality rigidity | CoWeight, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, RowHyperplaneEncoding, WeightedZeroSetLYM |
 | CoordinateRestriction | lemma | proof | open | - | Injective coordinate restriction | LinearRank |
 | CoordinateSlice | definition | definition | closed | - | - | VectorFamily |
 | CoordinateSumZero | definition | definition | closed | - | - | Preamble |
@@ -69,7 +69,7 @@
 | LabelProduct | definition | definition | closed | - | - | LabelFamily |
 | LengthMonotonicity | lemma | proof | open | - | Monotonicity under adjoining a coordinate | CoWeight, IsProfile, IsProfileUnion, LabelFamily |
 | LinearRank | definition | definition | closed | - | - | VectorFamily |
-| NoncoordinateHyperplaneDeficit | lemma | proof | open | - | A noncoordinate hyperplane forces a strict deficit | CoWeightLayerEstimates, CoWeightLayerSize, HyperplaneCoWeightLowerBound, RowHyperplaneEncoding |
+| NoncoordinateHyperplaneDeficit | lemma | proof | open | - | A noncoordinate hyperplane forces a strict deficit | CoWeight, CoWeightLayerEstimates, CoWeightLayerSize, HyperplaneCoWeightLowerBound, RowHyperplaneEncoding |
 | NonzeroDotProductCount | lemma | proof | open | - | Nonzero dot-product count | Preamble |
 | NonzeroLabelFamily | definition | definition | closed | - | - | LabelFamily |
 | NonzeroLabelShiftedIff | lemma | proof | open | - | Shiftedness for all nonzero field labels | IsShiftedProfile, NonzeroLabelFamily, NonzeroLabelSpecializationIdentities |

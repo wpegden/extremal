@@ -29,11 +29,21 @@ Z_x=\{j:x_j=0\},\qquad w(x)=\sum_{j\in Z_x}m_j.
 The encoding's zero-count identity says \(w(x)=\kappa\).  If
 \(Z_x\supsetneq Z_y\), positivity of every \(m_j\) gives
 \(w(x)>w(y)\).  Consequently \(A\) is an antichain under proper reverse
-inclusion of zero sets.  Also \(|Z_x|\leq w(x)=\kappa\), so every member
-has co-weight at most \(\kappa\).
+inclusion of zero sets.  By \(\noderef{CoWeight}\), the co-weight of \(x\)
+is \(|Z_x|\).  Thus \(|Z_x|\leq w(x)=\kappa\), so every member has
+co-weight at most \(\kappa\).
 
 Apply \(\noderef{WeightedZeroSetLYM}\) to \(A\).  Partitioning by
-co-weight \(j\) rewrites its conclusion as
+co-weight \(j\) rewrites its conclusion as follows.  By
+\(\noderef{CoWeight}\), a length-\(r\) vector of co-weight \(j\) has
+complementary nonzero support of size \(r-j\), so the denominator supplied
+by the weighted LYM inequality is
+\[
+\binom r{r-j}(q-1)^{r-j}
+=\binom rj(q-1)^{r-j}
+=F_j^{(q)}(r).
+\]
+Consequently,
 \[
 1\geq\sum_{j=0}^{\kappa}
 \frac{|\{x\in A:\operatorname{cowt}(x)=j\}|}
