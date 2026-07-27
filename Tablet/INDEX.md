@@ -89,7 +89,7 @@
 | ProfileMultinomial | definition | definition | closed | - | - | Preamble |
 | ProfilePart | definition | definition | closed | - | - | IsProfile, VectorFamily |
 | ProfilePartPartition | lemma | proof | open | - | Partition into exact-profile parts | ExactProfileUnique, IsProfileUnion, LinearRank, ProfilePart |
-| ProfileProjection | lemma | proof | open | - | Profiles under coordinate restriction | IsProfile, LabelFamily |
+| ProfileProjection | lemma | proof | closed | - | Profiles under coordinate restriction | IsProfile, LabelFamily |
 | ProfileSliceDecomposition | lemma | proof | open | - | Exact-profile slice decomposition | CoordinateSlice, DeleteCoordinate, IsProfile, LabelFamily, ProfileDecrement |
 | ProfileSliceRankBound | lemma | proof | open | - | One-step rank bound for a slice | AffineRank, AffineRankPivot, CoordinateSlice, FixedCoordinateSliceDeletion |
 | RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 56 | **Open:** 54
+**Total:** 110 nodes | **Closed:** 57 | **Open:** 53
