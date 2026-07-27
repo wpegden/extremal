@@ -34,7 +34,7 @@
 | CoordinateSumZero | definition | definition | closed | - | - | Preamble |
 | DeleteCoordinate | definition | definition | closed | - | - | VectorFamily |
 | DependentFunctionFiberCount | helper | proof | closed | - | Dependent function fiber count | Preamble |
-| DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, LinearRank, ProfileCountSum, ProfileExtremal, ProfileProjection |
+| DownSetProfileEquality | lemma | proof | closed | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, LinearRank, ProfileCountSum, ProfileExtremal, ProfileProjection |
 | DualKernelIndependence | lemma | proof | closed | - | Common kernel and dual independence | Preamble |
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
 | ExactCoWeightCount | lemma | proof | closed | - | Exact co-weight count | CoWeight |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 72 | **Open:** 39
+**Total:** 111 nodes | **Closed:** 73 | **Open:** 38

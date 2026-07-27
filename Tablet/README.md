@@ -36,7 +36,7 @@
 | CoordinateSumZero | definition | - | closed |
 | DeleteCoordinate | definition | - | closed |
 | DependentFunctionFiberCount | proof | Dependent function fiber count | closed |
-| DownSetProfileEquality | proof | Down-set profile ideal bound | open |
+| DownSetProfileEquality | proof | Down-set profile ideal bound | closed |
 | DualKernelIndependence | proof | Common kernel and dual independence | closed |
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 72/111 closed
+**Summary:** 73/111 closed
