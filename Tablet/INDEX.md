@@ -33,7 +33,7 @@
 | CoordinateSlice | definition | definition | closed | - | - | VectorFamily |
 | CoordinateSumZero | definition | definition | closed | - | - | Preamble |
 | DeleteCoordinate | definition | definition | closed | - | - | VectorFamily |
-| DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, LengthMonotonicity, ProfileCountSum, ProfileExtremal, ProfileProjection |
+| DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, LinearRank, ProfileCountSum, ProfileExtremal, ProfileProjection |
 | DualKernelIndependence | lemma | proof | open | - | Common kernel and dual independence | Preamble |
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
 | ExactCoWeightCount | lemma | proof | open | - | Exact co-weight count | CoWeight |

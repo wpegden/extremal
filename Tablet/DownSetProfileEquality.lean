@@ -1,6 +1,10 @@
 import Tablet.CoordinateRestriction
 import Tablet.ExactProfileCount
+import Tablet.IsProfile
+import Tablet.IsProfileUnion
+import Tablet.LabelFamily
 import Tablet.LengthMonotonicity
+import Tablet.LinearRank
 import Tablet.ProfileCountSum
 import Tablet.ProfileExtremal
 import Tablet.ProfileProjection

@@ -19,22 +19,37 @@ be any attainable column set in the definition
 \(f:[t]\hookrightarrow[n]\) for which coordinate restriction is
 injective on the span of \(\mathcal C\), hence on \(\mathcal C\) itself.
 
-For \(x\in\mathcal C\), choose a profile \(\mathbf k\in S\) witnessing
-that it is an \((\mathcal L,S)\)-vector.  By
+For \(x\in\mathcal C\), \(\noderef{IsProfileUnion}\) gives a profile
+\(\mathbf k\in S\) witnessing that it is an
+\((\mathcal L,S)\)-vector.  By
 \(\noderef{ProfileProjection}\), \(x|_f\) has some profile
 \(\mathbf k'\preceq\mathbf k\).  Since \(S\) is a down-set in the sense
 stated in the hypothesis, \(\mathbf k'\in S\).  Consequently,
 restriction injects \(\mathcal C\) into the set \(V_t\) of all
-length-\(t\) \((\mathcal L,S)\)-vectors, and
+length-\(t\) \((\mathcal L,S)\)-vectors in the sense of
+\(\noderef{IsProfileUnion}\), and
 \(|\mathcal C|\leq|V_t|\).
 
 Iterating the profile part of \(\noderef{LengthMonotonicity}\) exactly
-\(r-t\) times gives \(|V_t|\leq|V_r|\).  We now count \(V_r\).
-Each vector has a unique profile: its \(i\)-th entry is the number of
+\(r-t\) times gives \(|V_t|\leq|V_r|\), where \(V_r\) is the analogous
+length-\(r\) profile-union family from \(\noderef{IsProfileUnion}\).
+We now count \(V_r\).  Each vector has a unique profile:
+\(\noderef{IsProfile}\) says that its \(i\)-th entry is the number of
 coordinates lying in \(L_i\), and pairwise disjointness of the label sets
-makes these counts simultaneous and unambiguous.  A length-\(r\) profile
-necessarily has \(\sum_i k_i\leq r\).  Thus \(V_r\) is the disjoint union,
-over \(\mathbf k\in S\) with \(\sum_i k_i\leq r\), of its exact-profile
+from \(\noderef{LabelFamily}\) makes these counts simultaneous and
+unambiguous.  Indeed, if a vector had exact profiles \(\mathbf k\) and
+\(\boldsymbol\ell\), then \(\noderef{IsProfile}\) would identify both
+\(k_i\) and \(\ell_i\) with the same coordinate count for every \(i\),
+while \(\noderef{LabelFamily}\) says that the label classes being counted
+are pairwise disjoint.  Thus \(\mathbf k=\boldsymbol\ell\), and distinct
+exact-profile parts are disjoint.  Moreover, by
+\(\noderef{IsProfile}\), the \(i\)-th profile entry is the cardinality of
+the coordinates labelled by \(L_i\), and these coordinate sets are
+pairwise disjoint by \(\noderef{LabelFamily}\).  Their cardinalities
+therefore sum to at most the \(r\) available coordinates, so every
+length-\(r\) profile satisfies \(\sum_i k_i\leq r\).  Thus \(V_r\) is the
+disjoint union, over
+\(\mathbf k\in S\) with \(\sum_i k_i\leq r\), of its exact-profile
 parts.  By \(\noderef{ExactProfileCount}\), the part indexed by
 \(\mathbf k\) has size
 \(\binom r{\mathbf k}\mathcal L^{\mathbf k}\).  Summing the disjoint
@@ -48,10 +63,15 @@ most \(N_{\mathcal L,S}(r)\).
 
 For the reverse inequality, take row count exactly \(r\) and take
 \(\mathcal C=V_r\), all length-\(r\) \((\mathcal L,S)\)-vectors.  It is
-finite because every coordinate belongs to the finite set
-\(\{0\}\cup\bigcup_iL_i\).  Its span is a subspace of \(F^{[r]}\), so
-its rank is at most \(r\), and the preceding exact count gives
-\(|\mathcal C|=N_{\mathcal L,S}(r)\).  Thus this value is attainable.
+finite because \(\noderef{IsProfile}\) places every coordinate in
+\(\{0\}\cup\bigcup_iL_i\), while \(\noderef{LabelFamily}\) makes every
+\(L_i\) finite and the index set \([s]\) is finite.  By
+\(\noderef{IsProfileUnion}\), every member of this full family has the
+required profile in \(S\), so it is admissible in the definition of
+\(\noderef{ProfileExtremal}\).  Its span is a subspace of \(F^{[r]}\);
+therefore its dimension, and hence its rank as defined in
+\(\noderef{LinearRank}\), is at most \(r\).  The preceding exact count
+gives \(|\mathcal C|=N_{\mathcal L,S}(r)\), so this value is attainable.
 
 The attainable set is nonempty even when \(V_r\) is empty, because the
 empty column family has cardinality zero and rank zero.  We have proved
