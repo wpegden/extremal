@@ -7,7 +7,7 @@
 | ActiveLabelCard | definition | - | closed |
 | ActiveLabelFamily | definition | - | closed |
 | ActiveProfile | definition | - | closed |
-| ActiveProfileExactEquiv | proof | Deleting inactive lists preserves exact profiles | open |
+| ActiveProfileExactEquiv | proof | Deleting inactive lists preserves exact profiles | closed |
 | ActiveProfileExtremalEq | proof | Inactive-list invariance of the singleton-profile extremal value | open |
 | ActiveProfileFormulaTransport | proof | Exact-profile formulas under active restriction | open |
 | ActiveProfileIndex | definition | - | closed |
@@ -126,4 +126,4 @@
 | ZeroProfileContribution | proof | Contribution of the zero profile | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 55/121 closed
+**Summary:** 56/121 closed

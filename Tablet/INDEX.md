@@ -5,7 +5,7 @@
 | ActiveLabelCard | definition | definition | closed | - | - | ActiveProfileReindex |
 | ActiveLabelFamily | definition | definition | closed | - | - | ActiveProfileReindex, LabelFamily |
 | ActiveProfile | definition | definition | closed | - | - | ActiveProfileReindex |
-| ActiveProfileExactEquiv | lemma | proof | open | - | Deleting inactive lists preserves exact profiles | ActiveLabelFamily, ActiveProfile, IsProfile |
+| ActiveProfileExactEquiv | lemma | proof | closed | - | Deleting inactive lists preserves exact profiles | ActiveLabelFamily, ActiveProfile, IsProfile |
 | ActiveProfileExtremalEq | lemma | proof | open | - | Inactive-list invariance of the singleton-profile extremal value | ActiveProfileExactEquiv, ProfileExtremal |
 | ActiveProfileFormulaTransport | lemma | proof | open | - | Exact-profile formulas under active restriction | ActiveProfileExactEquiv, ExactProfileCount, IsShiftedProfile |
 | ActiveProfileIndex | definition | definition | closed | - | - | Preamble |
@@ -125,4 +125,4 @@
 | ZeroProfileContribution | lemma | proof | open | - | Contribution of the zero profile | ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, ProfilePart, ZeroProfileIff |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 121 nodes | **Closed:** 55 | **Open:** 66
+**Total:** 121 nodes | **Closed:** 56 | **Open:** 65
