@@ -25,8 +25,10 @@ of Corollary \(c.\mathrm{idealbd}\).
 \begin{proof}
 Every exact co-weight-\(k\) column has co-weight at most \(k\).  Thus
 every family admissible for the left side of the first inequality is
-admissible for
-\(\overline{\operatorname{ex}}_K(r,\{0,\ldots,k\})\).  Applying
+admissible for the natural supremum
+\(\overline{\operatorname{ex}}_K(r,\{0,\ldots,k\})\) defined in
+\(\noderef{CoWeightExtremal}\).  Taking natural suprema therefore gives
+the corresponding extremal inequality.  Applying
 \(\noderef{CoWeightIdealEquality}\) gives the first bound.
 
 For the profile inequality, let
@@ -35,9 +37,13 @@ For the profile inequality, let
 \]
 Coordinatewise transitivity of \(\leq\) shows directly that
 \(S_{\mathbf k}\) is a down-set.  Exact-profile families for \(\mathbf k\) are
-admissible for the union problem with profile set \(S_{\mathbf k}\).
-Therefore \(\noderef{DownSetProfileEquality}\) bounds their cardinality
-by \(N_{\mathcal L,S_{\mathbf k}}(r)\).
+admissible for the union problem with profile set \(S_{\mathbf k}\), since
+exact profile \(\mathbf k\) and \(\mathbf k\in S_{\mathbf k}\) give the
+required union membership in \(\noderef{IsProfileUnion}\).  Taking natural
+suprema as defined in \(\noderef{ProfileExtremal}\) gives the corresponding
+extremal inequality.  Therefore \(\noderef{DownSetProfileEquality}\) bounds
+the exact-profile extremal value by
+\(N_{\mathcal L,S_{\mathbf k}}(r)\).
 
 It remains only to identify that finite count with the displayed
 principal-box sum.  By \(\noderef{ProfileCountSum}\), its nonzero terms
@@ -49,6 +55,8 @@ terms with \(\sum_i k'_i>r\) vanish by the guard in
 which proves the second inequality.
 
 Finally, every exact weight-\(k\) family is admissible for the problem
-with weights in \(\{0,\ldots,k\}\).  The equality in
+with weights in \(\{0,\ldots,k\}\).  Taking natural suprema as defined in
+\(\noderef{WeightExtremal}\) gives the corresponding extremal inequality.
+The equality in
 \(\noderef{WeightIdealEquality}\) gives the third bound.
 \end{proof}

@@ -1,8 +1,12 @@
+import Tablet.CoWeightExtremal
 import Tablet.CoWeightIdealEquality
 import Tablet.DownSetProfileEquality
+import Tablet.IsProfileUnion
 import Tablet.ProfileBoxSum
 import Tablet.ProfileCountSum
+import Tablet.ProfileExtremal
 import Tablet.ProfileMultinomial
+import Tablet.WeightExtremal
 import Tablet.WeightIdealEquality
 
 -- [TABLET NODE: CIdealBound]
