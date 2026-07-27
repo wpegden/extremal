@@ -36,7 +36,7 @@
 | DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, LinearRank, ProfileCountSum, ProfileExtremal, ProfileProjection |
 | DualKernelIndependence | lemma | proof | closed | - | Common kernel and dual independence | Preamble |
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
-| ExactCoWeightCount | lemma | proof | open | - | Exact co-weight count | CoWeight |
+| ExactCoWeightCount | lemma | proof | closed | - | Exact co-weight count | CoWeight |
 | ExactHyperplaneCoWeightCount | lemma | proof | open | - | Exact co-weight layer count in a hyperplane | CoWeight, CoWeightLayerSize, HyperplaneCorrection, NonzeroDotProductCount |
 | ExactProfileCardinalityLe | lemma | proof | open | - | Exact-profile families are bounded by the extremal number | AttainableCardinalities, CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfileUnion, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileCount | lemma | proof | open | - | Exact profile count | IsProfile, LabelFamily, LabelProduct, ProfileMultinomial |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 63 | **Open:** 47
+**Total:** 110 nodes | **Closed:** 64 | **Open:** 46

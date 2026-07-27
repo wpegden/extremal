@@ -38,7 +38,7 @@
 | DownSetProfileEquality | proof | Down-set profile ideal bound | open |
 | DualKernelIndependence | proof | Common kernel and dual independence | closed |
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
-| ExactCoWeightCount | proof | Exact co-weight count | open |
+| ExactCoWeightCount | proof | Exact co-weight count | closed |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
 | ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | open |
 | ExactProfileCount | proof | Exact profile count | open |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 63/110 closed
+**Summary:** 64/110 closed
