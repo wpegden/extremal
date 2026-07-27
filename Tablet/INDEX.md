@@ -97,7 +97,7 @@
 | ShiftedAffineSliceRecurrence | lemma | proof | open | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, IsProfileUnion, LabelFamily, ProfileBaseCount, ProfileDecrement, ProfileExtremal, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | ShiftedFullProfileRankBound | lemma | proof | closed | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
 | SingletonProfileRankEquality | lemma | proof | open | - | Affine rank equals rank in the nonshifted singleton case | AffineRank, AffineRankSandwich, IsProfile, LabelFamily, LinearRank |
-| SparseTorusFunctional | lemma | proof | open | - | A functional nonvanishing on the torus is one-sparse | Preamble |
+| SparseTorusFunctional | lemma | proof | closed | - | A functional nonvanishing on the torus is one-sparse | Preamble |
 | SupportRestriction | definition | definition | closed | - | - | SupportRows, VectorFamily |
 | SupportRows | definition | definition | closed | - | - | VectorFamily |
 | TCo | theorem | proof | closed | - | The eventual co-weight theorem | CKZero, CoWeightLayerSize, TCoNonzero |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 61 | **Open:** 49
+**Total:** 110 nodes | **Closed:** 62 | **Open:** 48

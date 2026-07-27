@@ -98,7 +98,7 @@
 | ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | open |
 | ShiftedFullProfileRankBound | proof | Shifted full profiles lie in the sum-zero hyperplane | closed |
 | SingletonProfileRankEquality | proof | Affine rank equals rank in the nonshifted singleton case | open |
-| SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | open |
+| SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | closed |
 | SupportRestriction | definition | - | closed |
 | SupportRows | definition | - | closed |
 | TCo | proof | The eventual co-weight theorem | closed |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 61/110 closed
+**Summary:** 62/110 closed
