@@ -23,7 +23,7 @@
 | CMultipleWeights | corollary | proof | open | - | Finite sets of profiles | FiniteProfileUnionUpperRigidity, FullProfileUnionCount, FullProfileUnionRankBounds, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | CoWeight | definition | definition | closed | - | - | Preamble |
 | CoWeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, CoWeight, LinearRank |
-| CoWeightIdealEquality | lemma | proof | open | - | Co-weight ideal equality | CoWeightExtremal, CoordinateCountProjection, CoordinateRestriction, ExactCoWeightCount, LengthMonotonicity, LinearRank |
+| CoWeightIdealEquality | lemma | proof | closed | - | Co-weight ideal equality | CoWeightExtremal, CoordinateCountProjection, CoordinateRestriction, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | CoWeightLayerEstimates | lemma | proof | open | - | Geometric estimates for co-weight layers | CoWeightLayerSize |
 | CoWeightLayerSize | definition | definition | closed | - | - | Preamble |
 | CoWeightZeroProjectionSaturation | lemma | proof | open | - | Saturation at equality in the co-weight-zero projection | CoWeight, CoordinateRestriction, ExactCoWeightCount, FamilyRow, LinearRank |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 70 | **Open:** 41
+**Total:** 111 nodes | **Closed:** 71 | **Open:** 40

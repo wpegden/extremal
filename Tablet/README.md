@@ -25,7 +25,7 @@
 | CMultipleWeights | proof | Finite sets of profiles | open |
 | CoWeight | definition | - | closed |
 | CoWeightExtremal | definition | - | closed |
-| CoWeightIdealEquality | proof | Co-weight ideal equality | open |
+| CoWeightIdealEquality | proof | Co-weight ideal equality | closed |
 | CoWeightLayerEstimates | proof | Geometric estimates for co-weight layers | open |
 | CoWeightLayerSize | definition | - | closed |
 | CoWeightZeroProjectionSaturation | proof | Saturation at equality in the co-weight-zero projection | open |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 70/111 closed
+**Summary:** 71/111 closed
