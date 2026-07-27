@@ -20,7 +20,7 @@
 | AffineRankPivot | proof | Affine pivot | closed |
 | AffineRankSandwich | proof | Linear--affine rank sandwich | closed |
 | AttainableCardinalities | definition | - | closed |
-| CIdealBound | proof | The three ideal bounds | open |
+| CIdealBound | proof | The three ideal bounds | closed |
 | CKZero | proof | The co-weight-zero extremal number and its rigidity | open |
 | CMultipleWeights | proof | Finite sets of profiles | open |
 | CoWeight | definition | - | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 73/111 closed
+**Summary:** 74/111 closed

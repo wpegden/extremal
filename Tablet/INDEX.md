@@ -18,7 +18,7 @@
 | AffineRankPivot | lemma | proof | closed | - | Affine pivot | AffineRank |
 | AffineRankSandwich | lemma | proof | closed | - | Linear--affine rank sandwich | AffineRank, LinearRank |
 | AttainableCardinalities | definition | definition | closed | - | - | VectorFamily |
-| CIdealBound | corollary | proof | open | - | The three ideal bounds | CoWeightExtremal, CoWeightIdealEquality, DownSetProfileEquality, IsProfileUnion, ProfileBoxSum, ProfileCountSum, ProfileExtremal, ProfileMultinomial, WeightExtremal, WeightIdealEquality |
+| CIdealBound | corollary | proof | closed | - | The three ideal bounds | CoWeightExtremal, CoWeightIdealEquality, DownSetProfileEquality, IsProfileUnion, ProfileBoxSum, ProfileCountSum, ProfileExtremal, ProfileMultinomial, WeightExtremal, WeightIdealEquality |
 | CKZero | corollary | proof | open | - | The co-weight-zero extremal number and its rigidity | CoWeightIdealEquality, CoWeightZeroProjectionSaturation, FamilyRow, LinearRank, SparseTorusFunctional |
 | CMultipleWeights | corollary | proof | open | - | Finite sets of profiles | FiniteProfileUnionUpperRigidity, FullProfileUnionCount, FullProfileUnionRankBounds, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | CoWeight | definition | definition | closed | - | - | Preamble |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 73 | **Open:** 38
+**Total:** 111 nodes | **Closed:** 74 | **Open:** 37
