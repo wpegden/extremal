@@ -25,20 +25,29 @@ It is selected before \(F\) and \(\mathcal L\).  At affine budget
 \(r+1\), the nonsingleton one-list clause of that theorem gives
 \[
  \operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\})
+ =\binom r{k_1}|L_1|^{k_1},
+\]
+because \(r+1\geq Q\) whenever \(r\geq Q\).  When \(s=1\), the guarded
+profile multinomial in \(\noderef{ProfileMultinomial}\) has its single
+profile part \(k_1\), and hence
+\(\binom r{\mathbf k}=\binom r{k_1}\); likewise, the product in
+\(\noderef{LabelProduct}\) has one factor, and hence
+\(\mathcal L^{\mathbf k}=|L_1|^{k_1}\).  Therefore
+\[
+ \operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\})
  =\binom{(r+1)-1}{\mathbf k}\mathcal L^{\mathbf k}
  =\binom r{\mathbf k}\mathcal L^{\mathbf k},
 \tag{1}
 \]
-because \(r+1\geq Q\) whenever \(r\geq Q\).
 
 For the lower bound, take the full exact-profile family
 \(\mathcal V_r(\mathcal L,\mathbf k)\).  Its cardinality is
 \(\binom r{\mathbf k}\mathcal L^{\mathbf k}\) by
 \(\noderef{FullProfileConstruction}\), and
 \(\noderef{FullProfileLinearRankBound}\) gives it linear rank at most
-\(r\).  Hence it is an attainable family in
-\(\noderef{AttainableCardinalities}\), so the definition
-\(\noderef{ProfileExtremal}\) gives
+\(r\).  Since every column of this full exact-profile family has exact
+profile \(\mathbf k\), \(\noderef{ExactProfileCardinalityLe}\) applies
+with this rank bound and gives
 \[
  \binom r{\mathbf k}\mathcal L^{\mathbf k}
  \leq \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\}).
@@ -70,9 +79,19 @@ More importantly, the equalities just proved show, term by term,
 \tag{4}
 \]
 Thus ordinary equality really is equality in the affine bound at budget
-\(r+1\), rather than only an inequality.  Since every \(k_i>0\) and
-\(s\geq1\), the total profile weight is positive.  The nonsingleton
-one-list rigidity clause of \(\noderef{TEven}\), applied using (4),
+\(r+1\), rather than only an inequality.  More explicitly, the
+exact-profile hypothesis on \(\mathcal C\) implies that each of its
+columns has a profile belonging to the singleton set
+\(\{\mathbf k\}\), so \(\noderef{IsProfileUnion}\) makes
+\(\mathcal C\) admissible for that profile set.  Its affine rank is at
+most \(r+1\) by the displayed rank comparison, and (4) says that its
+cardinality equals the affine extremal number.  By the definition
+\(\noderef{AffineProfileExtremal}\), these facts make \(\mathcal C\) an
+affine extremizer at budget \(r+1\).
+
+Since \(s\geq1\), there is an index \(i\), and \(k_i>0\); hence
+\(\sum_i k_i>0\).  The nonsingleton one-list rigidity clause of
+\(\noderef{TEven}\), applied to this affine extremizer using (4),
 therefore gives
 \[
  |\operatorname{supp}(\mathcal C)|=(r+1)-1=r,
