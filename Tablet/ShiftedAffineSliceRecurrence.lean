@@ -5,10 +5,14 @@ import Tablet.CIdealBound
 import Tablet.FixedCoordinateSliceDeletion
 import Tablet.FullProfileConstruction
 import Tablet.IsProfile
+import Tablet.IsProfileUnion
+import Tablet.LabelFamily
 import Tablet.ProfileBaseCount
 import Tablet.ProfileDecrement
+import Tablet.ProfileExtremal
 import Tablet.ProfileSliceDecomposition
 import Tablet.ProfileSliceRankBound
+import Tablet.SupportRows
 
 -- [TABLET NODE: ShiftedAffineSliceRecurrence]
 theorem ShiftedAffineSliceRecurrence {F : Type} [Field F] {s : Nat}

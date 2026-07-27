@@ -25,10 +25,13 @@ Write \(A_r(\mathbf h)\) for
 \(\noderef{AffineProfileExtremal}\) is nonempty, since it contains the
 empty family.  It is bounded: by \(\noderef{AffineRankSandwich}\), an
 affine-rank-\(\leq r+\delta\) family has linear rank at most
-\(r+\delta\), and the profile clause of \(\noderef{CIdealBound}\)
-bounds the cardinality of every such exact-profile family.  A bounded
-nonempty set of natural numbers has a maximum, so choose an extremal
-family \(M\) with
+\(r+\delta\).  Admissibility for the singleton profile set means, by
+\(\noderef{IsProfileUnion}\), that every column has exact profile
+\(\mathbf k\); the ordinary extremal definition
+\(\noderef{ProfileExtremal}\) and the profile clause of
+\(\noderef{CIdealBound}\) therefore bound the cardinality of every such
+family.  A bounded nonempty set of natural numbers has a maximum, so
+choose an extremal family \(M\) with
 \[
  |M|=A_r(\mathbf k),\qquad
  \operatorname{arank}(M)\leq r+\delta.
@@ -41,10 +44,13 @@ First suppose every support row of \(M\) is nonzero in every column.
 Choose a column \(x\in M\).  Its nonzero coordinates are exactly the
 support rows of \(M\): every support row is nonzero in \(x\) by the case
 hypothesis, while every nonzero coordinate of \(x\) is a support row by
-definition.  The profile condition \(\noderef{IsProfile}\) gives exactly
-\(m\) such coordinates, so \(M\) has exactly \(m\) support rows.
+the definition \(\noderef{SupportRows}\).  The profile condition
+\(\noderef{IsProfile}\), together with zero-exclusion and pairwise
+disjointness in \(\noderef{LabelFamily}\), gives exactly \(m\) such
+coordinates, so \(M\) has exactly \(m\) support rows.
 Restriction to them injects \(M\) into the full set of exact-profile
-vectors on \(m\) rows.  Hence
+vectors on \(m\) rows.  By \(\noderef{ProfileBaseCount}\), that full set
+has cardinality \(B_{\mathcal L,\mathbf k}(m)\).  Hence
 \[
  |M|\leq B_{\mathcal L,\mathbf k}(m)
        \leq B_{\mathcal L,\mathbf k}(r-1).
