@@ -1,8 +1,12 @@
+import Tablet.AttainableCardinalities
+import Tablet.IsProfileUnion
 import Tablet.NonzeroLabelFamily
 import Tablet.NonzeroLabelShiftedIff
 import Tablet.NonzeroLabelSpecializationIdentities
-import Tablet.NonzeroProfileExtremalEquality
+import Tablet.NonzeroProfileWeightEquivalence
+import Tablet.ProfileExtremal
 import Tablet.TMain
+import Tablet.WeightExtremal
 
 -- [TABLET NODE: PositiveWeightSpecialization]
 theorem PositiveWeightSpecialization

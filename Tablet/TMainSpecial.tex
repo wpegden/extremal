@@ -18,9 +18,23 @@ its threshold from \(k\) and \(q\) before quantifying over the finite
 field, exactly as required here.
 
 It remains to treat \(k=0\).  Set \(R_{0,q}=1\).  For every
-\(r\geq R_{0,q}\), \(\noderef{WeightZeroSpecialization}\) gives
-\(\operatorname{ex}_{F}(r,\{0\})=1\).  If \(q=2\), then \(0\) is even
-and
+\(r\geq R_{0,q}\), the two predicates on natural numbers
+\[
+ i=0\qquad\text{and}\qquad i\leq0
+\]
+are equivalent.  Hence they define the same set, and extensionality in
+the definition \(\noderef{WeightExtremal}\) gives
+\[
+ \operatorname{ex}_{F}(r,\{0\})
+ =\operatorname{ex}_{F}(r,\{i:i\leq0\}).
+\]
+Apply \(\noderef{WeightIdealEquality}\) with \(k=0\).  The index range
+\(0\leq i\leq0\) contains only \(i=0\), so its sum is
+\[
+ \binom r0(|F|-1)^0=1.
+\]
+Consequently \(\operatorname{ex}_{F}(r,\{0\})=1\).  If \(q=2\), then
+\(0\) is even and
 \[
  \binom{r+1}{0}=1.
 \]

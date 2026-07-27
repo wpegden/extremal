@@ -79,7 +79,6 @@
 | NonzeroLabelFamily | definition | - | closed |
 | NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | open |
 | NonzeroLabelSpecializationIdentities | proof | One-list cardinality and counting identities | open |
-| NonzeroProfileExtremalEquality | proof | The one-list profile extremal problem is the weight problem | open |
 | NonzeroProfileWeightEquivalence | proof | Exact profile equals exact weight | closed |
 | OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | open |
 | OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | open |
@@ -112,15 +111,14 @@
 | TEven | proof | The eventual affine profile theorem | open |
 | TMain | proof | The eventual ordinary profile theorem | closed |
 | TMainNonzero | proof | The eventual nonzero-profile theorem | closed |
-| TMainSpecial | proof | The eventual exact-weight theorem | open |
+| TMainSpecial | proof | The eventual exact-weight theorem | closed |
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
 | VectorFamily | definition | - | closed |
 | Weight | definition | - | closed |
 | WeightExtremal | definition | - | closed |
 | WeightIdealEquality | proof | Weight ideal equality | open |
-| WeightZeroSpecialization | proof | Exact weight zero | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 58/118 closed
+**Summary:** 59/116 closed

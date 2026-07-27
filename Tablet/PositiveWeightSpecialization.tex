@@ -25,6 +25,33 @@ Now let \(F\) be any finite field of order \(q\), and choose
 The first identity of
 \(\noderef{NonzeroLabelSpecializationIdentities}\) verifies that its
 unique label set has the prescribed cardinality \(q-1\).
+
+We first identify the profile extremal quantity supplied by
+\(\noderef{TMain}\) with the exact-weight quantity in the statement.
+Fix any row count \(n\), any finite column family
+\(\mathcal C\subseteq F^{[n]}\), and any column \(x\in\mathcal C\).
+By \(\noderef{IsProfileUnion}\), membership of \(x\) in the singleton
+profile class \(\{(k)\}\) is equivalent to \(x\) having exact
+\(\mathcal L_F^\times\)-profile \((k)\).  By
+\(\noderef{NonzeroProfileWeightEquivalence}\), this is equivalent to
+\(\operatorname{wt}(x)=k\), which is precisely membership in the
+singleton weight class \(\{k\}\).  Thus the two column predicates agree
+for every row count and every column.
+
+It follows directly from \(\noderef{AttainableCardinalities}\) that,
+for the fixed rank bound \(r\), the attainable-cardinality sets in the
+profile and weight problems are equal: a witness on either side is the
+same family \(\mathcal C\), with the same cardinality and the same
+linear-rank constraint, and the preceding column-by-column equivalence
+verifies exactly the other admissibility condition.  Taking natural
+suprema in the definitions
+\(\noderef{ProfileExtremal}\) and \(\noderef{WeightExtremal}\) therefore
+gives the local identity
+\[
+ \operatorname{ex}_{F,\mathcal L_F^\times}(r,\{(k)\})
+ =\operatorname{ex}_{F}(r,\{k\}).
+\]
+
 For \(r\geq R^+_{k,q}\), the shifted branch of
 \(\noderef{TMain}\) gives
 \[
@@ -32,10 +59,10 @@ For \(r\geq R^+_{k,q}\), the shifted branch of
  =\binom{r+1}{(k)}.
 \]
 By \(\noderef{NonzeroLabelShiftedIff}\), this branch occurs exactly
-when \(q=2\) and \(k\) is even.  The extremal bridge
-\(\noderef{NonzeroProfileExtremalEquality}\) identifies the left side
-with \(\operatorname{ex}_{F}(r,\{k\})\), while the one-index
-multinomial identity in
+when \(q=2\) and \(k\) is even.  Substituting the local extremal
+identity above identifies the left side with
+\(\operatorname{ex}_{F}(r,\{k\})\), while the one-index multinomial
+identity in
 \(\noderef{NonzeroLabelSpecializationIdentities}\) identifies the
 right side with \(\binom{r+1}{k}\).
 
@@ -46,7 +73,7 @@ The nonshifted branch of \(\noderef{TMain}\) gives
  \operatorname{ex}_{F,\mathcal L_F^\times}(r,\{(k)\})
  =\binom r{(k)}(\mathcal L_F^\times)^{(k)}.
 \]
-Using the same extremal bridge and the last two identities of
+Using the same local extremal identity and the last two identities of
 \(\noderef{NonzeroLabelSpecializationIdentities}\) changes this to
 \(\binom rk(q-1)^k\).  The two conditions are complementary, so these
 calculations prove the displayed formula.
