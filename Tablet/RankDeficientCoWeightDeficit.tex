@@ -12,16 +12,29 @@ Put \(d=\operatorname{rank}(\mathcal C)<r\), using
 \(\noderef{LinearRank}\).  Since \(F\) is a field,
 \(q\geq2\), and \(q\ne2\) therefore gives \(q\geq3\).
 Every column of exact co-weight \(k\) has co-weight at most \(k\).
-The equality in \(\noderef{CoWeightIdealEquality}\), together with
-\(\noderef{AttainableCardinalities}\) and the natural-supremum definition
-\(\noderef{CoWeightExtremal}\), bounds the family by
+Let \(A\) be the set of attainable cardinalities for the linear-rank
+budget \(d\) and the predicate ``co-weight at most \(k\),'' as in
+\(\noderef{AttainableCardinalities}\).  The preceding observations show
+that \(|\mathcal C|\in A\).  By the natural-supremum definition
+\(\noderef{CoWeightExtremal}\) and the equality
+\(\noderef{CoWeightIdealEquality}\), if
+\[
+B:=\sum_{j=0}^k\binom dj(q-1)^{d-j},
+\]
+then
+\[
+\sup_{\mathbb N} A=B.
+\]
+This natural number \(B\) is positive: since \(k\geq1\), the sum contains
+its \(j=0\) term, and that term is
+\(\binom d0(q-1)^d=(q-1)^d>0\) because \(q\geq3\).
+If \(A\) were unbounded, its natural supremum would be \(0\), contradicting
+\(\sup_{\mathbb N}A=B>0\).  Thus \(A\) is bounded.  The bounded-supremum
+property, applied to \(|\mathcal C|\in A\), now gives
 \[
 |\mathcal C|\leq\sum_{j=0}^k
 \binom dj(q-1)^{d-j}.                          \tag{1}
 \]
-Indeed, the cardinality of \(\mathcal C\) is one of the attainable
-cardinalities whose natural supremum defines the extremal number, and
-the cited finite equality supplies a bound for that set.
 
 Because \(d\leq r-1\), repeatedly append a fixed nonzero coordinate.
 The co-weight does not change, so the co-weight part of
