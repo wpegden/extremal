@@ -56,9 +56,9 @@
 | FullProfileFamily | definition | definition | closed | - | - | IsProfile, VectorFamily |
 | FullProfileLinearRankBound | lemma | proof | closed | - | Ambient rank bound for a full profile family | FullProfileFamily, LinearRank |
 | FullProfileSpan | lemma | proof | open | - | Span of a full nonzero profile | CoordinateSumZero, FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
-| FullProfileUnionCount | lemma | proof | open | - | Counting a full finite profile union | ExactProfileCount, ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, IsProfileUnion, ZeroProfileContribution |
+| FullProfileUnionCount | lemma | proof | open | - | Counting a full finite profile union | ExactProfileCount, ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, IsProfileUnion |
 | FullProfileUnionFamily | definition | definition | closed | - | - | FullProfileFamily |
-| FullProfileUnionRankBounds | lemma | proof | open | - | Common-support rank bounds for finite profile unions | FullProfileUnionFamily, IsShiftedProfile, LinearRank, ShiftedFullProfileRankBound, ZeroProfileContribution |
+| FullProfileUnionRankBounds | lemma | proof | open | - | Common-support rank bounds for finite profile unions | FullProfileFamily, FullProfileUnionFamily, IsShiftedProfile, LinearRank, ShiftedFullProfileRankBound, ZeroProfileIff |
 | HyperplaneAltTerm | definition | definition | closed | - | - | Preamble |
 | HyperplaneAlternatingShape | lemma | proof | open | - | Shape of the hyperplane alternating sequence | HyperplaneAltTerm |
 | HyperplaneAlternatingTermBound | lemma | proof | open | - | Uniform bound for the alternating summands | HyperplaneAltTerm |
@@ -120,7 +120,6 @@
 | WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, WeightExtremal |
 | WeightZeroSpecialization | lemma | proof | open | - | Exact weight zero | WeightExtremal, WeightIdealEquality |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
-| ZeroProfileContribution | lemma | proof | open | - | Contribution of the zero profile | ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, ProfilePart, ZeroProfileIff |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 119 nodes | **Closed:** 58 | **Open:** 61
+**Total:** 118 nodes | **Closed:** 58 | **Open:** 60

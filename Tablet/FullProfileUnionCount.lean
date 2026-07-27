@@ -3,7 +3,6 @@ import Tablet.ExactProfileUnique
 import Tablet.FullProfileFamily
 import Tablet.FullProfileUnionFamily
 import Tablet.IsProfileUnion
-import Tablet.ZeroProfileContribution
 
 -- [TABLET NODE: FullProfileUnionCount]
 theorem FullProfileUnionCount

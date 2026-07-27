@@ -121,7 +121,6 @@
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightZeroSpecialization | proof | Exact weight zero | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
-| ZeroProfileContribution | proof | Contribution of the zero profile | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 58/119 closed
+**Summary:** 58/118 closed

@@ -1,8 +1,9 @@
+import Tablet.FullProfileFamily
 import Tablet.FullProfileUnionFamily
 import Tablet.IsShiftedProfile
 import Tablet.LinearRank
 import Tablet.ShiftedFullProfileRankBound
-import Tablet.ZeroProfileContribution
+import Tablet.ZeroProfileIff
 
 -- [TABLET NODE: FullProfileUnionRankBounds]
 theorem FullProfileUnionRankBounds
