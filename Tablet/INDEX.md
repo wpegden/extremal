@@ -10,13 +10,12 @@
 | ActiveProfileProperties | lemma | proof | closed | - | Basic properties of active restriction | ActiveLabelCard, ActiveProfile |
 | ActiveProfileReindex | definition | definition | closed | - | - | ActiveProfileIndex |
 | ActiveProfileShiftedEquiv | lemma | proof | open | - | Shiftedness under permitted inactive-list deletion | ActiveLabelFamily, ActiveProfile, ActiveProfileProperties, IsShiftedProfile |
-| AdjoinColumn | definition | definition | closed | - | - | VectorFamily |
 | AffineProfileDefectMonotone | lemma | proof | open | - | Nonnegative and monotone affine defect | AffineProfileShift, FullProfileConstruction, FullProfileFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence |
 | AffineProfileExtremal | definition | definition | closed | - | - | AffineRank, AttainableCardinalities, IsProfileUnion |
 | AffineProfileShift | definition | definition | closed | - | - | LabelFamily |
 | AffineProfileStrictEquality | lemma | proof | open | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | AffineRank | definition | definition | closed | - | - | VectorFamily |
-| AffineRankPivot | lemma | proof | open | - | Affine pivot | AdjoinColumn, AffineRank |
+| AffineRankPivot | lemma | proof | open | - | Affine pivot | AffineRank |
 | AffineRankSandwich | lemma | proof | open | - | Linear--affine rank sandwich | AffineRank, LinearRank |
 | AttainableCardinalities | definition | definition | closed | - | - | VectorFamily |
 | CIdealBound | corollary | proof | open | - | The three ideal bounds | CoWeightIdealEquality, DownSetProfileEquality, IsDownSet, ProfileBoxSum, ProfileCountSum, ProfileMultinomial, WeightIdealEquality |
@@ -118,4 +117,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 114 nodes | **Closed:** 57 | **Open:** 57
+**Total:** 113 nodes | **Closed:** 56 | **Open:** 57

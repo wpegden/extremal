@@ -1,5 +1,6 @@
-import Tablet.AdjoinColumn
 import Tablet.AffineRank
+
+attribute [local instance] Classical.decEq
 
 -- [TABLET NODE: AffineRankPivot]
 theorem AffineRankPivot {F : Type} [Field F] {n : Nat}
@@ -8,7 +9,7 @@ theorem AffineRankPivot {F : Type} [Field F] {n : Nat}
     (hconst : ∀ x ∈ C, x p = a) (hv : v p = b) (hab : a ≠ b) :
     AffineRank
         { rowCount := n + 1
-          columns := AdjoinColumn C v } =
+          columns := insert v C } =
       AffineRank
           { rowCount := n + 1
             columns := C } + 1 := by
