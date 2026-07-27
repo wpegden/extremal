@@ -31,7 +31,7 @@
 | CoWeightZeroProjectionSaturation | proof | Saturation at equality in the co-weight-zero projection | open |
 | CoordinateCountProjection | proof | Weight and co-weight under restriction | closed |
 | CoordinateHyperplaneBound | proof | Coordinate hyperplanes: bound and equality rigidity | open |
-| CoordinateRestriction | proof | Injective coordinate restriction | open |
+| CoordinateRestriction | proof | Injective coordinate restriction | closed |
 | CoordinateSlice | definition | - | closed |
 | CoordinateSumZero | definition | - | closed |
 | DeleteCoordinate | definition | - | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 68/111 closed
+**Summary:** 69/111 closed
