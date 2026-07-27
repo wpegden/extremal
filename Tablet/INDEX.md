@@ -13,7 +13,7 @@
 | AffineProfileDefectMonotone | lemma | proof | open | - | Nonnegative and monotone affine defect | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, AttainableCardinalities, CIdealBound, ExactProfileCardinalityLe, FullProfileConstruction, FullProfileFamily, IsProfileUnion, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence |
 | AffineProfileExtremal | definition | definition | closed | - | - | AffineRank, AttainableCardinalities, IsProfileUnion |
 | AffineProfileShift | definition | definition | closed | - | - | LabelFamily |
-| AffineProfileStrictEquality | lemma | proof | open | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
+| AffineProfileStrictEquality | lemma | proof | open | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, ShiftedAffineSliceRecurrence, SupportRows |
 | AffineRank | definition | definition | closed | - | - | VectorFamily |
 | AffineRankPivot | lemma | proof | closed | - | Affine pivot | AffineRank |
 | AffineRankSandwich | lemma | proof | open | - | Linear--affine rank sandwich | AffineRank, LinearRank |

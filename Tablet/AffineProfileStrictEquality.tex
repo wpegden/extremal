@@ -88,9 +88,13 @@ the two displayed defects forces inequality (1) to be equality.
 Choose the extremal family \(M\) from the statement.  The degenerate
 case in which every support row is nonzero in every column is
 impossible.  In that case every column has exactly \(m\) nonzero
-coordinates, so there are exactly \(m\) support rows.  Restriction to
-those rows injects \(M\) into the full exact-profile family on \(m\)
-rows.  Thus, by \(\noderef{ProfileBaseCount}\),
+coordinates, by the exact-profile condition in \(\noderef{IsProfile}\)
+and the nonzero, pairwise-disjoint label sets in
+\(\noderef{LabelFamily}\).  Since every support row is nonzero in every
+column, the definition in \(\noderef{SupportRows}\) then shows that
+there are exactly \(m\) support rows.  Restriction to those rows injects
+\(M\) into the full exact-profile family on \(m\) rows.  Thus, by
+\(\noderef{ProfileBaseCount}\),
 \[
  |M|\leq B_{r-1}(\mathbf k)<B_r(\mathbf k)\leq A_r(\mathbf k).
 \]
@@ -98,9 +102,11 @@ Here the first inequality follows by adjoining \(r-1-m\) zero
 coordinates.  The strict middle inequality follows by embedding the
 full family on \(r-1\) rows into \(r\) rows with a new zero coordinate
 and observing that, since \(m>0\), \(m<r\), and every active label set
-is nonempty, there are also exact-profile vectors using the new
-coordinate.  The last inequality is the lower construction from
-\(\noderef{FullProfileConstruction}\).  This contradicts extremality.
+is nonempty by \(\noderef{LabelFamily}\), the coordinate-counting
+condition in \(\noderef{IsProfile}\) also gives exact-profile vectors
+using the new coordinate.  The last inequality is the lower
+construction from \(\noderef{FullProfileConstruction}\).  This
+contradicts extremality.
 
 Consequently there is a row \(p\) with both a zero entry and a nonzero
 label entry.  Decompose \(M\) into \(M_0\) and \(M_a\), \(a\in L_i\),
@@ -109,7 +115,9 @@ disjoint partition; after deleting \(p\), their profiles are
 \(\mathbf k\) and \(\mathbf k-\mathbf e_i\), respectively.
 By \(\noderef{ProfileSliceRankBound}\), using an entry from a different
 nonempty slice as pivot, each deleted slice has affine rank at most
-\(r-1+\delta\).  Hence
+\(r-1+\delta\).  The defining extremal upper bound in
+\(\noderef{AffineProfileExtremal}\), together with the displayed
+decrement equality at \(r-1\) for each nonzero slice, therefore gives
 \[
  |M_0|\leq A_{r-1}(\mathbf k),\qquad
  |M_a|\leq B_{r-1}(\mathbf k-\mathbf e_i).
@@ -213,9 +221,12 @@ Choose any active \(h\) and \(b\in L_h\), possible because
        >B_{r-2}(\mathbf k-\mathbf e_h)
        =A_{r-2}(\mathbf k-\mathbf e_h).
 \]
-Therefore the deleted \(b\)-slice has affine rank at least
-\(r-1+\delta\); otherwise it would be admissible at budget
-\(r-2+\delta\).  In the original family, adjoining \(v\) to \(M_b\)
+By the defining upper-bound property of
+\(\noderef{AffineProfileExtremal}\), any exact-profile family of affine
+rank at most \(r-2+\delta\) has cardinality at most
+\(A_{r-2}(\mathbf k-\mathbf e_h)\).  Therefore the deleted \(b\)-slice
+has affine rank at least \(r-1+\delta\).  In the original family,
+adjoining \(v\) to \(M_b\)
 raises affine rank once because row \(p\) changes from \(b\) to zero.
 Adjoining \(u\) raises it again because row \(t\) is zero on \(M_b\)
 and on \(v\), but nonzero on \(u\).  Two applications of

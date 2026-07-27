@@ -6,11 +6,14 @@ import Tablet.CoordinateSlice
 import Tablet.DeleteCoordinate
 import Tablet.FixedCoordinateSliceDeletion
 import Tablet.FullProfileConstruction
+import Tablet.IsProfile
+import Tablet.LabelFamily
 import Tablet.ProfileBaseCount
 import Tablet.ProfileCountPascal
 import Tablet.ProfileDecrement
 import Tablet.ProfileSliceDecomposition
 import Tablet.ProfileSliceRankBound
+import Tablet.ShiftedAffineSliceRecurrence
 import Tablet.SupportRows
 
 -- [TABLET NODE: AffineProfileStrictEquality]
