@@ -101,8 +101,8 @@ The part-membership clause of
 \(\noderef{ProfilePartPartition}\) makes
 \(\mathcal C_{\mathbf k_0}\) a subfamily of \(\mathcal C\), so
 \(T\subseteq\operatorname{supp}(\mathcal C)\).  Conversely, take a
-support row \(j\) of \(\mathcal C\).  By
-\(\noderef{SupportRowsCharacterization}\), some column
+support row \(j\) of \(\mathcal C\).  By the defining membership
+condition in \(\noderef{SupportRows}\), some column
 \(x\in\mathcal C\) has \(x_j\ne0\).  The covering clause of
 \(\noderef{ProfilePartPartition}\) puts \(x\) in
 \(\mathcal C_{\mathbf h}\) for some \(\mathbf h\in S\).  This
@@ -111,7 +111,8 @@ support row \(j\) of \(\mathcal C\).  By
 to \(x_j\ne0\).  Hence \(\mathbf h\in S^*\), and the equality clause
 above gives
 \(\operatorname{supp}(\mathcal C_{\mathbf h})=T\).  Since \(x_j\ne0\),
-we have \(j\in T\).  Thus
+the defining membership condition in \(\noderef{SupportRows}\) puts
+\(j\) in \(\operatorname{supp}(\mathcal C_{\mathbf h})=T\).  Thus
 \(\operatorname{supp}(\mathcal C)=T\), whose cardinality is \(r+1\).
 This proves shifted rigidity without imposing any condition on the
 original row count.
@@ -139,7 +140,7 @@ For an arbitrary-row-count extremal family, the equality clause of
 support size \(r\), and a common support for all its nonzero profile
 parts.  Repeating verbatim the preceding two-inclusion argument, using
 \(\noderef{ProfilePartPartition}\),
-\(\noderef{SupportRowsCharacterization}\), and
+\(\noderef{SupportRows}\), and
 \(\noderef{ZeroProfileIff}\), identifies the support of the whole
 family with that common support.  Its cardinality is therefore \(r\).
 This proves the third formula and its rigidity assertion.  The

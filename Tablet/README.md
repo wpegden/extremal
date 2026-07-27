@@ -105,7 +105,6 @@
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | open |
 | SupportRestriction | definition | - | closed |
 | SupportRows | definition | - | closed |
-| SupportRowsCharacterization | proof | Nonzero-row semantics | closed |
 | TCo | proof | The eventual co-weight theorem | closed |
 | TCoNonzero | proof | The positive co-weight theorem | open |
 | TEven | proof | The eventual affine profile theorem | open |
@@ -121,4 +120,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 59/116 closed
+**Summary:** 58/115 closed

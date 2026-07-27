@@ -21,7 +21,7 @@
 | AttainableCardinalities | definition | definition | closed | - | - | VectorFamily |
 | CIdealBound | corollary | proof | open | - | The three ideal bounds | CoWeightIdealEquality, DownSetProfileEquality, IsDownSet, ProfileBoxSum, ProfileCountSum, ProfileMultinomial, WeightIdealEquality |
 | CKZero | corollary | proof | open | - | The co-weight-zero extremal number and its rigidity | CoWeightIdealEquality, CoWeightZeroProjectionSaturation, FamilyRow, SparseTorusFunctional |
-| CMultipleWeights | corollary | proof | open | - | Finite sets of profiles | FiniteProfileUnionUpperRigidity, FullProfileUnionCount, FullProfileUnionRankBounds, ProfilePartPartition, SupportRowsCharacterization, ZeroProfileIff |
+| CMultipleWeights | corollary | proof | open | - | Finite sets of profiles | FiniteProfileUnionUpperRigidity, FullProfileUnionCount, FullProfileUnionRankBounds, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | CoWeight | definition | definition | closed | - | - | Preamble |
 | CoWeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, CoWeight, LinearRank |
 | CoWeightIdealEquality | lemma | proof | open | - | Co-weight ideal equality | CoWeightExtremal, CoordinateCountProjection, CoordinateRestriction, ExactCoWeightCount, LengthMonotonicity |
@@ -43,13 +43,13 @@
 | ExactProfileCardinalityLe | lemma | proof | open | - | Exact-profile families are bounded by the extremal number | AttainableCardinalities, CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfileUnion, LengthMonotonicity, ProfileBox, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileCount | lemma | proof | open | - | Exact profile count | IsProfile, LabelFamily, LabelProduct, ProfileMultinomial |
 | ExactProfileExtremalSandwich | lemma | proof | open | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBox, ProfileBoxSum, ProfileExtremal, ProfileProjection |
-| ExactProfileSaturation | lemma | proof | open | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRowsCharacterization |
+| ExactProfileSaturation | lemma | proof | open | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
 | ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
 | ExactWeightCount | lemma | proof | open | - | Exact weight count | Weight |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
 | FiniteProfileThreshold | lemma | proof | open | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
-| FiniteProfileUnionUpperRigidity | lemma | proof | open | - | Finite-profile upper bounds and equality structure | ExactProfileCardinalityLe, ExactProfileSaturation, FiniteProfileThreshold, FinsetSummandEquality, IsShiftedProfile, LabelProduct, ProfilePartPartition, SupportRowsCharacterization, ZeroProfileIff |
+| FiniteProfileUnionUpperRigidity | lemma | proof | open | - | Finite-profile upper bounds and equality structure | ExactProfileCardinalityLe, ExactProfileSaturation, FiniteProfileThreshold, FinsetSummandEquality, IsShiftedProfile, LabelProduct, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | FinsetSummandEquality | lemma | proof | closed | - | Equality in a finite sum of termwise bounds | Preamble |
 | FixedCoordinateSliceDeletion | lemma | proof | closed | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
 | FullProfileConstruction | lemma | proof | open | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |
@@ -104,7 +104,6 @@
 | SparseTorusFunctional | lemma | proof | open | - | A functional nonvanishing on the torus is one-sparse | Preamble |
 | SupportRestriction | definition | definition | closed | - | - | SupportRows, VectorFamily |
 | SupportRows | definition | definition | closed | - | - | VectorFamily |
-| SupportRowsCharacterization | lemma | proof | closed | - | Nonzero-row semantics | SupportRows |
 | TCo | theorem | proof | closed | - | The eventual co-weight theorem | CKZero, CoWeightLayerSize, TCoNonzero |
 | TCoNonzero | theorem | proof | open | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
 | TEven | theorem | proof | open | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineRank, AffineRankPivot, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence, SupportRows |
@@ -120,4 +119,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 59 | **Open:** 57
+**Total:** 115 nodes | **Closed:** 58 | **Open:** 57

@@ -5,7 +5,7 @@ import Tablet.FinsetSummandEquality
 import Tablet.IsShiftedProfile
 import Tablet.LabelProduct
 import Tablet.ProfilePartPartition
-import Tablet.SupportRowsCharacterization
+import Tablet.SupportRows
 import Tablet.ZeroProfileIff
 
 -- [TABLET NODE: FiniteProfileUnionUpperRigidity]

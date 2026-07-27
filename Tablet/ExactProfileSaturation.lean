@@ -4,7 +4,7 @@ import Tablet.IsProfile
 import Tablet.LabelProduct
 import Tablet.ProfileMultinomial
 import Tablet.SupportRestriction
-import Tablet.SupportRowsCharacterization
+import Tablet.SupportRows
 
 -- [TABLET NODE: ExactProfileSaturation]
 theorem ExactProfileSaturation

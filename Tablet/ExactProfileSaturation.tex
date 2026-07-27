@@ -31,9 +31,10 @@ Use the support equivalence fixed in
 \(\noderef{SupportRestriction}\), and denote the resulting coordinate
 restriction map by \(\rho\).  We first prove that \(\rho\) is injective
 on the columns of \(\mathcal C\).  If a row \(j\) is outside
-\(\operatorname{supp}(\mathcal C)\), the equivalence in
-\(\noderef{SupportRowsCharacterization}\) says that no column is
-nonzero at \(j\); hence every column is zero there.  If
+\(\operatorname{supp}(\mathcal C)\), then by the defining membership
+condition in \(\noderef{SupportRows}\) there is no column
+\(x\in\mathcal C\) with \(x_j\ne0\).  Hence every column is zero at
+\(j\).  If
 \(\rho(x)=\rho(y)\), then \(x\) and \(y\) agree on every support row,
 and both are zero on every other row.  Therefore \(x=y\).
 It follows that

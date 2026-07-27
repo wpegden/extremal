@@ -2,7 +2,7 @@ import Tablet.FiniteProfileUnionUpperRigidity
 import Tablet.FullProfileUnionCount
 import Tablet.FullProfileUnionRankBounds
 import Tablet.ProfilePartPartition
-import Tablet.SupportRowsCharacterization
+import Tablet.SupportRows
 import Tablet.ZeroProfileIff
 
 -- [TABLET NODE: CMultipleWeights]
