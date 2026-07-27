@@ -1,0 +1,82 @@
+\begin{lemma}[The shifted singleton-label case]
+Fix \(s\geq1\), a profile
+\(\mathbf k\in\mathbb Z_{\geq1}^{s}\), and positive integers
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\).  There is an integer
+\(Q=Q(\mathbf k,\boldsymbol\lambda)\geq1\), chosen independently of
+the field, with the following property.  Let \(F\) be any field and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family satisfying
+\(|L_i|=\lambda_i\).  If \((\mathcal L,\mathbf k)\) is shifted, then,
+for every \(r\geq Q\),
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom{r+1}{\mathbf k}.
+\]
+Moreover, if an exact-\(\mathbf k\) family \(\mathcal C\), on an
+arbitrary original row set, has linear rank at most \(r\) and has this
+extremal cardinality, then
+\[
+ |\operatorname{supp}(\mathcal C)|=r+1.
+\]
+\end{lemma}
+\begin{proof}
+Apply \(\noderef{TEven}\) to \(\mathbf k\) and
+\(\boldsymbol\lambda\), and let \(Q\geq1\) be its field-independent
+threshold.  By \(\noderef{IsShiftedProfile}\), shiftedness supplies
+labels \(\ell_i\) with \(L_i=\{\ell_i\}\) for every \(i\).  Since
+\(|L_i|=\lambda_i\), it follows that every \(\lambda_i=1\).
+Consequently, at affine budget \(r+1\), the singleton-label clause of
+\(\noderef{TEven}\) gives
+\[
+ \operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\})
+ =\binom{r+1}{\mathbf k}.
+\tag{1}
+\]
+
+For the lower bound, take the full family
+\(\mathcal V_{r+1}(\mathcal L,\mathbf k)\).  Shiftedness and
+\(\noderef{ShiftedFullProfileRankBound}\) give
+\[
+ \operatorname{rank}
+   \bigl(\mathcal V_{r+1}(\mathcal L,\mathbf k)\bigr)\leq r.
+\tag{2}
+\]
+Its cardinality is
+\(\binom{r+1}{\mathbf k}\mathcal L^{\mathbf k}\) by
+\(\noderef{FullProfileConstruction}\).  Each \(L_i\) is a singleton,
+so the definition \(\noderef{LabelProduct}\) gives
+\(\mathcal L^{\mathbf k}=1\).  Thus (2), together with the definitions
+\(\noderef{AttainableCardinalities}\) and
+\(\noderef{ProfileExtremal}\), proves
+\[
+ \binom{r+1}{\mathbf k}
+ \leq\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\}).
+\tag{3}
+\]
+On the other hand, the right-hand inequality in
+\(\noderef{ExactProfileExtremalSandwich}\) and (1) give
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ \leq\operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\})
+ =\binom{r+1}{\mathbf k}.
+\tag{4}
+\]
+This proves the formula.
+
+Let \(\mathcal C\) now be an ordinary extremizer as in the statement.
+By the second inequality in \(\noderef{AffineRankSandwich}\),
+\(\operatorname{arank}(\mathcal C)\leq r+1\).  Equations (1), (3),
+and (4) give the full equality chain
+\[
+ |\mathcal C|
+ =\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom{r+1}{\mathbf k}
+ =\operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\}).
+\tag{5}
+\]
+In particular, equality in the ordinary upper bound forces equality
+in the affine upper bound at budget \(r+1\).  Since \(s\geq1\) and all
+\(k_i>0\), the profile has positive total weight.  The singleton-label
+rigidity clause of \(\noderef{TEven}\), applied using (5), yields
+\(|\operatorname{supp}(\mathcal C)|=r+1\), as required by
+\(\noderef{SupportRows}\).
+\end{proof}

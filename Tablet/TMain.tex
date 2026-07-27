@@ -1,0 +1,75 @@
+\begin{theorem}[The eventual ordinary profile theorem]
+Fix \(s\geq1\), a positive profile
+\(\mathbf k\in\mathbb Z_{\geq1}^{s}\), and positive integers
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\).  Suppose either \(s=1\)
+or every \(\lambda_i=1\).  There is an integer
+\[
+ R=R(\mathbf k,\boldsymbol\lambda)\geq1
+\]
+with the following property, uniformly over the field.  Let \(F\) be
+an arbitrary field and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family over \(F\) satisfying
+\(|L_i|=\lambda_i\).  For every \(r\geq R\),
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =
+ \begin{cases}
+ \displaystyle\binom{r+1}{\mathbf k},
+   &(\mathcal L,\mathbf k)\text{ is shifted},\\[6pt]
+ \displaystyle\binom r{\mathbf k}\mathcal L^{\mathbf k},
+   &(\mathcal L,\mathbf k)\text{ is not shifted}.
+ \end{cases}
+\]
+Moreover, if an exact-\(\mathbf k\) family \(\mathcal C\), on an
+arbitrary original row set, has linear rank at most \(r\) and has the
+displayed extremal cardinality, then
+\[
+ |\operatorname{supp}(\mathcal C)|
+ =
+ \begin{cases}
+ r+1,&(\mathcal L,\mathbf k)\text{ is shifted},\\
+ r,&(\mathcal L,\mathbf k)\text{ is not shifted}.
+ \end{cases}
+\]
+\end{theorem}
+\begin{proof}
+Choose the three field-independent thresholds supplied by
+\(\noderef{OrdinarySingletonNonshiftedCase}\),
+\(\noderef{OrdinaryOneListNonsingletonCase}\), and
+\(\noderef{OrdinaryShiftedSingletonCase}\), and let \(R\) be their
+maximum.  It depends only on \(\mathbf k\) and
+\(\boldsymbol\lambda\), is at least \(1\), and every \(r\geq R\)
+lies beyond all three thresholds.
+
+If \((\mathcal L,\mathbf k)\) is shifted, apply
+\(\noderef{OrdinaryShiftedSingletonCase}\).  It gives both
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom{r+1}{\mathbf k}
+\]
+and exactly \(r+1\) support rows for every ordinary extremizer on an
+arbitrary original row set.
+
+It remains to assume that \((\mathcal L,\mathbf k)\) is not shifted.
+First suppose every \(\lambda_i=1\).  Since
+\(|L_i|=\lambda_i\), for each \(i\) there is a unique
+\(\ell_i\) with \(L_i=\{\ell_i\}\).  If
+\(\sum_i k_i\ell_i\) were zero, these labels would witness shiftedness
+in the sense of \(\noderef{IsShiftedProfile}\), a contradiction.
+Therefore the weighted sum is nonzero, and
+\(\noderef{OrdinarySingletonNonshiftedCase}\) gives the nonshifted
+formula and exactly \(r\) support rows.
+
+Finally suppose that not every \(\lambda_i\) equals \(1\).  The assumed
+regime then forces \(s=1\).  Positivity of the unique
+\(\lambda_i\), together with its failure to equal \(1\), implies that
+it is greater than \(1\).  Thus the unique label set has more than one
+element, and \(\noderef{OrdinaryOneListNonsingletonCase}\) gives
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom r{\mathbf k}\mathcal L^{\mathbf k}
+\]
+and exactly \(r\) support rows for every extremizer.  These alternatives
+exhaust precisely the one-list and all-singleton regimes, proving both
+piecewise assertions.
+\end{proof}

@@ -1,0 +1,81 @@
+\begin{lemma}[The nonsingleton one-list case]
+Fix \(s\geq1\), a profile
+\(\mathbf k\in\mathbb Z_{\geq1}^{s}\), and positive integers
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\).  There is an integer
+\(Q=Q(\mathbf k,\boldsymbol\lambda)\geq1\), chosen independently of
+the field, with the following property.  Let \(F\) be any field and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family satisfying
+\(|L_i|=\lambda_i\).  If \(s=1\) and the unique label set has more than
+one element, then, for every \(r\geq Q\),
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom r{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+Moreover, if an exact-\(\mathbf k\) family \(\mathcal C\), on an
+arbitrary original row set, has linear rank at most \(r\) and has this
+extremal cardinality, then
+\[
+ |\operatorname{supp}(\mathcal C)|=r.
+\]
+\end{lemma}
+\begin{proof}
+Apply \(\noderef{TEven}\) to \(\mathbf k\) and
+\(\boldsymbol\lambda\), and let \(Q\geq1\) be the resulting threshold.
+It is selected before \(F\) and \(\mathcal L\).  At affine budget
+\(r+1\), the nonsingleton one-list clause of that theorem gives
+\[
+ \operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\})
+ =\binom{(r+1)-1}{\mathbf k}\mathcal L^{\mathbf k}
+ =\binom r{\mathbf k}\mathcal L^{\mathbf k},
+\tag{1}
+\]
+because \(r+1\geq Q\) whenever \(r\geq Q\).
+
+For the lower bound, take the full exact-profile family
+\(\mathcal V_r(\mathcal L,\mathbf k)\).  Its cardinality is
+\(\binom r{\mathbf k}\mathcal L^{\mathbf k}\) by
+\(\noderef{FullProfileConstruction}\), and
+\(\noderef{FullProfileLinearRankBound}\) gives it linear rank at most
+\(r\).  Hence it is an attainable family in
+\(\noderef{AttainableCardinalities}\), so the definition
+\(\noderef{ProfileExtremal}\) gives
+\[
+ \binom r{\mathbf k}\mathcal L^{\mathbf k}
+ \leq \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\}).
+\tag{2}
+\]
+The right-hand inequality of
+\(\noderef{ExactProfileExtremalSandwich}\), followed by (1), gives the
+reverse inequality:
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ \leq\operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\})
+ =\binom r{\mathbf k}\mathcal L^{\mathbf k}.
+\tag{3}
+\]
+Equations (2) and (3) prove the formula.
+
+Now let \(\mathcal C\) be an ordinary extremizer as in the statement.
+The second inequality of \(\noderef{AffineRankSandwich}\) gives
+\[
+ \operatorname{arank}(\mathcal C)
+ \leq\operatorname{rank}(\mathcal C)+1\leq r+1.
+\]
+More importantly, the equalities just proved show, term by term,
+\[
+ |\mathcal C|
+ =\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom r{\mathbf k}\mathcal L^{\mathbf k}
+ =\operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\}).
+\tag{4}
+\]
+Thus ordinary equality really is equality in the affine bound at budget
+\(r+1\), rather than only an inequality.  Since every \(k_i>0\) and
+\(s\geq1\), the total profile weight is positive.  The nonsingleton
+one-list rigidity clause of \(\noderef{TEven}\), applied using (4),
+therefore gives
+\[
+ |\operatorname{supp}(\mathcal C)|=(r+1)-1=r,
+\]
+with support interpreted by \(\noderef{SupportRows}\).
+\end{proof}

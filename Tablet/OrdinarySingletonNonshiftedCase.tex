@@ -1,0 +1,71 @@
+\begin{lemma}[The nonshifted singleton-label case]
+Fix \(s\geq1\), a profile
+\(\mathbf k\in\mathbb Z_{\geq1}^{s}\), and positive integers
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\).  There is an integer
+\(Q=Q(\mathbf k,\boldsymbol\lambda)\geq1\), chosen independently of
+the field, with the following property.  Let \(F\) be any field and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family with
+\(|L_i|=\lambda_i=1\) for every \(i\).  Write
+\(L_i=\{\ell_i\}\), and suppose
+\[
+ c:=\sum_{i\in[s]}k_i\ell_i\ne0\quad\text{in }F.
+\]
+Then, for every \(r\geq Q\),
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom r{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+Moreover, if an exact-\(\mathbf k\) family \(\mathcal C\), on an
+arbitrary original row set, has linear rank at most \(r\) and has this
+extremal cardinality, then
+\[
+ |\operatorname{supp}(\mathcal C)|=r.
+\]
+\end{lemma}
+\begin{proof}
+Apply \(\noderef{TEven}\) to \(\mathbf k\) and
+\(\boldsymbol\lambda\), and use its field-independent threshold \(Q\).
+The hypotheses \(s\geq1\) and \(\lambda_i>0\) are exactly those needed
+there.  Since every \(\lambda_i=1\), that theorem gives, for every
+\(r\geq Q\),
+\[
+ \operatorname{aex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\binom r{\mathbf k}.
+\tag{1}
+\]
+
+We next compare the two attainable-cardinality sets, not merely their
+displayed suprema.  Let \(\mathcal C\) be any exact-\(\mathbf k\)
+family.  The label identities \(L_i=\{\ell_i\}\), the nonzero scalar
+\(c\), and the exact-profile hypothesis allow
+\(\noderef{SingletonProfileRankEquality}\) to be applied, giving
+\[
+ \operatorname{arank}(\mathcal C)
+ =\operatorname{rank}(\mathcal C).
+\tag{2}
+\]
+Thus a cardinality is attainable with affine-rank budget \(r\) if and
+only if it is attainable with linear-rank budget \(r\), in the sense of
+\(\noderef{AttainableCardinalities}\).  Taking the natural suprema in
+the definitions \(\noderef{AffineProfileExtremal}\) and
+\(\noderef{ProfileExtremal}\) yields
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =\operatorname{aex}_{F,\mathcal L}(r,\{\mathbf k\}).
+\tag{3}
+\]
+Furthermore, the definition \(\noderef{LabelProduct}\) and
+\(|L_i|=1\) give
+\(\mathcal L^{\mathbf k}=\prod_i1^{k_i}=1\).  Combining (1)--(3)
+proves the asserted extremal formula.
+
+Finally let \(\mathcal C\) satisfy the equality hypotheses in the
+statement.  Equation (2) turns its linear-rank bound into
+\(\operatorname{arank}(\mathcal C)\leq r\), while (1)--(3) turn its
+ordinary extremal cardinality into equality with the affine extremal
+number.  Since \(s\geq1\) and every \(k_i>0\), one has
+\(\sum_i k_i>0\).  The singleton-label rigidity clause of
+\(\noderef{TEven}\) therefore applies to \(\mathcal C\) and gives
+\(|\operatorname{supp}(\mathcal C)|=r\), where support rows are as in
+\(\noderef{SupportRows}\).
+\end{proof}

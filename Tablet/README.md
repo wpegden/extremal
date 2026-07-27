@@ -56,6 +56,9 @@
 | LinearRank | definition | - | closed |
 | NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | open |
 | NonzeroDotProductCount | proof | Nonzero dot-product count | open |
+| OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | open |
+| OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | open |
+| OrdinarySingletonNonshiftedCase | proof | The nonshifted singleton-label case | open |
 | ProfileBaseCount | definition | - | closed |
 | ProfileBox | definition | - | closed |
 | ProfileBoxSum | definition | - | closed |
@@ -78,6 +81,7 @@
 | TCo | proof | The eventual co-weight theorem | closed |
 | TCoNonzero | proof | The positive co-weight theorem | open |
 | TEven | proof | The eventual affine profile theorem | open |
+| TMain | proof | The eventual ordinary profile theorem | closed |
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
 | VectorFamily | definition | - | closed |
@@ -86,4 +90,4 @@
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 39/81 closed
+**Summary:** 40/85 closed
