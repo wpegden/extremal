@@ -54,9 +54,16 @@ q(q-1)\,2F_{\kappa-1}^{(q)}(r)
 Thus the added tail is strictly smaller than the part of the main layer
 deleted by \(W\).  When \(\kappa=0\), the tail is empty, while (2) has a
 positive right side because \(q\geq3\) and \(F_0^{(q)}(r)>0\), so again
-\(N>0\).  Taking cardinalities in (1) yields
+\(N>0\).  By \(\noderef{CoWeightLayerSize}\), the complete exact
+co-weight-\(\kappa\) layer in \(F^r\) has cardinality
+\(F_\kappa^{(q)}(r)\).  Consequently, taking cardinalities in (1),
+deleting the \(N\) main-layer points in \(W\), and adding the lower tail,
+whose cardinality is strictly less than \(N\), gives
 \[
-|A|<F_\kappa^{(q)}(r).
+|A|\leq
+\bigl(F_\kappa^{(q)}(r)-N\bigr)
++|\{x:\operatorname{cowt}(x)<\kappa\}|
+<F_\kappa^{(q)}(r).
 \]
 Finally, the monotonicity estimate in
 \(\noderef{CoWeightLayerEstimates}\) gives
