@@ -91,7 +91,7 @@
 | ProfilePart | definition | definition | closed | - | - | IsProfile, VectorFamily |
 | ProfilePartPartition | lemma | proof | closed | - | Partition into exact-profile parts | ExactProfileUnique, IsProfileUnion, LinearRank, ProfilePart |
 | ProfileProjection | lemma | proof | closed | - | Profiles under coordinate restriction | IsProfile, LabelFamily |
-| ProfileSliceDecomposition | lemma | proof | open | - | Exact-profile slice decomposition | CoordinateSlice, DeleteCoordinate, IsProfile, LabelFamily, ProfileDecrement |
+| ProfileSliceDecomposition | lemma | proof | closed | - | Exact-profile slice decomposition | CoordinateSlice, DeleteCoordinate, IsProfile, LabelFamily, ProfileDecrement |
 | ProfileSliceRankBound | lemma | proof | closed | - | One-step rank bound for a slice | AffineRank, AffineRankPivot, CoordinateSlice, FixedCoordinateSliceDeletion |
 | RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 75 | **Open:** 36
+**Total:** 111 nodes | **Closed:** 76 | **Open:** 35

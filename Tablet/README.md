@@ -92,7 +92,7 @@
 | ProfilePart | definition | - | closed |
 | ProfilePartPartition | proof | Partition into exact-profile parts | closed |
 | ProfileProjection | proof | Profiles under coordinate restriction | closed |
-| ProfileSliceDecomposition | proof | Exact-profile slice decomposition | open |
+| ProfileSliceDecomposition | proof | Exact-profile slice decomposition | closed |
 | ProfileSliceRankBound | proof | One-step rank bound for a slice | closed |
 | RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | open |
 | RowHyperplaneEncoding | definition | - | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 75/111 closed
+**Summary:** 76/111 closed
