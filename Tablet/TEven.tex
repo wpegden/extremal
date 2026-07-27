@@ -37,7 +37,10 @@ For a fixed label family write
  B_t(\mathbf h)=B_{\mathcal L,\mathbf h}(t),
 \]
 using \(\noderef{AffineProfileShift}\) and
-\(\noderef{ProfileBaseCount}\).  We prove, by induction on
+\(\noderef{ProfileBaseCount}\).  Here the affine extremal number and
+the admissibility condition for its singleton profile set are those of
+\(\noderef{AffineProfileExtremal}\) and
+\(\noderef{IsProfileUnion}\), respectively.  We prove, by induction on
 \(m=\sum_i k_i\), a threshold depending only on
 \(\mathbf k\) and the numbers \(\lambda_i\) such that
 \[
@@ -55,32 +58,67 @@ budget at least \(1\) the affine extremal number is \(1\).  This proves
 
 Suppose \(m=1\).  First assume every label set is a singleton.  There
 is a unique active index \(i\), with \(k_i=1\), and every admissible
-column has the form \(\ell_i e_j\).  For a family using \(d\) support
-rows, the augmented columns \((1,\ell_i e_j)\) are linearly independent:
+column has the form \(\ell_i e_j\).  Write \(d\) for the number of
+support rows in the sense of \(\noderef{SupportRows}\).  The augmented
+columns \((1,\ell_i e_j)\), one for each support row, are linearly independent:
 in a linear relation, the \(j\)-th coordinate gives
-\(\ell_i c_j=0\), hence \(c_j=0\), since \(\ell_i\ne0\).
+\(\ell_i c_j=0\), hence \(c_j=0\), since
+\(\ell_i\ne0\) by \(\noderef{LabelFamily}\).
 Thus its affine rank and cardinality are both \(d\).  At budget \(r\)
 the maximum is consequently \(r=\binom r{\mathbf k}\), and equality
-forces exactly \(r\) support rows.
+forces exactly \(r\) support rows.  This last simplification uses
+\(\noderef{ProfileMultinomial}\) and \(\noderef{LabelProduct}\), since
+all label sets are singletons.
 
 Now assume \(s=1\) and \(|L_1|>1\), still with \(k_1=1\).  If a family
 uses \(d\) rows and contains at most one column on each row, its
 cardinality is \(d\) and its affine rank is \(d\), by the same
-independence argument.  If some row carries two distinct labels, choose
-one column on every support row.  They have affine rank \(d\), and the
-second label on the repeated row raises it to \(d+1\) by
-\(\noderef{AffineRankPivot}\); every remaining column lies in this
-\((d+1)\)-dimensional augmented span.  Hence an affine-rank-\(\leq r\)
-family has at most \(|L_1|(r-1)\) columns for \(r\geq2\).  The full
-family on \(r-1\) rows from \(\noderef{FullProfileConstruction}\)
-attains that number and has affine rank at most \(r\).  Equality forces
-all labels on each of exactly \(r-1\) rows.  Thus the formula and
-rigidity hold for \(m\leq1\), with a uniform threshold at most \(2\).
+independence argument.  Thus, under affine-rank budget \(r\), a
+no-repeat family has at most \(r\) columns.  For \(r\geq3\), this is
+strictly less than \(|L_1|(r-1)\), because \(|L_1|\geq2\).
+
+If instead some row carries two distinct labels, choose one column on
+every one of the \(d\) support rows, and call the repeated row \(p\).
+The columns chosen off row \(p\) all have entry zero in row \(p\);
+adjoining the first chosen column on \(p\), whose entry there is
+nonzero, raises their affine rank by one by
+\(\noderef{AffineRankPivot}\).  Thus the \(d\) chosen columns have
+affine rank \(d\).  Let their labels be \(\ell_j\), and let the second
+column on row \(p\) have label \(\ell'_p\ne\ell_p\).  If its augmented
+column were a linear combination of the chosen augmented columns, the
+coordinate \(j\ne p\) would force the coefficient of the column on row
+\(j\) to be zero.  The leading augmented coordinate would then force
+the remaining coefficient, on row \(p\), to be one, whereas coordinate
+\(p\) would force \(\ell'_p=\ell_p\), a contradiction.  The second
+column therefore raises the affine rank to \(d+1\).  These \(d+1\)
+independent augmented columns span the full \((d+1)\)-dimensional
+augmented coordinate space on those \(d\) rows, so every remaining
+column lies in their span.
+Consequently the affine rank is exactly \(d+1\), and the budget gives
+\(d\leq r-1\).  There are at most \(|L_1|\) columns on each support row,
+so
+\[
+ |\mathcal C|\leq |L_1|d\leq |L_1|(r-1).
+\]
+The full family on \(r-1\) rows from
+\(\noderef{FullProfileConstruction}\) attains this number and has affine
+rank at most \(r\).  If equality holds, the strict no-repeat bound rules
+out the first case, and equality in both displayed inequalities forces
+\(d=r-1\) and exactly \(|L_1|\) columns on every support row.  Thus every
+label occurs on each of exactly \(r-1\) rows.  By
+\(\noderef{ProfileMultinomial}\) and \(\noderef{LabelProduct}\), the
+attained number is
+\(\binom{r-1}{k_1}|L_1|^{k_1}=|L_1|(r-1)\).
+Thus the formula and rigidity hold for \(m\leq1\), with a uniform base
+threshold at most \(3\) in the theorem's actual affine-rank budget
+(equivalently, at most \(2\) in the normalized budget in this shifted
+one-list case).
 
 Assume now \(m\geq2\) and that the result, including rigidity, has been
 proved for every profile of total weight \(m-1\).  For each active
 \(i\), apply the induction hypothesis to
-\(\mathbf k-\mathbf e_i\), with the same cardinality vector
+\(\mathbf k-\mathbf e_i\), as defined in
+\(\noderef{ProfileDecrement}\), with the same cardinality vector
 \(\boldsymbol\lambda\), and call the resulting threshold \(Q_i\).
 These \(Q_i\) depend only on \(\mathbf k\) and
 \(\boldsymbol\lambda\), not on \(F\) or on the actual labels.  Choose
@@ -168,15 +206,19 @@ paper's variable \(r\).  If \(s=1\) and \(|L_1|>1\), then
 \(\delta=1\), so \(t=r-1\), and
 \[
  B_{r-1}(\mathbf k)
- =\binom{r-1}{k_1}|L_1|^{k_1};
+ =\binom{r-1}{k_1}|L_1|^{k_1}.
 \]
-the normalized support size is \(r-1\).  If every label set is a
-singleton, then \(\delta=0\) and
-\(\mathcal L^{\mathbf k}=1\), so
+This is the simplification supplied by
+\(\noderef{ProfileMultinomial}\) and \(\noderef{LabelProduct}\).  The
+normalized support size is \(r-1\).
+If every label set is a singleton, then \(\delta=0\) and
+\(\mathcal L^{\mathbf k}=1\) by \(\noderef{LabelProduct}\), so
 \[
  B_r(\mathbf k)=\binom r{\mathbf k}
 \]
-and the support size is \(r\).  Taking the larger translated threshold
+with the guarded multinomial interpreted by
+\(\noderef{ProfileMultinomial}\), and the support size is \(r\).
+Taking the larger translated threshold
 if necessary gives \(Q(\mathbf k,\boldsymbol\lambda)\geq1\), chosen
 before \(F\) and \(\mathcal L\), as asserted.
 \end{proof}

@@ -4,13 +4,18 @@ import Tablet.AffineProfileExtremal
 import Tablet.AffineProfileShift
 import Tablet.AffineRank
 import Tablet.AffineRankPivot
+import Tablet.AffineRankSandwich
 import Tablet.CIdealBound
 import Tablet.EventuallyZeroOfStrictDescent
 import Tablet.FullProfileConstruction
 import Tablet.IsProfile
+import Tablet.IsProfileUnion
+import Tablet.LabelFamily
+import Tablet.LabelProduct
 import Tablet.ProfileBaseCount
 import Tablet.ProfileCountPascal
 import Tablet.ProfileDecrement
+import Tablet.ProfileMultinomial
 import Tablet.ShiftedAffineSliceRecurrence
 import Tablet.SupportRows
 
