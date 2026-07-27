@@ -82,7 +82,6 @@
 | OrdinarySingletonNonshiftedCase | proof | The nonshifted singleton-label case | open |
 | PositiveWeightSpecialization | proof | Positive exact weights | open |
 | ProfileBaseCount | definition | - | closed |
-| ProfileBox | definition | - | closed |
 | ProfileBoxSum | definition | - | closed |
 | ProfileCountPascal | proof | Guarded profile Pascal recurrence | open |
 | ProfileCountSum | definition | - | closed |
@@ -117,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 55/112 closed
+**Summary:** 54/111 closed

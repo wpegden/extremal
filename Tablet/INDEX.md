@@ -38,9 +38,9 @@
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
 | ExactCoWeightCount | lemma | proof | open | - | Exact co-weight count | CoWeight |
 | ExactHyperplaneCoWeightCount | lemma | proof | open | - | Exact co-weight layer count in a hyperplane | CoWeight, CoWeightLayerSize, HyperplaneCorrection, NonzeroDotProductCount |
-| ExactProfileCardinalityLe | lemma | proof | open | - | Exact-profile families are bounded by the extremal number | AttainableCardinalities, CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfileUnion, LengthMonotonicity, ProfileBox, ProfileBoxSum, ProfileExtremal, ProfileProjection |
+| ExactProfileCardinalityLe | lemma | proof | open | - | Exact-profile families are bounded by the extremal number | AttainableCardinalities, CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfileUnion, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileCount | lemma | proof | open | - | Exact profile count | IsProfile, LabelFamily, LabelProduct, ProfileMultinomial |
-| ExactProfileExtremalSandwich | lemma | proof | open | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBox, ProfileBoxSum, ProfileExtremal, ProfileProjection |
+| ExactProfileExtremalSandwich | lemma | proof | open | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileSaturation | lemma | proof | open | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
 | ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
 | ExactWeightCount | lemma | proof | open | - | Exact weight count | Weight |
@@ -81,8 +81,7 @@
 | PositiveWeightSpecialization | lemma | proof | open | - | Positive exact weights | AttainableCardinalities, IsProfileUnion, NonzeroLabelFamily, NonzeroLabelShiftedIff, NonzeroLabelSpecializationIdentities, NonzeroProfileWeightEquivalence, ProfileExtremal, TMain, WeightExtremal |
 | Preamble | preamble | preamble | closed | - | - | - |
 | ProfileBaseCount | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
-| ProfileBox | definition | definition | closed | - | - | Preamble |
-| ProfileBoxSum | definition | definition | closed | - | - | LabelProduct, ProfileBox, ProfileMultinomial |
+| ProfileBoxSum | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
 | ProfileCountPascal | lemma | proof | open | - | Guarded profile Pascal recurrence | ExactProfileCount, FixedCoordinateSliceDeletion, LabelFamily, LabelProduct, ProfileDecrement, ProfileMultinomial, ProfileSliceDecomposition |
 | ProfileCountSum | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial, TruncatedProfiles |
 | ProfileDecrement | definition | definition | closed | - | - | Preamble |
@@ -116,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 112 nodes | **Closed:** 55 | **Open:** 57
+**Total:** 111 nodes | **Closed:** 54 | **Open:** 57

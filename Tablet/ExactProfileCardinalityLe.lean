@@ -4,7 +4,6 @@ import Tablet.ExactProfileCount
 import Tablet.ExactProfileUnique
 import Tablet.IsProfileUnion
 import Tablet.LengthMonotonicity
-import Tablet.ProfileBox
 import Tablet.ProfileBoxSum
 import Tablet.ProfileExtremal
 import Tablet.ProfileProjection
