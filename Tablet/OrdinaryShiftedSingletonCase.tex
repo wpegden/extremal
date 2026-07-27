@@ -40,13 +40,14 @@ For the lower bound, take the full family
    \bigl(\mathcal V_{r+1}(\mathcal L,\mathbf k)\bigr)\leq r.
 \tag{2}
 \]
-Its cardinality is
+This is an exact-\(\mathbf k\) family, and its cardinality is
 \(\binom{r+1}{\mathbf k}\mathcal L^{\mathbf k}\) by
-\(\noderef{FullProfileConstruction}\).  Each \(L_i\) is a singleton,
-so the definition \(\noderef{LabelProduct}\) gives
-\(\mathcal L^{\mathbf k}=1\).  Thus (2), together with the definitions
-\(\noderef{AttainableCardinalities}\) and
-\(\noderef{ProfileExtremal}\), proves
+\(\noderef{FullProfileConstruction}\).  Applying
+\(\noderef{ExactProfileCardinalityLe}\) to this family using (2) bounds
+that cardinality by
+\(\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})\).  Each \(L_i\)
+is a singleton, so the definition \(\noderef{LabelProduct}\) gives
+\(\mathcal L^{\mathbf k}=1\).  Hence
 \[
  \binom{r+1}{\mathbf k}
  \leq\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\}).
@@ -73,10 +74,17 @@ and (4) give the full equality chain
  =\operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\}).
 \tag{5}
 \]
-In particular, equality in the ordinary upper bound forces equality
-in the affine upper bound at budget \(r+1\).  Since \(s\geq1\) and all
+For the singleton profile set, \(\noderef{IsProfileUnion}\) says that
+the admissibility predicate is equivalent to exact profile
+\(\mathbf k\): an exact-\(\mathbf k\) column uses \(\mathbf k\) as its
+witness, while any witness in \(\{\mathbf k\}\) must equal
+\(\mathbf k\).  Thus the exact-profile hypothesis on \(\mathcal C\)
+makes it admissible for the affine extremal problem.  Together with
+\(\operatorname{arank}(\mathcal C)\leq r+1\), equation (5) and the
+definition \(\noderef{AffineProfileExtremal}\) identify \(\mathcal C\)
+as an affine extremizer at budget \(r+1\).  Since \(s\geq1\) and all
 \(k_i>0\), the profile has positive total weight.  The singleton-label
-rigidity clause of \(\noderef{TEven}\), applied using (5), yields
+rigidity clause of \(\noderef{TEven}\) therefore yields
 \(|\operatorname{supp}(\mathcal C)|=r+1\), as required by
 \(\noderef{SupportRows}\).
 \end{proof}

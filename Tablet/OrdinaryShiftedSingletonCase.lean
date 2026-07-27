@@ -1,8 +1,11 @@
 import Tablet.AffineRankSandwich
+import Tablet.AffineProfileExtremal
 import Tablet.AttainableCardinalities
+import Tablet.ExactProfileCardinalityLe
 import Tablet.ExactProfileExtremalSandwich
 import Tablet.FullProfileConstruction
 import Tablet.IsProfile
+import Tablet.IsProfileUnion
 import Tablet.IsShiftedProfile
 import Tablet.LabelProduct
 import Tablet.ProfileExtremal

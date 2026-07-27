@@ -35,19 +35,32 @@ there.  Since every \(\lambda_i=1\), that theorem gives, for every
 \]
 
 We next compare the two attainable-cardinality sets, not merely their
-displayed suprema.  Let \(\mathcal C\) be any exact-\(\mathbf k\)
-family.  The label identities \(L_i=\{\ell_i\}\), the nonzero scalar
-\(c\), and the exact-profile hypothesis allow
+displayed suprema.  By \(\noderef{IsProfileUnion}\), for the singleton
+profile set \(S=\{\mathbf k\}\) the admissibility predicate is equivalent
+to exact profile \(\mathbf k\).  Indeed, an exact-\(\mathbf k\) column
+is admissible by taking \(\mathbf k\) as the witness in \(S\), whereas
+an admissible column has a witness \(\mathbf h\in\{\mathbf k\}\), so
+\(\mathbf h=\mathbf k\) and the column has exact profile
+\(\mathbf k\).
+
+Let \(\mathcal C\) be any family admissible for this singleton profile
+set.  The preceding equivalence makes it an exact-\(\mathbf k\) family.
+The label identities \(L_i=\{\ell_i\}\), the nonzero scalar \(c\), and
+this exact-profile property allow
 \(\noderef{SingletonProfileRankEquality}\) to be applied, giving
 \[
  \operatorname{arank}(\mathcal C)
  =\operatorname{rank}(\mathcal C).
 \tag{2}
 \]
-Thus a cardinality is attainable with affine-rank budget \(r\) if and
-only if it is attainable with linear-rank budget \(r\), in the sense of
-\(\noderef{AttainableCardinalities}\).  Taking the natural suprema in
-the definitions \(\noderef{AffineProfileExtremal}\) and
+Conversely, every exact-\(\mathbf k\) family is admissible for the
+singleton profile set by the same equivalence.  Hence every witness in
+either attainable-cardinality set is eligible for the other, and (2)
+makes its affine-rank bound at budget \(r\) equivalent to its linear-rank
+bound at that budget.  The two sets in
+\(\noderef{AttainableCardinalities}\) are therefore equal.  Taking their
+natural suprema in the definitions
+\(\noderef{AffineProfileExtremal}\) and
 \(\noderef{ProfileExtremal}\) yields
 \[
  \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
@@ -63,7 +76,12 @@ Finally let \(\mathcal C\) satisfy the equality hypotheses in the
 statement.  Equation (2) turns its linear-rank bound into
 \(\operatorname{arank}(\mathcal C)\leq r\), while (1)--(3) turn its
 ordinary extremal cardinality into equality with the affine extremal
-number.  Since \(s\geq1\) and every \(k_i>0\), one has
+number.  The singleton admissibility equivalence from
+\(\noderef{IsProfileUnion}\) makes this exact-\(\mathbf k\) family
+admissible for the affine problem.  Its affine-rank bound and its
+cardinality equality with the affine extremal number therefore identify
+it, by \(\noderef{AffineProfileExtremal}\), as an affine extremizer at
+budget \(r\).  Since \(s\geq1\) and every \(k_i>0\), one has
 \(\sum_i k_i>0\).  The singleton-label rigidity clause of
 \(\noderef{TEven}\) therefore applies to \(\mathcal C\) and gives
 \(|\operatorname{supp}(\mathcal C)|=r\), where support rows are as in

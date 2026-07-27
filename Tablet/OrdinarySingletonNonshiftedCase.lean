@@ -1,6 +1,7 @@
 import Tablet.AffineProfileExtremal
 import Tablet.AttainableCardinalities
 import Tablet.IsProfile
+import Tablet.IsProfileUnion
 import Tablet.LabelProduct
 import Tablet.ProfileExtremal
 import Tablet.SingletonProfileRankEquality
