@@ -89,7 +89,7 @@
 | ProfileExtremal | definition | - | closed |
 | ProfileMultinomial | definition | - | closed |
 | ProfilePart | definition | - | closed |
-| ProfilePartPartition | proof | Partition into exact-profile parts | open |
+| ProfilePartPartition | proof | Partition into exact-profile parts | closed |
 | ProfileProjection | proof | Profiles under coordinate restriction | closed |
 | ProfileSliceDecomposition | proof | Exact-profile slice decomposition | open |
 | ProfileSliceRankBound | proof | One-step rank bound for a slice | closed |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 65/110 closed
+**Summary:** 66/110 closed
