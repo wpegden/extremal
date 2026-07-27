@@ -34,7 +34,6 @@
 | CoordinateSlice | definition | definition | closed | - | - | VectorFamily |
 | CoordinateSumZero | definition | definition | closed | - | - | Preamble |
 | DeleteCoordinate | definition | definition | closed | - | - | VectorFamily |
-| DistinctColumns | lemma | proof | closed | - | Distinct-column semantics | VectorFamily |
 | DownSetProfileEquality | lemma | proof | open | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, IsDownSet, LengthMonotonicity, ProfileCountSum, ProfileExtremal, ProfileProjection |
 | DualKernelIndependence | lemma | proof | open | - | Common kernel and dual independence | Preamble |
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
@@ -119,4 +118,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 115 nodes | **Closed:** 58 | **Open:** 57
+**Total:** 114 nodes | **Closed:** 57 | **Open:** 57

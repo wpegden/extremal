@@ -36,7 +36,6 @@
 | CoordinateSlice | definition | - | closed |
 | CoordinateSumZero | definition | - | closed |
 | DeleteCoordinate | definition | - | closed |
-| DistinctColumns | proof | Distinct-column semantics | closed |
 | DownSetProfileEquality | proof | Down-set profile ideal bound | open |
 | DualKernelIndependence | proof | Common kernel and dual independence | open |
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
@@ -120,4 +119,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 58/115 closed
+**Summary:** 57/114 closed
