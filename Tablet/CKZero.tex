@@ -39,7 +39,8 @@ nonzero entry.  We handle the exceptional cases explicitly.
 If \(r=0\), then (1) says that every family row is the zero function,
 because the sum is empty.  On the other hand, the column count is
 \((q-1)^0=1\), so there is a column, and the no-zero-entry hypothesis
-says that every existing family row is nonzero on that column.  Hence
+and \(\noderef{FamilyRow}\) say that every existing family row is nonzero
+on that column.  Hence
 there are no row indices at all.  The assertion that every original row
 is a multiple of a selected row is therefore vacuous.
 
@@ -47,7 +48,8 @@ Suppose next that \(r>0\) and \(q=2\).  There is only one nonzero field
 element, and the column count is \((q-1)^r=1\).  Thus the unique column
 has every entry equal to \(1\).  It cannot be the zero vector because
 its span has the positive dimension \(r\); hence at least one row
-exists.  The span of one nonzero column has dimension \(1\), so \(r=1\).
+exists.  By \(\noderef{LinearRank}\), the span of one nonzero column has
+dimension \(1\), so \(r=1\).
 There is one selected row, and (1), which is now a one-term sum, makes
 every row a scalar multiple of it.
 
@@ -56,7 +58,9 @@ a one-term sum, so the conclusion is immediate.  Assume finally that
 \(r\geq2\), and fix an original row \(u_i\) and coefficients
 \(\lambda_1,\ldots,\lambda_r\) as in (1).  For any
 \(v\in(F^\times)^r\), saturation (2) supplies a column \(x\) whose
-selected entries are \(v\).  Evaluating (1) at that column gives
+selected entries are \(v\).  By \(\noderef{FamilyRow}\), evaluating
+(1) at that column identifies \(u_i(x)\) with the original matrix entry
+\(x_i\) and gives
 \[
  u_i(x)=\sum_{j=1}^r\lambda_jv_j.
 \]

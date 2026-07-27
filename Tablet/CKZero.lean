@@ -1,6 +1,7 @@
 import Tablet.CoWeightIdealEquality
 import Tablet.CoWeightZeroProjectionSaturation
 import Tablet.FamilyRow
+import Tablet.LinearRank
 import Tablet.SparseTorusFunctional
 
 -- [TABLET NODE: CKZero]
