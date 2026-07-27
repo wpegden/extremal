@@ -1,6 +1,13 @@
+import Tablet.AffineProfileExtremal
+import Tablet.AffineRankSandwich
+import Tablet.AttainableCardinalities
+import Tablet.CIdealBound
+import Tablet.ExactProfileCardinalityLe
 import Tablet.AffineProfileShift
 import Tablet.FullProfileConstruction
 import Tablet.FullProfileFamily
+import Tablet.IsProfileUnion
+import Tablet.LabelFamily
 import Tablet.ProfileBaseCount
 import Tablet.ProfileCountPascal
 import Tablet.ProfileDecrement

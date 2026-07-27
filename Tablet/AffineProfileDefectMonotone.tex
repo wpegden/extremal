@@ -33,17 +33,63 @@ hold, and the natural-number defects satisfy
 \]
 \end{lemma}
 \begin{proof}
-Take the full family on \(r\) rows from
-\(\noderef{FullProfileFamily}\).  Its cardinality is
-\(B_{\mathcal L,\mathbf k}(r)\) by
-\(\noderef{FullProfileConstruction}\).  In the singleton-list regime
-its affine rank is at most \(r\).  In the one-list regime with more
-than one label its affine rank is at most \(r+1\).  By the definition of
-the shift in \(\noderef{AffineProfileShift}\), these are both the bound
-\(r+\delta\).  Thus it is admissible for the first affine extremal
-number and proves the first lower bound.  The same argument on \(r-1\)
-rows proves the second lower bound; here \(r-1>0\) follows from
-\(r\geq m+1\) and \(m\geq2\).
+We prove both lower bounds at once.  Fix
+\(n\in\{r,r-1\}\) and put \(t=n+\delta\).  Notice that \(n>0\), since
+\(r\geq m+1\) and \(m\geq2\).  Consider the set of attainable
+cardinalities whose natural supremum, by
+\(\noderef{AffineProfileExtremal}\), is
+\(\operatorname{aex}_{F,\mathcal L}(t,\{\mathbf k\})\); this is the set
+from \(\noderef{AttainableCardinalities}\) formed using affine rank,
+rank bound \(t\), and the predicate of being an
+\((\mathcal L,\{\mathbf k\})\)-vector.  This set is nonempty because the
+empty family has affine rank zero and satisfies the column condition
+vacuously.
+
+We next bound the entire attainable set.  Let an arbitrary member be
+witnessed by a finite vector family \(\mathcal C\).  Thus
+\(\operatorname{arank}(\mathcal C)\leq t\), every column is an
+\((\mathcal L,\{\mathbf k\})\)-vector, and the member is
+\(|\mathcal C|\).  The first inequality of
+\(\noderef{AffineRankSandwich}\) gives
+\(\operatorname{rank}(\mathcal C)\leq t\).  By
+\(\noderef{IsProfileUnion}\), membership in the singleton profile set
+means that every column has exact profile \(\mathbf k\).  Hence
+\(\noderef{ExactProfileCardinalityLe}\) bounds \(|\mathcal C|\) by the
+ordinary exact-profile extremal number
+\(\operatorname{ex}_{F,\mathcal L}(t,\{\mathbf k\})\), and the profile
+clause of \(\noderef{CIdealBound}\) bounds that number by the finite
+quantity
+\[
+ \sum_{\mathbf h\preceq\mathbf k}
+       \binom t{\mathbf h}\mathcal L^{\mathbf h}.
+\]
+This upper bound is independent of the arbitrary witness, so the
+attainable set is bounded.
+
+Now take the full exact-profile family on \(n\) rows from
+\(\noderef{FullProfileFamily}\).  Its columns are
+\((\mathcal L,\{\mathbf k\})\)-vectors by
+\(\noderef{IsProfileUnion}\), and its cardinality is
+\(B_{\mathcal L,\mathbf k}(n)\) by
+\(\noderef{FullProfileConstruction}\) and
+\(\noderef{ProfileBaseCount}\).  It remains to check its affine-rank
+bound.  If every label set is a singleton, the first rank clause of
+\(\noderef{FullProfileConstruction}\) gives affine rank at most \(n\),
+and \(\noderef{AffineProfileShift}\) gives \(\delta=0\).  In the other
+allowed case \(s=1\).  The unique label set is nonempty by
+\(\noderef{LabelFamily}\), so its cardinality is either one or greater
+than one.  Cardinality one returns to the preceding singleton case;
+cardinality greater than one invokes the second rank clause of
+\(\noderef{FullProfileConstruction}\), giving affine rank at most
+\(n+1\), while \(\noderef{AffineProfileShift}\) gives \(\delta=1\).
+Thus the full family always has affine rank at most \(t\), so its
+cardinality belongs to the nonempty bounded attainable set.  Comparison
+with that set's natural supremum proves
+\[
+ B_{\mathcal L,\mathbf k}(n)
+ \leq\operatorname{aex}_{F,\mathcal L}(n+\delta,\{\mathbf k\}).
+\]
+Taking \(n=r\) and \(n=r-1\) gives the two displayed lower bounds.
 
 Apply \(\noderef{ShiftedAffineSliceRecurrence}\) and substitute the
 assumed exact values for every decremented profile.  This gives
