@@ -1,21 +1,56 @@
 \begin{lemma}[Strict equality forces the full common support]
-Let \(F\) be an arbitrary field, let \(s\geq1\), and suppose either
-\(s=1\) or every label set in \(\mathcal L\) is a singleton.  Put
-\(\delta=\delta(\mathcal L)\) and \(m=\sum_i k_i\), where \(m\geq2\).
-Let \(r>2m\), and let \(M\subseteq F^{[n+1]}\) be an exact-profile
-\(\mathbf k\) family of affine rank at most \(r+\delta\) which realizes
-\(\operatorname{aex}(r+\delta,\{\mathbf k\})\).
-
-Assume that the defect at \(r\) equals the defect at \(r-1\), and that
-for every active \(i\) the inductive formula holds for
-\(\mathbf k-\mathbf e_i\) at \(r-1\) and \(r-2\).  Also assume the
-inductive rigidity assertion at \(r-1\): every full-sized
-\((\mathbf k-\mathbf e_i)\)-family of the allowed affine rank has
-exactly \(r-1\) support rows.
+Let \(F\) be an arbitrary field, let \(s\geq1\), let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family over \(F\), and let
+\(\mathbf k=(k_i)_{i\in[s]}\) be a profile.  Put
+\[
+ m=\sum_{i\in[s]}k_i,\qquad \delta=\delta(\mathcal L),
+\]
+and assume \(m\geq2\), \(r>2m\), and either \(s=1\) or every label set
+\(L_i\) is a singleton.  Let \(n\geq0\), and let
+\(M\subseteq F^{[n+1]}\) be a finite family such that every column of
+\(M\) has exact profile \((\mathcal L,\mathbf k)\),
+\[
+ \operatorname{arank}(M)\leq r+\delta,
+ \qquad
+ |M|=\operatorname{aex}_{F,\mathcal L}
+              (r+\delta,\{\mathbf k\}).
+\]
+Suppose that
+\[
+\begin{split}
+ &\operatorname{aex}_{F,\mathcal L}(r+\delta,\{\mathbf k\})
+       -B_{\mathcal L,\mathbf k}(r)\\
+ &\qquad=
+ \operatorname{aex}_{F,\mathcal L}(r-1+\delta,\{\mathbf k\})
+       -B_{\mathcal L,\mathbf k}(r-1).
+\end{split}
+\]
+For every \(i\in[s]\) with \(k_i>0\), suppose further that
+\[
+ \operatorname{aex}_{F,\mathcal L}
+       (r-1+\delta,\{\mathbf k-\mathbf e_i\})
+ =B_{\mathcal L,\mathbf k-\mathbf e_i}(r-1),
+\]
+\[
+ \operatorname{aex}_{F,\mathcal L}
+       (r-2+\delta,\{\mathbf k-\mathbf e_i\})
+ =B_{\mathcal L,\mathbf k-\mathbf e_i}(r-2),
+\]
+and that every finite vector family \(D\) over \(F\), on an arbitrary
+finite number of rows, satisfying
+\[
+\begin{gathered}
+ \operatorname{arank}(D)\leq r-1+\delta,\\
+ \text{every column of \(D\) has exact profile }
+       (\mathcal L,\mathbf k-\mathbf e_i),\\
+ |D|=B_{\mathcal L,\mathbf k-\mathbf e_i}(r-1)
+\end{gathered}
+\]
+has exactly \(r-1\) support rows.
 
 Then
 \[
- \operatorname{aex}(r+\delta,\{\mathbf k\})
+ \operatorname{aex}_{F,\mathcal L}(r+\delta,\{\mathbf k\})
  =B_{\mathcal L,\mathbf k}(r)
  \quad\text{and}\quad
  |\operatorname{supp}(M)|=r.
@@ -23,7 +58,8 @@ Then
 More precisely, there is a row \(p\) containing both zero and a label
 such that equality holds in every slice bound:
 \[
- |M_0|=\operatorname{aex}(r-1+\delta,\{\mathbf k\}),
+ |M_0|=\operatorname{aex}_{F,\mathcal L}
+              (r-1+\delta,\{\mathbf k\}),
  \qquad
  |M_a|=B_{\mathcal L,\mathbf k-\mathbf e_i}(r-1)
  \quad(a\in L_i,\ k_i>0).
@@ -35,29 +71,35 @@ After deleting \(p\), all nonzero slices have one common support
 \begin{proof}
 Set \(A_t(\mathbf h)=
 \operatorname{aex}_{F,\mathcal L}(t+\delta,\{\mathbf h\})\) and
-\(B_t(\mathbf h)=B_{\mathcal L,\mathbf h}(t)\).  The assumed
-decrement formulas, \(\noderef{AffineProfileDefectMonotone}\), and
-\(\noderef{ProfileCountPascal}\) give
+\(B_t(\mathbf h)=B_{\mathcal L,\mathbf h}(t)\).  The displayed
+decrement equality at \(r-1\) and
+\(\noderef{ShiftedAffineSliceRecurrence}\) give
 \[
  A_r(\mathbf k)\leq A_{r-1}(\mathbf k)+
  \sum_{i:k_i>0}|L_i|B_{r-1}(\mathbf k-\mathbf e_i)
  \tag{1}
 \]
-and the analogous equality for \(B_r(\mathbf k)\).  Because the two
-defects are assumed equal, inequality (1) is equality.
+and \(\noderef{ProfileCountPascal}\) gives the analogous equality for
+\(B_r(\mathbf k)\).  The two lower bounds in
+\(\noderef{AffineProfileDefectMonotone}\) make the displayed natural
+subtractions ordinary subtractions.  Therefore the assumed equality of
+the two displayed defects forces inequality (1) to be equality.
 
 Choose the extremal family \(M\) from the statement.  The degenerate
 case in which every support row is nonzero in every column is
-impossible.  Indeed, the argument in
-\(\noderef{ShiftedAffineSliceRecurrence}\) then gives
+impossible.  In that case every column has exactly \(m\) nonzero
+coordinates, so there are exactly \(m\) support rows.  Restriction to
+those rows injects \(M\) into the full exact-profile family on \(m\)
+rows.  Thus, by \(\noderef{ProfileBaseCount}\),
 \[
  |M|\leq B_{r-1}(\mathbf k)<B_r(\mathbf k)\leq A_r(\mathbf k).
 \]
-The strict middle inequality follows by embedding the full family on
-\(r-1\) rows into \(r\) rows with a new zero coordinate and observing
-that, since \(m>0\), \(m<r\), and every active label set is nonempty,
-there are also exact-profile vectors using the new coordinate.  The
-last inequality is the full construction from
+Here the first inequality follows by adjoining \(r-1-m\) zero
+coordinates.  The strict middle inequality follows by embedding the
+full family on \(r-1\) rows into \(r\) rows with a new zero coordinate
+and observing that, since \(m>0\), \(m<r\), and every active label set
+is nonempty, there are also exact-profile vectors using the new
+coordinate.  The last inequality is the lower construction from
 \(\noderef{FullProfileConstruction}\).  This contradicts extremality.
 
 Consequently there is a row \(p\) with both a zero entry and a nonzero
@@ -84,7 +126,7 @@ nonnegative integers, equality must hold in every individual bound:
 \]
 for every active \(i\) and every \(a\in L_i\).
 
-The inductive rigidity hypothesis applied to (3) says that every
+The quantified rigidity assumption applied to (3) says that every
 deleted nonzero slice has \(r-1\) support rows.  Moreover, its
 cardinality is the number of all exact
 \((\mathbf k-\mathbf e_i)\)-vectors on those rows, by
@@ -112,7 +154,8 @@ lemma raises rank by one again.  Thus
  \operatorname{arank}(M_a\setminus p)+2.
 \]
 It follows that the deleted \(a\)-slice has affine rank at most
-\(r-2+\delta\).  The inductive formula at \(r-2\) bounds its size by
+\(r-2+\delta\).  The displayed decrement equality at \(r-2\) bounds
+its size by
 \(B_{r-2}(\mathbf k-\mathbf e_h)\), where \(a\in L_h\).  This is
 strictly smaller than
 \(B_{r-1}(\mathbf k-\mathbf e_h)=|M_a|\), by the same
@@ -130,8 +173,8 @@ Partition \(M_0\) by that entry and delete \(t\).  Every nonempty part
 has another part with a different entry, so
 \(\noderef{ProfileSliceRankBound}\) bounds its deleted affine rank by
 \(r-1+\delta\).  Its profile is decremented once, by
-\(\noderef{ProfileSliceDecomposition}\), and the inductive formulas
-therefore give
+\(\noderef{ProfileSliceDecomposition}\), and the displayed decrement
+equalities at \(r-1\) therefore give
 \[
  |M_0|\leq\sum_{i:k_i>0}|L_i|
  B_{r-1}(\mathbf k-\mathbf e_i)
@@ -151,7 +194,8 @@ choice of \(p\).  Row \(p\) distinguishes it from every column of
 \(\operatorname{arank}(M_0)\leq r-1+\delta\).  Deleting the constant
 row \(t\) preserves affine rank by
 \(\noderef{FixedCoordinateSliceDeletion}\), and leaves profile
-\(\mathbf k-\mathbf e_i\).  Hence
+\(\mathbf k-\mathbf e_i\).  Hence the displayed decrement equality at
+\(r-1\) gives
 \[
  |M_0|\leq B_{r-1}(\mathbf k-\mathbf e_i),\qquad
  \frac{B_{r-1}(\mathbf k-\mathbf e_i)}
