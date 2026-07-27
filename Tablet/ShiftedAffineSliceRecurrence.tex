@@ -33,10 +33,16 @@ family \(M\) with
  |M|=A_r(\mathbf k),\qquad
  \operatorname{arank}(M)\leq r+\delta.
 \]
+If \(M\) is empty, then \(A_r(\mathbf k)=|M|=0\), and the recurrence is
+immediate because its right-hand side is a natural number.  Hence assume
+that \(M\) is nonempty.
 
 First suppose every support row of \(M\) is nonzero in every column.
-Every column has exactly \(m\) nonzero entries, by
-\(\noderef{IsProfile}\), so \(M\) has exactly \(m\) support rows.
+Choose a column \(x\in M\).  Its nonzero coordinates are exactly the
+support rows of \(M\): every support row is nonzero in \(x\) by the case
+hypothesis, while every nonzero coordinate of \(x\) is a support row by
+definition.  The profile condition \(\noderef{IsProfile}\) gives exactly
+\(m\) such coordinates, so \(M\) has exactly \(m\) support rows.
 Restriction to them injects \(M\) into the full set of exact-profile
 vectors on \(m\) rows.  Hence
 \[
