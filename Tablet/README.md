@@ -92,7 +92,7 @@
 | ProfilePartPartition | proof | Partition into exact-profile parts | open |
 | ProfileProjection | proof | Profiles under coordinate restriction | closed |
 | ProfileSliceDecomposition | proof | Exact-profile slice decomposition | open |
-| ProfileSliceRankBound | proof | One-step rank bound for a slice | open |
+| ProfileSliceRankBound | proof | One-step rank bound for a slice | closed |
 | RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | open |
 | RowHyperplaneEncoding | definition | - | closed |
 | ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | open |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 58/110 closed
+**Summary:** 59/110 closed
