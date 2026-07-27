@@ -31,12 +31,14 @@
 | ExactCoWeightCount | lemma | proof | open | - | Exact co-weight count | CoWeight |
 | ExactHyperplaneCoWeightCount | lemma | proof | open | - | Exact co-weight layer count in a hyperplane | CoWeight, CoWeightLayerSize, HyperplaneCorrection, NonzeroDotProductCount |
 | ExactProfileCount | lemma | proof | open | - | Exact profile count | IsProfile, LabelFamily, LabelProduct, ProfileMultinomial |
+| ExactProfileExtremalSandwich | lemma | proof | open | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBox, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactWeightCount | lemma | proof | open | - | Exact weight count | Weight |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
 | FixedCoordinateSliceDeletion | lemma | proof | open | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
 | FullProfileConstruction | lemma | proof | open | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |
 | FullProfileFamily | definition | definition | closed | - | - | IsProfile, VectorFamily |
+| FullProfileLinearRankBound | lemma | proof | closed | - | Ambient rank bound for a full profile family | FullProfileFamily, LinearRank |
 | HyperplaneAltTerm | definition | definition | closed | - | - | Preamble |
 | HyperplaneAlternatingShape | lemma | proof | open | - | Shape of the hyperplane alternating sequence | HyperplaneAltTerm |
 | HyperplaneAlternatingTermBound | lemma | proof | open | - | Uniform bound for the alternating summands | HyperplaneAltTerm |
@@ -45,6 +47,7 @@
 | IsDownSet | definition | definition | closed | - | - | Preamble |
 | IsProfile | definition | definition | closed | - | - | LabelFamily |
 | IsProfileUnion | definition | definition | closed | - | - | IsProfile |
+| IsShiftedProfile | definition | definition | closed | - | - | LabelFamily |
 | LabelFamily | definition | definition | closed | - | - | Preamble |
 | LabelProduct | definition | definition | closed | - | - | LabelFamily |
 | LengthMonotonicity | lemma | proof | open | - | Monotonicity under adjoining a coordinate | CoWeight, IsProfile, IsProfileUnion, LabelFamily, Weight |
@@ -66,6 +69,8 @@
 | RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
 | ShiftedAffineSliceRecurrence | lemma | proof | open | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound |
+| ShiftedFullProfileRankBound | lemma | proof | open | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
+| SingletonProfileRankEquality | lemma | proof | open | - | Affine rank equals rank in the nonshifted singleton case | AffineRank, AffineRankSandwich, IsProfile, LabelFamily, LinearRank |
 | SparseTorusFunctional | lemma | proof | open | - | A functional nonvanishing on the torus is one-sparse | Preamble |
 | SupportRows | definition | definition | closed | - | - | VectorFamily |
 | SupportRowsCharacterization | lemma | proof | closed | - | Nonzero-row semantics | SupportRows |
@@ -80,4 +85,4 @@
 | WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, WeightExtremal |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 
-**Total:** 76 nodes | **Closed:** 37 | **Open:** 39
+**Total:** 81 nodes | **Closed:** 39 | **Open:** 42

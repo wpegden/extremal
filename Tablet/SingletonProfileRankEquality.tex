@@ -1,0 +1,57 @@
+\begin{lemma}[Affine rank equals rank in the nonshifted singleton case]
+Let \(F\) be a field, let
+\(\mathcal L=(L_i)_{i\in[s]}\) satisfy
+\(L_i=\{\ell_i\}\) for every \(i\), and let
+\(\mathbf k\in\mathbb Z_{\geq0}^{s}\).  Put
+\[
+ c:=\sum_{i\in[s]}k_i\ell_i\in F
+\]
+and suppose \(c\ne0\).  If every column of a finite vector family
+\(\mathcal C\) has exact profile \((\mathcal L,\mathbf k)\), then
+\[
+ \operatorname{arank}(\mathcal C)
+ =\operatorname{rank}(\mathcal C).
+\]
+\end{lemma}
+\begin{proof}
+Write the columns of \(\mathcal C\) as a matrix \(M\), with the
+coordinates indexing its rows.  Fix a column \(x\).  By
+\(\noderef{IsProfile}\), exactly \(k_i\) coordinates of \(x\) lie in
+\(L_i\), every other coordinate is zero or lies in some \(L_i\), and
+the label sets are pairwise disjoint and avoid zero by
+\(\noderef{LabelFamily}\).  Since \(L_i=\{\ell_i\}\), grouping the
+coordinate sum according to its unique label set gives
+\[
+ \sum_j x_j=\sum_i k_i\ell_i=c.
+\]
+This identity holds in every column of \(M\).  Consequently, as row
+vectors indexed by the columns,
+\[
+ \sum_j \operatorname{row}_j(M)=c(1,\ldots,1).
+\]
+Because \(c\ne0\), this explicitly recovers the all-ones row:
+\[
+ (1,\ldots,1)
+   =c^{-1}\sum_j\operatorname{row}_j(M).
+\]
+Thus the all-ones row lies in the row span of \(M\), including in the
+empty-column case, where both sides are the unique zero row vector.
+
+To express the same conclusion directly in terms of the column-span
+definitions, define the linear map
+\[
+ T:F^{[n]}\longrightarrow F\times F^{[n]},\qquad
+ T(y)=\left(c^{-1}\sum_jy_j,y\right).
+\]
+For every column \(x\), the identity \(\sum_jx_j=c\) gives
+\(T(x)=(1,x)\).  Linearity therefore maps the span of the original
+columns onto the span of the augmented columns: each augmented generator
+is an image, and the image of any linear combination is the corresponding
+linear combination of the images.  Moreover, \(T\) is injective because
+its second component is \(y\).  Its restriction preserves dimension, so
+the two spans have equal dimension.  By the definitions in
+\(\noderef{AffineRank}\) and \(\noderef{LinearRank}\), this already gives
+the claimed equality.  In particular it gives the reverse of the first
+inequality in \(\noderef{AffineRankSandwich}\), consistently with the
+explicit all-ones-row calculation above.
+\end{proof}

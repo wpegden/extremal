@@ -1,0 +1,76 @@
+\begin{lemma}[Exact-profile affine--linear extremal sandwich]
+Let \(F\) be a field, let \(\mathcal L\) be a label family, let
+\(\mathbf k\) be a profile, and let \(r\geq0\).  Then
+\[
+ \operatorname{aex}_{F,\mathcal L}(r,\{\mathbf k\})
+ \leq
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ \leq
+ \operatorname{aex}_{F,\mathcal L}(r+1,\{\mathbf k\}).
+\]
+\end{lemma}
+\begin{proof}
+We first record the boundedness needed to compare natural suprema.
+For \(t\geq0\), let \(E_t\) be the set of cardinalities attainable by
+exact-profile families of linear rank at most \(t\), as in
+\(\noderef{AttainableCardinalities}\) and
+\(\noderef{ProfileExtremal}\).  We claim that every \(m\in E_t\) is at
+most the finite number \(B_{\mathcal L,\mathbf k}(t)\) from
+\(\noderef{ProfileBoxSum}\).
+
+Indeed, choose a witnessing family \(\mathcal C\), and put
+\(u=\operatorname{rank}(\mathcal C)\leq t\).  By
+\(\noderef{CoordinateRestriction}\), there is an injection
+\(f:[u]\hookrightarrow[n]\) such that restriction to these coordinates
+is injective on the span of \(\mathcal C\), and hence on its column set.
+Thus \(m\) is at most the number of possible restricted columns.  By
+\(\noderef{ProfileProjection}\), the restriction of each exact
+\(\mathbf k\)-profile column has some exact profile
+\(\mathbf h\preceq\mathbf k\).  These \(\mathbf h\) form precisely the
+finite principal box in \(\noderef{ProfileBox}\).
+
+Appending zero coordinates preserves all the profile counts, because
+zero belongs to no label set by \(\noderef{LabelFamily}\).  Iterating the
+profile inequality in \(\noderef{LengthMonotonicity}\) from length \(u\)
+to length \(t\) therefore bounds the possible restrictions by the
+number of length-\(t\) vectors whose profile lies in that box.  Exact
+profiles are disjoint: the \(i\)-th component is uniquely the number of
+coordinates lying in \(L_i\), by \(\noderef{IsProfile}\).  Hence this
+last number is the sum of the exact-profile counts over
+\(\mathbf h\preceq\mathbf k\).  Applying
+\(\noderef{ExactProfileCount}\) to every summand gives
+\[
+ m\leq
+ \sum_{\mathbf h\preceq\mathbf k}
+   \binom t{\mathbf h}\mathcal L^{\mathbf h}
+ =B_{\mathcal L,\mathbf k}(t).
+\]
+When \(s>0\), the resulting finite comparison is the profile inequality
+recorded in \(\noderef{CIdealBound}\).  The pointwise argument above also
+covers \(s=0\), when the profile box consists of its unique empty profile;
+retaining this pointwise form before taking a supremum is essential here.
+
+Let \(A_t\) similarly denote the cardinalities attainable at affine
+rank at most \(t\), as in \(\noderef{AffineProfileExtremal}\).
+The first inequality of \(\noderef{AffineRankSandwich}\) shows
+\(A_t\subseteq E_t\), so \(A_t\) is bounded as well.  Both sets are
+nonempty: the empty family on zero rows has cardinality and both ranks
+zero, and its column condition is vacuous.
+
+We may now compare their natural suprema without any unbounded-set
+exception.  Again by the first rank inequality, \(A_r\subseteq E_r\);
+monotonicity of the supremum on nonempty bounded subsets of the natural
+numbers gives
+\[
+ \sup A_r\leq\sup E_r.
+\]
+For the other inclusion, the second inequality of
+\(\noderef{AffineRankSandwich}\) says that a family of linear rank at
+most \(r\) has affine rank at most \(r+1\).  Hence
+\(E_r\subseteq A_{r+1}\), and bounded-supremum monotonicity gives
+\[
+ \sup E_r\leq\sup A_{r+1}.
+\]
+Substituting the definitions of the two extremal numbers proves both
+displayed inequalities.
+\end{proof}

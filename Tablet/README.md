@@ -33,12 +33,14 @@
 | ExactCoWeightCount | proof | Exact co-weight count | open |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
 | ExactProfileCount | proof | Exact profile count | open |
+| ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | open |
 | ExactWeightCount | proof | Exact weight count | open |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
 | FamilyRow | definition | - | closed |
 | FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | open |
 | FullProfileConstruction | proof | Full-profile lower constructions | open |
 | FullProfileFamily | definition | - | closed |
+| FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
 | HyperplaneAltTerm | definition | - | closed |
 | HyperplaneAlternatingShape | proof | Shape of the hyperplane alternating sequence | open |
 | HyperplaneAlternatingTermBound | proof | Uniform bound for the alternating summands | open |
@@ -47,6 +49,7 @@
 | IsDownSet | definition | - | closed |
 | IsProfile | definition | - | closed |
 | IsProfileUnion | definition | - | closed |
+| IsShiftedProfile | definition | - | closed |
 | LabelFamily | definition | - | closed |
 | LabelProduct | definition | - | closed |
 | LengthMonotonicity | proof | Monotonicity under adjoining a coordinate | open |
@@ -67,6 +70,8 @@
 | RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | open |
 | RowHyperplaneEncoding | definition | - | closed |
 | ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | open |
+| ShiftedFullProfileRankBound | proof | Shifted full profiles lie in the sum-zero hyperplane | open |
+| SingletonProfileRankEquality | proof | Affine rank equals rank in the nonshifted singleton case | open |
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | open |
 | SupportRows | definition | - | closed |
 | SupportRowsCharacterization | proof | Nonzero-row semantics | closed |
@@ -81,4 +86,4 @@
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 37/76 closed
+**Summary:** 39/81 closed

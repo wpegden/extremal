@@ -1,0 +1,45 @@
+\begin{lemma}[Shifted full profiles lie in the sum-zero hyperplane]
+Let \(F\) be a field, let \(\mathcal L\) be a label family, and suppose
+that \((\mathcal L,\mathbf k)\) is shifted.  Every column \(x\) of the
+full profile family \(\mathcal V_{r+1}(\mathcal L,\mathbf k)\) satisfies
+\[
+ \sum_{j\in[r+1]}x_j=0.
+\]
+Consequently,
+\[
+ \operatorname{rank}
+   \bigl(\mathcal V_{r+1}(\mathcal L,\mathbf k)\bigr)\leq r.
+\]
+\end{lemma}
+\begin{proof}
+Unpack shiftedness using \(\noderef{IsShiftedProfile}\).  There are
+labels \(\ell_i\) such that \(L_i=\{\ell_i\}\) for every \(i\) and
+\(\sum_i k_i\ell_i=0\) in \(F\).
+
+Let \(x\) be a column of the full family.  By
+\(\noderef{FullProfileFamily}\), it has exact profile
+\((\mathcal L,\mathbf k)\).  The definition in
+\(\noderef{IsProfile}\) says that exactly \(k_i\) coordinates of \(x\)
+lie in \(L_i\), and that every coordinate is zero or lies in one of the
+label sets.  The label-family conditions in
+\(\noderef{LabelFamily}\) make these alternatives disjoint, and
+\(L_i=\{\ell_i\}\).  Partitioning the coordinate sum by its unique label
+set therefore gives
+\[
+ \sum_{j\in[r+1]}x_j
+ =\sum_{i\in[s]}k_i\ell_i=0.
+\]
+This proves the first assertion.
+
+Now consider the linear functional
+\[
+ \sigma:F^{[r+1]}\longrightarrow F,\qquad
+ \sigma(x)=\sum_{j\in[r+1]}x_j.
+\]
+It is nonzero, since it takes every standard coordinate vector to
+\(1\).  Hence its kernel has codimension one in the
+\((r+1)\)-dimensional space \(F^{[r+1]}\), and so has dimension \(r\).
+The first assertion places every column, and therefore their entire
+linear span, in \(\ker\sigma\).  The definition in
+\(\noderef{LinearRank}\) now gives the claimed rank bound.
+\end{proof}
