@@ -69,7 +69,7 @@
 | IsShiftedProfile | definition | - | closed |
 | LabelFamily | definition | - | closed |
 | LabelProduct | definition | - | closed |
-| LengthMonotonicity | proof | Monotonicity under adjoining a coordinate | open |
+| LengthMonotonicity | proof | Monotonicity under adjoining a coordinate | closed |
 | LinearRank | definition | - | closed |
 | NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | open |
 | NonzeroDotProductCount | proof | Nonzero dot-product count | open |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 64/110 closed
+**Summary:** 65/110 closed

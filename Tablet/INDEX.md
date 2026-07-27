@@ -67,7 +67,7 @@
 | IsShiftedProfile | definition | definition | closed | - | - | LabelFamily |
 | LabelFamily | definition | definition | closed | - | - | Preamble |
 | LabelProduct | definition | definition | closed | - | - | LabelFamily |
-| LengthMonotonicity | lemma | proof | open | - | Monotonicity under adjoining a coordinate | CoWeight, IsProfile, IsProfileUnion, LabelFamily |
+| LengthMonotonicity | lemma | proof | closed | - | Monotonicity under adjoining a coordinate | CoWeight, IsProfile, IsProfileUnion, LabelFamily |
 | LinearRank | definition | definition | closed | - | - | VectorFamily |
 | NoncoordinateHyperplaneDeficit | lemma | proof | open | - | A noncoordinate hyperplane forces a strict deficit | CoWeight, CoWeightLayerEstimates, CoWeightLayerSize, HyperplaneCoWeightLowerBound, RowHyperplaneEncoding |
 | NonzeroDotProductCount | lemma | proof | open | - | Nonzero dot-product count | Preamble |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 64 | **Open:** 46
+**Total:** 110 nodes | **Closed:** 65 | **Open:** 45
