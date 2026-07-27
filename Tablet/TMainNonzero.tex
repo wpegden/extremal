@@ -75,11 +75,48 @@ gives
      (r,\{\mathbf k^{+}\})
  =\binom{r+1}{\mathbf k^{+}}.
 \]
-The left side equals
-\(\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})\) by
-\(\noderef{ActiveProfileExtremalEq}\), and the right side equals
-\(\binom{r+1}{\mathbf k}\) by the shifted clause of
-\(\noderef{ActiveProfileFormulaTransport}\).  This proves the shifted
+We now identify both sides directly.  Fix any ambient row count \(n\).
+By \(\noderef{IsProfileUnion}\), a vector belongs to the original
+singleton-profile union precisely when it has exact profile
+\((\mathcal L,\mathbf k)\), and it belongs to the active
+singleton-profile union precisely when it has exact profile
+\((\mathcal L^{+},\mathbf k^{+})\).  These two conditions are
+equivalent by \(\noderef{ActiveProfileExactEquiv}\).  Hence, for every
+vector family on \(n\) rows, the original and active admissibility
+conditions select exactly the same columns.  The vector family itself,
+its cardinality, and its linear rank have not changed.  Thus the same
+vector family witnesses membership in the original set of attainable
+cardinalities from \(\noderef{AttainableCardinalities}\) if and only if
+it witnesses membership in the active set.  This holds for every
+ambient row count, so the two attainable-cardinality sets are equal.
+Unfolding the natural-supremum definition in
+\(\noderef{ProfileExtremal}\) gives
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =
+ \operatorname{ex}_{F,\mathcal L^{+}}
+     (r,\{\mathbf k^{+}\}).
+\]
+
+The same pointwise equivalence identifies the two exact-profile subsets
+of \(F^{[n]}\).  Their finite cardinalities are equal, and applying
+\(\noderef{ExactProfileCount}\) on the two sides gives
+\[
+ \binom n{\mathbf k^{+}}(\mathcal L^{+})^{\mathbf k^{+}}
+ =
+ \binom n{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+In the shifted case, \(\noderef{IsShiftedProfile}\) supplies singleton
+descriptions \(L_i=\{\ell_i\}\) for all original label sets.
+Every active label set is one of these original sets by
+\(\noderef{ActiveLabelFamily}\).  Therefore every factor in both label
+products of \(\noderef{LabelProduct}\) is a power of \(1\), so both
+products equal \(1\).  Substituting these explicit unit products into
+the preceding equality, with \(n=r+1\), yields
+\[
+ \binom{r+1}{\mathbf k^{+}}=\binom{r+1}{\mathbf k}.
+\]
+Together with the extremal-value equality, this proves the shifted
 value.
 
 Let \(\mathcal C\) be an original exact-profile family of rank at most
@@ -103,11 +140,11 @@ that the active pair is not shifted.  The nonshifted clause of
  =\binom r{\mathbf k^{+}}
       (\mathcal L^{+})^{\mathbf k^{+}}.
 \]
-Replace the extremal value by the original one using
-\(\noderef{ActiveProfileExtremalEq}\), and replace the product on the
-right by
-\(\binom r{\mathbf k}\mathcal L^{\mathbf k}\) using the first clause of
-\(\noderef{ActiveProfileFormulaTransport}\).  This is the required
+The equality of the two attainable-cardinality sets proved above
+replaces the active extremal value by the original one.  Taking \(n=r\)
+in the exact-profile count equality proved above replaces the product
+on the right by
+\(\binom r{\mathbf k}\mathcal L^{\mathbf k}\).  This is the required
 nonshifted value.
 
 Finally, an original nonshifted extremizer again consists of exactly the

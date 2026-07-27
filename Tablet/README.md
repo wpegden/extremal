@@ -8,8 +8,6 @@
 | ActiveLabelFamily | definition | - | closed |
 | ActiveProfile | definition | - | closed |
 | ActiveProfileExactEquiv | proof | Deleting inactive lists preserves exact profiles | closed |
-| ActiveProfileExtremalEq | proof | Inactive-list invariance of the singleton-profile extremal value | open |
-| ActiveProfileFormulaTransport | proof | Exact-profile formulas under active restriction | open |
 | ActiveProfileIndex | definition | - | closed |
 | ActiveProfileProperties | proof | Basic properties of active restriction | open |
 | ActiveProfileReindex | definition | - | closed |
@@ -113,7 +111,7 @@
 | TCoNonzero | proof | The positive co-weight theorem | open |
 | TEven | proof | The eventual affine profile theorem | open |
 | TMain | proof | The eventual ordinary profile theorem | closed |
-| TMainNonzero | proof | The eventual nonzero-profile theorem | open |
+| TMainNonzero | proof | The eventual nonzero-profile theorem | closed |
 | TMainSpecial | proof | The eventual exact-weight theorem | open |
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
@@ -126,4 +124,4 @@
 | ZeroProfileContribution | proof | Contribution of the zero profile | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 56/121 closed
+**Summary:** 57/119 closed

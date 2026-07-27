@@ -6,8 +6,6 @@
 | ActiveLabelFamily | definition | definition | closed | - | - | ActiveProfileReindex, LabelFamily |
 | ActiveProfile | definition | definition | closed | - | - | ActiveProfileReindex |
 | ActiveProfileExactEquiv | lemma | proof | closed | - | Deleting inactive lists preserves exact profiles | ActiveLabelFamily, ActiveProfile, IsProfile |
-| ActiveProfileExtremalEq | lemma | proof | open | - | Inactive-list invariance of the singleton-profile extremal value | ActiveProfileExactEquiv, ProfileExtremal |
-| ActiveProfileFormulaTransport | lemma | proof | open | - | Exact-profile formulas under active restriction | ActiveProfileExactEquiv, ExactProfileCount, IsShiftedProfile |
 | ActiveProfileIndex | definition | definition | closed | - | - | Preamble |
 | ActiveProfileProperties | lemma | proof | open | - | Basic properties of active restriction | ActiveLabelCard, ActiveProfile |
 | ActiveProfileReindex | definition | definition | closed | - | - | ActiveProfileIndex |
@@ -112,7 +110,7 @@
 | TCoNonzero | theorem | proof | open | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
 | TEven | theorem | proof | open | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineRank, AffineRankPivot, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence, SupportRows |
 | TMain | theorem | proof | closed | - | The eventual ordinary profile theorem | IsShiftedProfile, OrdinaryOneListNonsingletonCase, OrdinaryShiftedSingletonCase, OrdinarySingletonNonshiftedCase |
-| TMainNonzero | theorem | proof | open | - | The eventual nonzero-profile theorem | ActiveLabelCard, ActiveProfileExtremalEq, ActiveProfileFormulaTransport, ActiveProfileProperties, ActiveProfileShiftedEquiv, SupportRows, TMain |
+| TMainNonzero | theorem | proof | closed | - | The eventual nonzero-profile theorem | ActiveLabelCard, ActiveLabelFamily, ActiveProfile, ActiveProfileExactEquiv, ActiveProfileProperties, ActiveProfileShiftedEquiv, ExactProfileCount, ProfileExtremal, SupportRows, TMain |
 | TMainSpecial | theorem | proof | open | - | The eventual exact-weight theorem | PositiveWeightSpecialization, WeightZeroSpecialization |
 | TruncatedProfiles | definition | definition | closed | - | - | Preamble |
 | UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
@@ -125,4 +123,4 @@
 | ZeroProfileContribution | lemma | proof | open | - | Contribution of the zero profile | ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, ProfilePart, ZeroProfileIff |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 121 nodes | **Closed:** 56 | **Open:** 65
+**Total:** 119 nodes | **Closed:** 57 | **Open:** 62
