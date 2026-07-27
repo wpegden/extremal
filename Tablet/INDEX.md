@@ -51,7 +51,7 @@
 | FiniteProfileUnionUpperRigidity | lemma | proof | open | - | Finite-profile upper bounds and equality structure | ExactProfileCardinalityLe, ExactProfileSaturation, FiniteProfileThreshold, FinsetSummandEquality, IsShiftedProfile, LabelProduct, LinearRank, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | FinsetSummandEquality | lemma | proof | closed | - | Equality in a finite sum of termwise bounds | Preamble |
 | FixedCoordinateSliceDeletion | lemma | proof | closed | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
-| FullProfileConstruction | lemma | proof | open | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |
+| FullProfileConstruction | lemma | proof | closed | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |
 | FullProfileFamily | definition | definition | closed | - | - | IsProfile, VectorFamily |
 | FullProfileLinearRankBound | lemma | proof | closed | - | Ambient rank bound for a full profile family | FullProfileFamily, LinearRank |
 | FullProfileSpan | lemma | proof | open | - | Span of a full nonzero profile | CoordinateSumZero, FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 74 | **Open:** 37
+**Total:** 111 nodes | **Closed:** 75 | **Open:** 36

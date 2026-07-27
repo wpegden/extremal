@@ -53,7 +53,7 @@
 | FiniteProfileUnionUpperRigidity | proof | Finite-profile upper bounds and equality structure | open |
 | FinsetSummandEquality | proof | Equality in a finite sum of termwise bounds | closed |
 | FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | closed |
-| FullProfileConstruction | proof | Full-profile lower constructions | open |
+| FullProfileConstruction | proof | Full-profile lower constructions | closed |
 | FullProfileFamily | definition | - | closed |
 | FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
 | FullProfileSpan | proof | Span of a full nonzero profile | open |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 74/111 closed
+**Summary:** 75/111 closed
