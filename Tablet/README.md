@@ -41,7 +41,7 @@
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | closed |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
-| ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | open |
+| ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | closed |
 | ExactProfileCount | proof | Exact profile count | closed |
 | ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | open |
 | ExactProfileSaturation | proof | Saturation on the support | open |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 77/111 closed
+**Summary:** 78/111 closed
