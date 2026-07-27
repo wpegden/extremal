@@ -45,7 +45,7 @@
 | ExactWeightCount | lemma | proof | open | - | Exact weight count | Weight |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
-| FixedCoordinateSliceDeletion | lemma | proof | open | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
+| FixedCoordinateSliceDeletion | lemma | proof | closed | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
 | FullProfileConstruction | lemma | proof | open | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |
 | FullProfileFamily | definition | definition | closed | - | - | IsProfile, VectorFamily |
 | FullProfileLinearRankBound | lemma | proof | closed | - | Ambient rank bound for a full profile family | FullProfileFamily, LinearRank |
@@ -108,4 +108,4 @@
 | WeightZeroSpecialization | lemma | proof | open | - | Exact weight zero | WeightExtremal, WeightIdealEquality |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 
-**Total:** 104 nodes | **Closed:** 47 | **Open:** 57
+**Total:** 104 nodes | **Closed:** 48 | **Open:** 56

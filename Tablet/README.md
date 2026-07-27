@@ -47,7 +47,7 @@
 | ExactWeightCount | proof | Exact weight count | open |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
 | FamilyRow | definition | - | closed |
-| FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | open |
+| FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | closed |
 | FullProfileConstruction | proof | Full-profile lower constructions | open |
 | FullProfileFamily | definition | - | closed |
 | FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
@@ -109,4 +109,4 @@
 | WeightZeroSpecialization | proof | Exact weight zero | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 47/104 closed
+**Summary:** 48/104 closed
