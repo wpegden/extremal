@@ -4,7 +4,7 @@ import Mathlib.Data.Nat.Lattice
 import Mathlib.Data.Set.Card
 
 -- [TABLET NODE: WeightExtremal]
-noncomputable def WeightExtremal (F : Type) [Field F]
+noncomputable def WeightExtremal (F : Type) [Field F] [Fintype F]
     (r : Nat) (T : Set Nat) : Nat :=
 -- BODY
   sSup (AttainableCardinalities (LinearRank (F := F))
