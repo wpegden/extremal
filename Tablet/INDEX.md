@@ -23,7 +23,7 @@
 | CMultipleWeights | corollary | proof | open | - | Finite sets of profiles | FiniteProfileUnionUpperRigidity, FullProfileUnionCount, FullProfileUnionRankBounds, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | CoWeight | definition | definition | closed | - | - | Preamble |
 | CoWeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, CoWeight, LinearRank |
-| CoWeightIdealEquality | lemma | proof | open | - | Co-weight ideal equality | CoWeightExtremal, CoordinateCountProjection, CoordinateRestriction, ExactCoWeightCount, LengthMonotonicity |
+| CoWeightIdealEquality | lemma | proof | open | - | Co-weight ideal equality | CoWeightExtremal, CoordinateCountProjection, CoordinateRestriction, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | CoWeightLayerEstimates | lemma | proof | open | - | Geometric estimates for co-weight layers | CoWeightLayerSize |
 | CoWeightLayerSize | definition | definition | closed | - | - | Preamble |
 | CoWeightZeroProjectionSaturation | lemma | proof | open | - | Saturation at equality in the co-weight-zero projection | CoWeight, CoordinateRestriction, ExactCoWeightCount, FamilyRow, LinearRank |
@@ -82,7 +82,7 @@
 | Preamble | preamble | preamble | closed | - | - | - |
 | ProfileBaseCount | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
 | ProfileBoxSum | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
-| ProfileCountPascal | lemma | proof | open | - | Guarded profile Pascal recurrence | ExactProfileCount, FixedCoordinateSliceDeletion, LabelFamily, LabelProduct, ProfileDecrement, ProfileMultinomial, ProfileSliceDecomposition |
+| ProfileCountPascal | lemma | proof | open | - | Guarded profile Pascal recurrence | ExactProfileCount, FixedCoordinateSliceDeletion, IsProfile, LabelFamily, LabelProduct, ProfileDecrement, ProfileMultinomial, ProfileSliceDecomposition |
 | ProfileCountSum | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial, TruncatedProfiles |
 | ProfileDecrement | definition | definition | closed | - | - | Preamble |
 | ProfileExtremal | definition | definition | closed | - | - | AttainableCardinalities, IsProfileUnion, LinearRank |
@@ -91,7 +91,7 @@
 | ProfilePartPartition | lemma | proof | open | - | Partition into exact-profile parts | ExactProfileUnique, IsProfileUnion, LinearRank, ProfilePart |
 | ProfileProjection | lemma | proof | open | - | Profiles under coordinate restriction | IsProfile, LabelFamily |
 | ProfileSliceDecomposition | lemma | proof | open | - | Exact-profile slice decomposition | CoordinateSlice, DeleteCoordinate, IsProfile, LabelFamily, ProfileDecrement |
-| ProfileSliceRankBound | lemma | proof | open | - | One-step rank bound for a slice | AffineRankPivot, FixedCoordinateSliceDeletion |
+| ProfileSliceRankBound | lemma | proof | open | - | One-step rank bound for a slice | AffineRank, AffineRankPivot, CoordinateSlice, FixedCoordinateSliceDeletion |
 | RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
 | ShiftedAffineSliceRecurrence | lemma | proof | open | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound |
@@ -110,7 +110,7 @@
 | UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
 | VectorFamily | definition | definition | closed | - | - | Preamble |
 | WeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, LinearRank |
-| WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, WeightExtremal |
+| WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, LinearRank, WeightExtremal |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 

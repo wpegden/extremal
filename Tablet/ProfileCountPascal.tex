@@ -24,7 +24,9 @@ exact-profile \(\mathbf k\) vectors on \([n]\).  Injectivity and
 cardinality preservation are supplied by
 \(\noderef{FixedCoordinateSliceDeletion}\).  For surjectivity, take any
 profile-\(\mathbf k\) vector on \([n]\) and insert a zero in position
-\(p\).  Since zero belongs to no label set by
+\(p\).  By the exact-profile definition \(\noderef{IsProfile}\), it
+suffices to preserve the label counts and the requirement that every
+coordinate outside the label sets is zero.  Since zero belongs to no label set by
 \(\noderef{LabelFamily}\), the inserted vector still has profile
 \(\mathbf k\), and it lies in the zero slice.
 
@@ -32,16 +34,18 @@ Fix \(i\) with \(k_i>0\) and \(a\in L_i\).  Similarly, deletion is a
 bijection from the \(a\)-slice to all vectors on \([n]\) having profile
 \(\mathbf k-\mathbf e_i\).  The forward profile assertion is the label
 case of \(\noderef{ProfileSliceDecomposition}\).  Conversely, insert
-\(a\) at \(p\) into any vector with the decremented profile.  This adds
-one \(L_i\)-coordinate and, because the label sets are pairwise disjoint,
-does not alter any other profile coordinate.  The result has profile
-\(\mathbf k\) and belongs to the \(a\)-slice.  The decrement used here is
-exactly \(\noderef{ProfileDecrement}\).
+\(a\) at \(p\) into any vector with the decremented profile.  By
+\(\noderef{IsProfile}\), this adds one \(L_i\)-coordinate and, because the
+label sets are pairwise disjoint, does not alter any other profile
+coordinate.  The result has profile \(\mathbf k\) and belongs to the
+\(a\)-slice.  The decrement used here is exactly
+\(\noderef{ProfileDecrement}\).
 
 If \(k_i=0\), every slice with \(a\in L_i\) is empty, since a vector of
-profile \(\mathbf k\) has no \(L_i\)-coordinate.  Thus only indices with
-\(k_i>0\) contribute.  For each active \(i\), all \(|L_i|\) label slices
-have the same cardinality, namely the number of vectors with profile
+profile \(\mathbf k\) has no \(L_i\)-coordinate by
+\(\noderef{IsProfile}\).  Thus only indices with \(k_i>0\) contribute.
+For each active \(i\), all \(|L_i|\) label slices have the same
+cardinality, namely the number of vectors with profile
 \(\mathbf k-\mathbf e_i\) on \(n\) coordinates.
 
 Now use \(\noderef{ExactProfileCount}\) on the full family, the zero

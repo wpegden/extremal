@@ -1,4 +1,6 @@
+import Tablet.AffineRank
 import Tablet.AffineRankPivot
+import Tablet.CoordinateSlice
 import Tablet.FixedCoordinateSliceDeletion
 
 -- [TABLET NODE: ProfileSliceRankBound]

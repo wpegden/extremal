@@ -2,6 +2,7 @@ import Tablet.CoordinateCountProjection
 import Tablet.CoordinateRestriction
 import Tablet.ExactWeightCount
 import Tablet.LengthMonotonicity
+import Tablet.LinearRank
 import Tablet.WeightExtremal
 
 -- [TABLET NODE: WeightIdealEquality]

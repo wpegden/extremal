@@ -1,5 +1,6 @@
 import Tablet.ExactProfileCount
 import Tablet.FixedCoordinateSliceDeletion
+import Tablet.IsProfile
 import Tablet.LabelFamily
 import Tablet.LabelProduct
 import Tablet.ProfileDecrement
