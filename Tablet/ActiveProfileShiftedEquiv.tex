@@ -1,0 +1,59 @@
+\begin{lemma}[Shiftedness under permitted inactive-list deletion]
+Let \(F\) be a field, let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family, and let
+\(\mathbf k\in\mathbb Z_{\geq0}^{s}\) have positive total weight.
+Suppose either \(s=1\), or every \(L_i\) has cardinality one.  Then
+\[
+ (\mathcal L,\mathbf k)\text{ is shifted}
+ \quad\Longleftrightarrow\quad
+ (\mathcal L^{+},\mathbf k^{+})\text{ is shifted}.
+\]
+\end{lemma}
+\begin{proof}
+Let \(t=|I(\mathbf k)|\) and
+\(\rho=\rho_{\mathbf k}:[t]\to I(\mathbf k)\).
+
+Suppose first that \((\mathcal L,\mathbf k)\) is shifted.  By
+\(\noderef{IsShiftedProfile}\), choose labels \(\ell_i\) with
+\(L_i=\{\ell_i\}\) and
+\(\sum_i k_i\ell_i=0\).  Define
+\(\ell^{+}_j=\ell_{\rho(j)}\).  The definition of the active label family
+in \(\noderef{ActiveLabelFamily}\) gives
+\(L^{+}_j=\{\ell^{+}_j\}\).  Reindexing the finite sum over active
+indices, and deleting the terms with \(k_i=0\), gives
+\[
+ \sum_j k^{+}_j\ell^{+}_j
+ =\sum_{i:k_i>0}k_i\ell_i
+ =\sum_i k_i\ell_i=0.
+\]
+Here \(k^{+}_j=k_{\rho(j)}\) by
+\(\noderef{ActiveProfile}\).  These labels therefore witness shiftedness
+of \((\mathcal L^{+},\mathbf k^{+})\).
+
+Conversely, suppose the active pair is shifted, witnessed by labels
+\(a_j\).  We construct a label \(\ell_i\) for every original index.
+If all original label sets have cardinality one, their nonemptiness from
+\(\noderef{LabelFamily}\) gives a unique element \(\ell_i\) with
+\(L_i=\{\ell_i\}\).  For an active \(i=\rho(j)\), both this singleton and
+the active shiftedness witness describe
+\(L_i=L^{+}_j\); hence uniqueness gives \(\ell_i=a_j\).
+If instead \(s=1\), \(\noderef{ActiveProfileProperties}\) says that
+positive total weight makes its unique index active (apply that lemma
+with the constant-one auxiliary cardinality vector), so there are no
+inactive indices at all.  Pulling \(a_j\) back along the bijection
+\(\rho\) supplies \(\ell_i\) and again gives \(L_i=\{\ell_i\}\).
+
+In either regime every \(L_i\) is now the singleton \(\{\ell_i\}\), and
+the active witnesses and the original labels agree on every active
+index.  Terms at inactive indices vanish because \(k_i=0\).  Reindexing
+the active shiftedness equation therefore yields
+\[
+ \sum_i k_i\ell_i
+ =\sum_{i:k_i>0}k_i\ell_i
+ =\sum_j k^{+}_j a_j=0.
+\]
+Thus the \(\ell_i\) witness shiftedness of the original pair according
+to \(\noderef{IsShiftedProfile}\), completing the reverse implication.
+The all-singleton or one-list assumption was used only in this reverse
+direction, precisely to control inactive label sets.
+\end{proof}

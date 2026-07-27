@@ -4,6 +4,16 @@
 
 | Name | Kind | Title | Status |
 |------|------|-------|--------|
+| ActiveLabelCard | definition | - | closed |
+| ActiveLabelFamily | definition | - | closed |
+| ActiveProfile | definition | - | closed |
+| ActiveProfileExactEquiv | proof | Deleting inactive lists preserves exact profiles | open |
+| ActiveProfileExtremalEq | proof | Inactive-list invariance of the singleton-profile extremal value | open |
+| ActiveProfileFormulaTransport | proof | Exact-profile formulas under active restriction | open |
+| ActiveProfileIndex | definition | - | closed |
+| ActiveProfileProperties | proof | Basic properties of active restriction | open |
+| ActiveProfileReindex | definition | - | closed |
+| ActiveProfileShiftedEquiv | proof | Shiftedness under permitted inactive-list deletion | open |
 | AdjoinColumn | definition | - | closed |
 | AffineProfileDefectMonotone | proof | Nonnegative and monotone affine defect | open |
 | AffineProfileExtremal | definition | - | closed |
@@ -88,6 +98,7 @@
 | TCoNonzero | proof | The positive co-weight theorem | open |
 | TEven | proof | The eventual affine profile theorem | open |
 | TMain | proof | The eventual ordinary profile theorem | closed |
+| TMainNonzero | proof | The eventual nonzero-profile theorem | open |
 | TMainSpecial | proof | The eventual exact-weight theorem | open |
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
@@ -98,4 +109,4 @@
 | WeightZeroSpecialization | proof | Exact weight zero | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 42/93 closed
+**Summary:** 47/104 closed

@@ -1,0 +1,42 @@
+\begin{lemma}[Exact-profile formulas under active restriction]
+For every label family \(\mathcal L\), profile \(\mathbf k\), and ambient
+row count \(n\),
+\[
+ \binom n{\mathbf k^{+}}(\mathcal L^{+})^{\mathbf k^{+}}
+ =
+ \binom n{\mathbf k}\mathcal L^{\mathbf k}.
+\]
+If \((\mathcal L,\mathbf k)\) is shifted, then also
+\[
+ \binom n{\mathbf k^{+}}=\binom n{\mathbf k}.
+\]
+\end{lemma}
+\begin{proof}
+By \(\noderef{ActiveProfileExactEquiv}\), the original and active exact
+profiles define the same subset of \(F^{[n]}\).  Their finite
+cardinalities are therefore equal.  Apply
+\(\noderef{ExactProfileCount}\) first to
+\((\mathcal L,\mathbf k)\) and then to
+\((\mathcal L^{+},\mathbf k^{+})\).  Substitution into the cardinality
+equality gives
+\[
+ \binom n{\mathbf k^{+}}(\mathcal L^{+})^{\mathbf k^{+}}
+ =
+ \binom n{\mathbf k}\mathcal L^{\mathbf k},
+\]
+with the two factors interpreted by \(\noderef{ProfileMultinomial}\)
+and \(\noderef{LabelProduct}\).
+
+Now suppose the original pair is shifted.  The singleton clause of
+\(\noderef{IsShiftedProfile}\) says that every \(L_i\) has cardinality
+one.  Every active label set is one of these sets by
+\(\noderef{ActiveLabelFamily}\), so it too has cardinality one.
+Consequently every factor in both label products is a power of one, and
+\[
+ \mathcal L^{\mathbf k}
+ =(\mathcal L^{+})^{\mathbf k^{+}}=1
+\]
+by \(\noderef{LabelProduct}\), including the possible empty product.
+Cancelling these explicit unit factors in the first equality gives
+\(\binom n{\mathbf k^{+}}=\binom n{\mathbf k}\), as required.
+\end{proof}

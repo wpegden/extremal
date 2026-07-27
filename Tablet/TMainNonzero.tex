@@ -1,0 +1,122 @@
+\begin{theorem}[The eventual nonzero-profile theorem]
+Fix a profile
+\(\mathbf k\in\mathbb Z_{\geq0}^{s}\) of positive total weight and
+positive integers
+\(\boldsymbol\lambda=(\lambda_i)_{i\in[s]}\).  Suppose either \(s=1\)
+or every \(\lambda_i=1\).  There is an integer
+\[
+ R=R(\mathbf k,\boldsymbol\lambda)\geq1
+\]
+with the following property, uniformly over the field.  Let \(F\) be
+an arbitrary field and let
+\(\mathcal L=(L_i)_{i\in[s]}\) be a label family over \(F\) satisfying
+\(|L_i|=\lambda_i\).  For every \(r\geq R\),
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =
+ \begin{cases}
+ \displaystyle\binom{r+1}{\mathbf k},
+   &(\mathcal L,\mathbf k)\text{ is shifted},\\[6pt]
+ \displaystyle\binom r{\mathbf k}\mathcal L^{\mathbf k},
+   &(\mathcal L,\mathbf k)\text{ is not shifted}.
+ \end{cases}
+\]
+Moreover, if an exact-\(\mathbf k\) family \(\mathcal C\), on an
+arbitrary original row set, has linear rank at most \(r\) and has the
+displayed extremal cardinality, then
+\[
+ |\operatorname{supp}(\mathcal C)|
+ =
+ \begin{cases}
+ r+1,&(\mathcal L,\mathbf k)\text{ is shifted},\\
+ r,&(\mathcal L,\mathbf k)\text{ is not shifted}.
+ \end{cases}
+\]
+\end{theorem}
+\begin{proof}
+Let \(t=|I(\mathbf k)|\), and restrict
+\(\mathcal L,\mathbf k,\boldsymbol\lambda\) to their active indices as
+in \(\noderef{ActiveLabelFamily}\), \(\noderef{ActiveProfile}\), and
+\(\noderef{ActiveLabelCard}\).  By
+\(\noderef{ActiveProfileProperties}\), positive total weight gives
+\(t>0\); every \(k^{+}_j\) and \(\lambda^{+}_j\) is positive.  The same
+lemma also shows that the hypothesis \(s=1\) yields \(t=1\), while the
+hypothesis that every \(\lambda_i=1\) yields
+\(\lambda^{+}_j=1\) for every \(j\).  Thus the active data satisfy all
+hypotheses of \(\noderef{TMain}\).
+
+Apply \(\noderef{TMain}\) to
+\((\mathbf k^{+},\boldsymbol\lambda^{+})\), and take its threshold as
+\(R\).  This threshold is chosen solely from the original
+\(\mathbf k,\boldsymbol\lambda\) through their canonical active
+restrictions, before a field or label family is introduced, and is at
+least one.
+
+Now fix a field \(F\), a label family \(\mathcal L\) with
+\(|L_i|=\lambda_i\), and \(r\geq R\).  For every active \(j\), the
+definition of \(\mathcal L^{+}\) gives
+\[
+ |L^{+}_j|
+ =|L_{\rho_{\mathbf k}(j)}|
+ =\lambda_{\rho_{\mathbf k}(j)}
+ =\lambda^{+}_j.
+\]
+Moreover, the original regime implies either \(s=1\), hence every
+original label set is active by the one-list clause of
+\(\noderef{ActiveProfileProperties}\), or every
+\(|L_i|=\lambda_i=1\).  Therefore the shiftedness equivalence
+\(\noderef{ActiveProfileShiftedEquiv}\) applies.
+
+Suppose first that \((\mathcal L,\mathbf k)\) is shifted.  Its active
+restriction is shifted, so the shifted clause of \(\noderef{TMain}\)
+gives
+\[
+ \operatorname{ex}_{F,\mathcal L^{+}}
+     (r,\{\mathbf k^{+}\})
+ =\binom{r+1}{\mathbf k^{+}}.
+\]
+The left side equals
+\(\operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})\) by
+\(\noderef{ActiveProfileExtremalEq}\), and the right side equals
+\(\binom{r+1}{\mathbf k}\) by the shifted clause of
+\(\noderef{ActiveProfileFormulaTransport}\).  This proves the shifted
+value.
+
+Let \(\mathcal C\) be an original exact-profile family of rank at most
+\(r\) and of that extremal cardinality.  Every one of its columns has
+the active exact profile by \(\noderef{ActiveProfileExactEquiv}\).
+The extremal values just identified are equal, so \(\mathcal C\) meets
+the active rigidity hypotheses of \(\noderef{TMain}\).  That theorem
+gives \(r+1\) support rows.  No transport of row indices is involved:
+the columns, original row count, and vector family \(\mathcal C\) are
+literally unchanged by deletion of label indices.  Hence its support
+rows are exactly those defined in \(\noderef{SupportRows}\), proving the
+original rigidity assertion.
+
+Suppose instead that \((\mathcal L,\mathbf k)\) is not shifted.  The
+reverse implication in \(\noderef{ActiveProfileShiftedEquiv}\) shows
+that the active pair is not shifted.  The nonshifted clause of
+\(\noderef{TMain}\) gives
+\[
+ \operatorname{ex}_{F,\mathcal L^{+}}
+     (r,\{\mathbf k^{+}\})
+ =\binom r{\mathbf k^{+}}
+      (\mathcal L^{+})^{\mathbf k^{+}}.
+\]
+Replace the extremal value by the original one using
+\(\noderef{ActiveProfileExtremalEq}\), and replace the product on the
+right by
+\(\binom r{\mathbf k}\mathcal L^{\mathbf k}\) using the first clause of
+\(\noderef{ActiveProfileFormulaTransport}\).  This is the required
+nonshifted value.
+
+Finally, an original nonshifted extremizer again consists of exactly the
+same columns on exactly the same ambient rows after active restriction,
+by \(\noderef{ActiveProfileExactEquiv}\), and the two extremal values are
+equal.  The nonshifted rigidity clause of \(\noderef{TMain}\) therefore
+gives exactly \(r\) support rows.  Since
+\(\noderef{SupportRows}\) depends only on the unchanged columns and
+their row coordinates, this is precisely the support of the original
+family.  Both cases and both arbitrary-row-count rigidity assertions
+are proved.
+\end{proof}

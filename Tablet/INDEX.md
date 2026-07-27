@@ -2,6 +2,16 @@
 
 | Name | Env | Kind | Status | Labels | Title | Imports |
 |------|-----|------|--------|--------|-------|---------|
+| ActiveLabelCard | definition | definition | closed | - | - | ActiveProfileReindex |
+| ActiveLabelFamily | definition | definition | closed | - | - | ActiveProfileReindex, LabelFamily |
+| ActiveProfile | definition | definition | closed | - | - | ActiveProfileReindex |
+| ActiveProfileExactEquiv | lemma | proof | open | - | Deleting inactive lists preserves exact profiles | ActiveLabelFamily, ActiveProfile, IsProfile |
+| ActiveProfileExtremalEq | lemma | proof | open | - | Inactive-list invariance of the singleton-profile extremal value | ActiveProfileExactEquiv, ProfileExtremal |
+| ActiveProfileFormulaTransport | lemma | proof | open | - | Exact-profile formulas under active restriction | ActiveProfileExactEquiv, ExactProfileCount, IsShiftedProfile |
+| ActiveProfileIndex | definition | definition | closed | - | - | Preamble |
+| ActiveProfileProperties | lemma | proof | open | - | Basic properties of active restriction | ActiveLabelCard, ActiveProfile |
+| ActiveProfileReindex | definition | definition | closed | - | - | ActiveProfileIndex |
+| ActiveProfileShiftedEquiv | lemma | proof | open | - | Shiftedness under permitted inactive-list deletion | ActiveLabelFamily, ActiveProfile, ActiveProfileProperties, IsShiftedProfile |
 | AdjoinColumn | definition | definition | closed | - | - | VectorFamily |
 | AffineProfileDefectMonotone | lemma | proof | open | - | Nonnegative and monotone affine defect | AffineProfileShift, FullProfileConstruction, FullProfileFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence |
 | AffineProfileExtremal | definition | definition | closed | - | - | AffineRank, AttainableCardinalities, IsProfileUnion |
@@ -87,6 +97,7 @@
 | TCoNonzero | theorem | proof | open | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
 | TEven | theorem | proof | open | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineRank, AffineRankPivot, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence, SupportRows |
 | TMain | theorem | proof | closed | - | The eventual ordinary profile theorem | IsShiftedProfile, OrdinaryOneListNonsingletonCase, OrdinaryShiftedSingletonCase, OrdinarySingletonNonshiftedCase |
+| TMainNonzero | theorem | proof | open | - | The eventual nonzero-profile theorem | ActiveLabelCard, ActiveProfileExtremalEq, ActiveProfileFormulaTransport, ActiveProfileProperties, ActiveProfileShiftedEquiv, SupportRows, TMain |
 | TMainSpecial | theorem | proof | open | - | The eventual exact-weight theorem | PositiveWeightSpecialization, WeightZeroSpecialization |
 | TruncatedProfiles | definition | definition | closed | - | - | Preamble |
 | UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
@@ -97,4 +108,4 @@
 | WeightZeroSpecialization | lemma | proof | open | - | Exact weight zero | WeightExtremal, WeightIdealEquality |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 
-**Total:** 93 nodes | **Closed:** 42 | **Open:** 51
+**Total:** 104 nodes | **Closed:** 47 | **Open:** 57

@@ -1,0 +1,44 @@
+\begin{lemma}[Basic properties of active restriction]
+Let \(\mathbf k\in\mathbb Z_{\geq0}^{s}\) have positive total weight,
+and let every entry of
+\(\boldsymbol\lambda\in\mathbb Z_{\geq1}^{s}\) be positive.  Then the
+active index set is nonempty, every entry of \(\mathbf k^{+}\) and
+\(\boldsymbol\lambda^{+}\) is positive, and the following two regime
+properties hold.
+\[
+\begin{split}
+ s=1&\ \Longrightarrow\
+   \bigl(k_i>0\text{ for every }i\in[s]\bigr)
+   \text{ and }|I(\mathbf k)|=1,\\
+ (\lambda_i=1\text{ for every }i\in[s])
+   &\ \Longrightarrow\
+   \lambda^{+}_j=1\text{ for every }j\in[|I(\mathbf k)|].
+\end{split}
+\]
+In particular, in the positive one-list case there is no inactive list,
+and an all-singleton cardinality vector remains all-singleton after active
+restriction.
+\end{lemma}
+\begin{proof}
+By \(\noderef{ActiveProfileIndex}\), positive total weight implies that
+some summand \(k_i\) is positive, so \(i\) belongs to
+\(I(\mathbf k)\).  Thus this finite set is nonempty and its cardinality is
+positive.  For every \(j\), the point
+\(\rho_{\mathbf k}(j)\) belongs to \(I(\mathbf k)\), by the codomain of
+the bijection in \(\noderef{ActiveProfileReindex}\).  Its subtype
+condition is precisely
+\(k_{\rho_{\mathbf k}(j)}>0\), which is
+\(k^{+}_j>0\) by \(\noderef{ActiveProfile}\).
+Likewise,
+\(\lambda^{+}_j=\lambda_{\rho_{\mathbf k}(j)}>0\) by
+\(\noderef{ActiveLabelCard}\) and the assumed positivity of
+\(\boldsymbol\lambda\).
+
+If \(s=1\), there is a unique index \(i_0\).  The total
+\(\sum_i k_i\) is then \(k_{i_0}\), so positivity of the total says
+\(k_{i_0}>0\).  Hence the unique index is active, every index is active,
+and \(I(\mathbf k)\) has cardinality one.  Finally, if every
+\(\lambda_i=1\), then for each active reindexed \(j\),
+\(\lambda^{+}_j=\lambda_{\rho_{\mathbf k}(j)}=1\), again by
+\(\noderef{ActiveLabelCard}\).  This proves all the assertions.
+\end{proof}

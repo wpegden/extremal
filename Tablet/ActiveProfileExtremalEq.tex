@@ -1,0 +1,33 @@
+\begin{lemma}[Inactive-list invariance of the singleton-profile extremal value]
+For every label family \(\mathcal L\), profile \(\mathbf k\), and rank
+bound \(r\),
+\[
+ \operatorname{ex}_{F,\mathcal L}(r,\{\mathbf k\})
+ =
+ \operatorname{ex}_{F,\mathcal L^{+}}(r,\{\mathbf k^{+}\}).
+\]
+Both sides range over the same vector families on the same arbitrary
+ambient row sets.
+\end{lemma}
+\begin{proof}
+Fix an ambient row count \(n\) and a vector \(x\in F^{[n]}\).
+Membership of \(x\) in the singleton-profile union for
+\((\mathcal L,\mathbf k)\) means, by
+\(\noderef{IsProfileUnion}\), that there is a profile equal to
+\(\mathbf k\) for which \(x\) has the corresponding exact profile.
+After substituting that equality, this is simply the assertion that
+\(x\) has exact profile \((\mathcal L,\mathbf k)\).  The same
+observation identifies membership in the active singleton-profile union
+with exact profile
+\((\mathcal L^{+},\mathbf k^{+})\).  These two predicates are equivalent
+by \(\noderef{ActiveProfileExactEquiv}\).
+
+Consequently, a `VectorFamily` is admissible for the original
+singleton-profile extremal problem if and only if that very same family
+is admissible for the active problem: its row count, columns, column
+cardinality, and linear rank are unchanged, and only the equivalent
+column predicate has been rewritten.  Thus the two sets of attainable
+cardinalities in \(\noderef{AttainableCardinalities}\) are equal.  Taking
+their natural suprema as prescribed by \(\noderef{ProfileExtremal}\)
+gives the displayed equality.
+\end{proof}

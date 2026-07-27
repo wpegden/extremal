@@ -1,0 +1,58 @@
+\begin{lemma}[Deleting inactive lists preserves exact profiles]
+Let \(\mathcal L=(L_i)_{i\in[s]}\) be any label family, let
+\(\mathbf k\in\mathbb Z_{\geq0}^{s}\), and form
+\((\mathcal L^{+},\mathbf k^{+})\) by retaining and reindexing exactly
+the indices with \(k_i>0\).  For every finite ambient row set and every
+vector \(x\) on that row set,
+\[
+ x\text{ has exact profile }(\mathcal L,\mathbf k)
+ \quad\Longleftrightarrow\quad
+ x\text{ has exact profile }(\mathcal L^{+},\mathbf k^{+}).
+\]
+The vector and its ambient row coordinates are unchanged.
+\end{lemma}
+\begin{proof}
+Write \(t=|I(\mathbf k)|\) and
+\(\rho=\rho_{\mathbf k}:[t]\to I(\mathbf k)\), as in
+\(\noderef{ActiveProfileIndex}\) and
+\(\noderef{ActiveProfileReindex}\).
+
+First suppose \(x\) has exact profile
+\((\mathcal L,\mathbf k)\).  For every \(j\in[t]\), the coordinates
+whose entries lie in \(L^{+}_j=L_{\rho(j)}\) are exactly the coordinates
+counted for the original index \(\rho(j)\).  Their number is
+\(k_{\rho(j)}=k^{+}_j\), by
+\(\noderef{ActiveLabelFamily}\), \(\noderef{ActiveProfile}\), and the
+count condition in \(\noderef{IsProfile}\).
+
+It remains to verify the coverage condition for the active family.  Take
+a coordinate \(a\).  The original coverage condition says either
+\(x_a=0\), or \(x_a\in L_i\) for some \(i\).  In the latter case, \(i\)
+cannot be inactive.  Indeed, if \(k_i=0\), the original count condition
+says that the set of coordinates whose entries lie in \(L_i\) has
+cardinality zero, while \(a\) is an element of that set.  Hence
+\(k_i>0\), so \(i\in I(\mathbf k)\).  Surjectivity of \(\rho\) supplies
+a \(j\) with \(\rho(j)=i\), and then
+\(x_a\in L_i=L^{+}_j\).  Thus \(x\) has the active exact profile.
+
+Conversely, suppose \(x\) has exact profile
+\((\mathcal L^{+},\mathbf k^{+})\).  Fix an original index \(i\).  If
+\(k_i>0\), then \(i\in I(\mathbf k)\), so bijectivity of \(\rho\)
+gives a unique \(j\) with \(\rho(j)=i\).  The active count condition at
+\(j\) is exactly the original count condition at \(i\).
+
+If \(k_i=0\), no coordinate can have its entry in \(L_i\).  To see this,
+suppose \(x_a\in L_i\).  Active coverage says either \(x_a=0\), which is
+impossible because \(0\notin L_i\), or
+\(x_a\in L^{+}_j=L_{\rho(j)}\) for some \(j\).  The index
+\(\rho(j)\) is active, whereas \(i\) is inactive, so they are distinct.
+The two memberships then contradict pairwise disjointness of the label
+sets in \(\noderef{LabelFamily}\).  Therefore the set counted for \(i\)
+is empty and has cardinality \(0=k_i\).
+
+Finally, active coverage implies original coverage because every active
+label set \(L^{+}_j\) is one of the original sets
+\(L_{\rho(j)}\).  All original count conditions and the original
+coverage condition in \(\noderef{IsProfile}\) now hold.  Both directions
+used the same vector \(x\), so no row coordinate or column was altered.
+\end{proof}
