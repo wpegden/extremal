@@ -1,0 +1,32 @@
+\begin{lemma}[Shiftedness for all nonzero field labels]
+Let \(F\) be a finite field of order \(q\), and let \(k\geq0\).  The
+pair \((\mathcal L_F^\times,(k))\) is shifted if and only if
+\[
+ q=2\quad\text{and}\quad k\ \text{is even}.
+\]
+\end{lemma}
+\begin{proof}
+Suppose first that \((\mathcal L_F^\times,(k))\) is shifted.
+By \(\noderef{IsShiftedProfile}\), its unique label set must be a
+singleton.  The first identity in
+\(\noderef{NonzeroLabelSpecializationIdentities}\) says that this set
+has \(q-1\) elements.  Hence \(q-1=1\), and a finite field has at least
+two elements, so \(q=2\).
+
+In a two-element field the only nonzero element is \(1\).  Thus the
+weighted-sum clause in \(\noderef{IsShiftedProfile}\) is
+\[
+ (k: F)\cdot1=0,
+\]
+or simply \((k:F)=0\).  A field of order \(2\) has characteristic \(2\),
+so the natural number \(k\) maps to zero exactly when \(2\mid k\),
+which is equivalent to \(k\) being even.
+
+Conversely, suppose \(q=2\) and \(k\) is even.  By
+\(\noderef{NonzeroLabelFamily}\), deleting zero from the two-element
+field leaves the singleton \(\{1\}\).  Since \(k\) is even and the
+field has characteristic \(2\), \((k:F)=0\), and therefore
+\((k:F)\cdot1=0\).  Taking the unique label to be \(1\) supplies both
+the singleton-label clause and the zero weighted-sum clause in
+\(\noderef{IsShiftedProfile}\).  Hence the profile is shifted.
+\end{proof}

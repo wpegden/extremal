@@ -1,0 +1,53 @@
+\begin{lemma}[Positive exact weights]
+Fix \(q\geq2\) and \(k\geq1\).  There is an integer
+\(R^+_{k,q}\geq1\) such that, for every finite field \(F\) of order
+\(q\) and every \(r\geq R^+_{k,q}\),
+\[
+ \operatorname{ex}_{F}(r,\{k\})=
+ \begin{cases}
+ \displaystyle\binom{r+1}{k},&
+   q=2\text{ and }k\text{ is even},\\[5pt]
+ \displaystyle\binom r k(q-1)^k,&
+   q\ne2\text{ or }k\text{ is not even}.
+ \end{cases}
+\]
+\end{lemma}
+\begin{proof}
+Apply \(\noderef{TMain}\) with one list, the positive one-coordinate
+profile \((k)\), and the prescribed label-cardinality vector
+\((q-1)\).  The hypotheses \(k\geq1\) and \(q\geq2\) give positivity
+of the profile and label cardinality, and the one-list alternative in
+that theorem applies.  It supplies a threshold \(R^+_{k,q}\geq1\)
+depending only on \(k\) and \(q-1\), before the field is chosen.
+
+Now let \(F\) be any finite field of order \(q\), and choose
+\(\mathcal L_F^\times\) from \(\noderef{NonzeroLabelFamily}\).
+The first identity of
+\(\noderef{NonzeroLabelSpecializationIdentities}\) verifies that its
+unique label set has the prescribed cardinality \(q-1\).
+For \(r\geq R^+_{k,q}\), the shifted branch of
+\(\noderef{TMain}\) gives
+\[
+ \operatorname{ex}_{F,\mathcal L_F^\times}(r,\{(k)\})
+ =\binom{r+1}{(k)}.
+\]
+By \(\noderef{NonzeroLabelShiftedIff}\), this branch occurs exactly
+when \(q=2\) and \(k\) is even.  The extremal bridge
+\(\noderef{NonzeroProfileExtremalEquality}\) identifies the left side
+with \(\operatorname{ex}_{F}(r,\{k\})\), while the one-index
+multinomial identity in
+\(\noderef{NonzeroLabelSpecializationIdentities}\) identifies the
+right side with \(\binom{r+1}{k}\).
+
+In the complementary case \(q\ne2\) or \(k\) is not even,
+\(\noderef{NonzeroLabelShiftedIff}\) says the profile is not shifted.
+The nonshifted branch of \(\noderef{TMain}\) gives
+\[
+ \operatorname{ex}_{F,\mathcal L_F^\times}(r,\{(k)\})
+ =\binom r{(k)}(\mathcal L_F^\times)^{(k)}.
+\]
+Using the same extremal bridge and the last two identities of
+\(\noderef{NonzeroLabelSpecializationIdentities}\) changes this to
+\(\binom rk(q-1)^k\).  The two conditions are complementary, so these
+calculations prove the displayed formula.
+\end{proof}

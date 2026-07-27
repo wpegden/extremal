@@ -1,0 +1,21 @@
+\begin{lemma}[Exact profile equals exact weight]
+Let \(F\) be a finite field, let \(n,k\geq0\), and let
+\(x\in F^{[n]}\).  Then \(x\) has exact profile \(k\) for the one-list
+family \(\mathcal L_F^\times\) if and only if \(x\) has weight \(k\).
+\end{lemma}
+\begin{proof}
+By \(\noderef{NonzeroLabelFamily}\), the sole label set is
+\(F\setminus\{0\}\).  Suppose first that \(x\) has exact profile \(k\).
+The counting clause in \(\noderef{IsProfile}\), at the unique list
+index, says that exactly \(k\) coordinates of \(x\) lie in
+\(F\setminus\{0\}\).  These are exactly the nonzero coordinates, so
+\(\noderef{Weight}\) gives \(\operatorname{wt}(x)=k\).
+
+Conversely, suppose \(\operatorname{wt}(x)=k\).  Again the nonzero
+coordinates are precisely those lying in the unique label set
+\(F\setminus\{0\}\), so the counting clause of
+\(\noderef{IsProfile}\) holds with value \(k\).  Every coordinate of
+\(x\) is either zero or nonzero; in the latter case it lies in that
+unique label set.  This verifies the second clause of the exact-profile
+definition and proves that \(x\) has exact profile \(k\).
+\end{proof}

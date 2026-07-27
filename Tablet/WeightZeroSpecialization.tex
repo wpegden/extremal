@@ -1,0 +1,18 @@
+\begin{lemma}[Exact weight zero]
+Let \(F\) be a finite field and let \(r\geq0\).  Then
+\[
+ \operatorname{ex}_{F}(r,\{0\})
+ =\operatorname{ex}_{F}(r,\{i\in\mathbb Z_{\geq0}:i\leq0\})=1.
+\]
+\end{lemma}
+\begin{proof}
+For a natural number \(i\), the conditions \(i=0\) and \(i\leq0\) are
+equivalent.  Hence the exact-weight-zero admissibility set in
+\(\noderef{WeightExtremal}\) is the same as the weight-at-most-zero
+admissibility set.  Apply \(\noderef{WeightIdealEquality}\) with
+\(k=0\).  Its sum has only the index \(i=0\), and its sole term is
+\[
+ \binom r0(|F|-1)^0=1.
+\]
+Therefore both asserted equalities hold.
+\end{proof}

@@ -1,0 +1,33 @@
+\begin{theorem}[The eventual exact-weight theorem]
+Fix \(q\geq2\) and \(k\geq0\).  There is an integer
+\(R_{k,q}\geq1\) such that, for every finite field \(F\) of order \(q\)
+and every \(r\geq R_{k,q}\),
+\[
+ \operatorname{ex}_{F}(r,\{k\})=
+ \begin{cases}
+ \displaystyle\binom{r+1}{k},&
+   q=2\text{ and }k\text{ is even},\\[5pt]
+ \displaystyle\binom r k(q-1)^k,&\text{otherwise}.
+ \end{cases}
+\]
+\end{theorem}
+\begin{proof}
+If \(k\geq1\), take the threshold and the two numerical alternatives
+from \(\noderef{PositiveWeightSpecialization}\).  That result chooses
+its threshold from \(k\) and \(q\) before quantifying over the finite
+field, exactly as required here.
+
+It remains to treat \(k=0\).  Set \(R_{0,q}=1\).  For every
+\(r\geq R_{0,q}\), \(\noderef{WeightZeroSpecialization}\) gives
+\(\operatorname{ex}_{F}(r,\{0\})=1\).  If \(q=2\), then \(0\) is even
+and
+\[
+ \binom{r+1}{0}=1.
+\]
+If \(q\ne2\), the second expression is likewise
+\[
+ \binom r0(q-1)^0=1.
+\]
+Thus the stated piecewise formula also holds at \(k=0\).  The cases
+\(k=0\) and \(k\geq1\) exhaust all natural \(k\), completing the proof.
+\end{proof}

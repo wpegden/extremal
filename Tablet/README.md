@@ -56,9 +56,15 @@
 | LinearRank | definition | - | closed |
 | NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | open |
 | NonzeroDotProductCount | proof | Nonzero dot-product count | open |
+| NonzeroLabelFamily | definition | - | closed |
+| NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | open |
+| NonzeroLabelSpecializationIdentities | proof | One-list cardinality and counting identities | open |
+| NonzeroProfileExtremalEquality | proof | The one-list profile extremal problem is the weight problem | open |
+| NonzeroProfileWeightEquivalence | proof | Exact profile equals exact weight | closed |
 | OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | open |
 | OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | open |
 | OrdinarySingletonNonshiftedCase | proof | The nonshifted singleton-label case | open |
+| PositiveWeightSpecialization | proof | Positive exact weights | open |
 | ProfileBaseCount | definition | - | closed |
 | ProfileBox | definition | - | closed |
 | ProfileBoxSum | definition | - | closed |
@@ -82,12 +88,14 @@
 | TCoNonzero | proof | The positive co-weight theorem | open |
 | TEven | proof | The eventual affine profile theorem | open |
 | TMain | proof | The eventual ordinary profile theorem | closed |
+| TMainSpecial | proof | The eventual exact-weight theorem | open |
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
 | VectorFamily | definition | - | closed |
 | Weight | definition | - | closed |
 | WeightExtremal | definition | - | closed |
 | WeightIdealEquality | proof | Weight ideal equality | open |
+| WeightZeroSpecialization | proof | Exact weight zero | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 
-**Summary:** 40/85 closed
+**Summary:** 42/93 closed

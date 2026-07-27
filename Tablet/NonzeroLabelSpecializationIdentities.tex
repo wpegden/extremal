@@ -1,0 +1,29 @@
+\begin{lemma}[One-list cardinality and counting identities]
+Let \(F\) be a finite field of order \(q\), and let \(n,k\geq0\).  For
+the one-list family \(\mathcal L_F^\times\),
+\[
+ |(\mathcal L_F^\times)_1|=q-1,\qquad
+ \binom n{(k)}=\binom nk,\qquad
+ (\mathcal L_F^\times)^{(k)}=(q-1)^k.
+\]
+\end{lemma}
+\begin{proof}
+By \(\noderef{NonzeroLabelFamily}\), the unique label set is obtained
+from the \(q\)-element set \(F\) by deleting zero.  Since zero is an
+element of \(F\), this deletion has cardinality \(q-1\), proving the
+first identity.
+
+For the second identity, use the guarded definition in
+\(\noderef{ProfileMultinomial}\).  If \(k>n\), its guard fails and both
+the one-part multinomial and \(\binom nk\) are zero.  If \(k\leq n\),
+the only prescribed part has size \(k\) and the residual part has size
+\(n-k\).  The multinomial rule therefore gives
+\[
+ \frac{n!}{k!(n-k)!}=\binom nk.
+\]
+
+Finally, \(\noderef{LabelProduct}\) is a product over the one-element
+index set.  Its only factor is the cardinality of the unique label set,
+raised to the prescribed multiplicity \(k\).  Substituting the first
+identity gives \((q-1)^k\), as claimed.
+\end{proof}

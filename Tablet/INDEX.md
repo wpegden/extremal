@@ -54,9 +54,15 @@
 | LinearRank | definition | definition | closed | - | - | VectorFamily |
 | NoncoordinateHyperplaneDeficit | lemma | proof | open | - | A noncoordinate hyperplane forces a strict deficit | CoWeightLayerEstimates, CoWeightLayerSize, HyperplaneCoWeightLowerBound, RowHyperplaneEncoding |
 | NonzeroDotProductCount | lemma | proof | open | - | Nonzero dot-product count | Preamble |
+| NonzeroLabelFamily | definition | definition | closed | - | - | LabelFamily |
+| NonzeroLabelShiftedIff | lemma | proof | open | - | Shiftedness for all nonzero field labels | IsShiftedProfile, NonzeroLabelFamily, NonzeroLabelSpecializationIdentities |
+| NonzeroLabelSpecializationIdentities | lemma | proof | open | - | One-list cardinality and counting identities | LabelProduct, NonzeroLabelFamily, ProfileMultinomial |
+| NonzeroProfileExtremalEquality | lemma | proof | open | - | The one-list profile extremal problem is the weight problem | IsProfileUnion, NonzeroProfileWeightEquivalence, ProfileExtremal, WeightExtremal |
+| NonzeroProfileWeightEquivalence | lemma | proof | closed | - | Exact profile equals exact weight | IsProfile, NonzeroLabelFamily, Weight |
 | OrdinaryOneListNonsingletonCase | lemma | proof | open | - | The nonsingleton one-list case | AffineRankSandwich, AttainableCardinalities, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, ProfileExtremal, SupportRows, TEven |
 | OrdinaryShiftedSingletonCase | lemma | proof | open | - | The shifted singleton-label case | AffineRankSandwich, AttainableCardinalities, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsShiftedProfile, LabelProduct, ProfileExtremal, ShiftedFullProfileRankBound, SupportRows, TEven |
 | OrdinarySingletonNonshiftedCase | lemma | proof | open | - | The nonshifted singleton-label case | AffineProfileExtremal, AttainableCardinalities, IsProfile, LabelProduct, ProfileExtremal, SingletonProfileRankEquality, SupportRows, TEven |
+| PositiveWeightSpecialization | lemma | proof | open | - | Positive exact weights | NonzeroLabelFamily, NonzeroLabelShiftedIff, NonzeroLabelSpecializationIdentities, NonzeroProfileExtremalEquality, TMain |
 | Preamble | preamble | preamble | closed | - | - | - |
 | ProfileBaseCount | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
 | ProfileBox | definition | definition | closed | - | - | Preamble |
@@ -81,12 +87,14 @@
 | TCoNonzero | theorem | proof | open | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
 | TEven | theorem | proof | open | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineRank, AffineRankPivot, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence, SupportRows |
 | TMain | theorem | proof | closed | - | The eventual ordinary profile theorem | IsShiftedProfile, OrdinaryOneListNonsingletonCase, OrdinaryShiftedSingletonCase, OrdinarySingletonNonshiftedCase |
+| TMainSpecial | theorem | proof | open | - | The eventual exact-weight theorem | PositiveWeightSpecialization, WeightZeroSpecialization |
 | TruncatedProfiles | definition | definition | closed | - | - | Preamble |
 | UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
 | VectorFamily | definition | definition | closed | - | - | Preamble |
 | Weight | definition | definition | closed | - | - | Preamble |
 | WeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, LinearRank, Weight |
 | WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, WeightExtremal |
+| WeightZeroSpecialization | lemma | proof | open | - | Exact weight zero | WeightExtremal, WeightIdealEquality |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
 
-**Total:** 85 nodes | **Closed:** 40 | **Open:** 45
+**Total:** 93 nodes | **Closed:** 42 | **Open:** 51

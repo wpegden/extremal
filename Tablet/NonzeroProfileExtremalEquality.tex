@@ -1,0 +1,27 @@
+\begin{lemma}[The one-list profile extremal problem is the weight problem]
+Let \(F\) be a finite field and let \(r,k\geq0\).  For the one-list
+family \(\mathcal L_F^\times\),
+\[
+ \operatorname{ex}_{F,\mathcal L_F^\times}(r,\{k\})
+ =
+ \operatorname{ex}_{F}(r,\{k\}).
+\]
+\end{lemma}
+\begin{proof}
+Fix a row count \(n\) and a finite family
+\(\mathcal C\subseteq F^{[n]}\).  Unpacking
+\(\noderef{IsProfileUnion}\) for the singleton profile set \(\{k\}\),
+all columns of \(\mathcal C\) are admissible on the left precisely when
+each column has exact \(\mathcal L_F^\times\)-profile \(k\).
+By \(\noderef{NonzeroProfileWeightEquivalence}\), this is equivalent,
+column by column, to every column having weight \(k\).  The family
+\(\mathcal C\), its cardinality, and its ordinary linear-rank bound are
+unchanged by this equivalence.
+
+Consequently, for every natural number \(m\), \(m\) is an attainable
+cardinality in the natural supremum defining the left side in
+\(\noderef{ProfileExtremal}\) if and only if it is an attainable
+cardinality in the natural supremum defining the right side in
+\(\noderef{WeightExtremal}\).  The two sets of attainable natural
+numbers are therefore equal, so their natural suprema are equal.
+\end{proof}
