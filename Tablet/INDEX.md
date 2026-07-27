@@ -15,7 +15,7 @@
 | AffineProfileShift | definition | definition | closed | - | - | LabelFamily |
 | AffineProfileStrictEquality | lemma | proof | open | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | AffineRank | definition | definition | closed | - | - | VectorFamily |
-| AffineRankPivot | lemma | proof | open | - | Affine pivot | AffineRank |
+| AffineRankPivot | lemma | proof | closed | - | Affine pivot | AffineRank |
 | AffineRankSandwich | lemma | proof | open | - | Linear--affine rank sandwich | AffineRank, LinearRank |
 | AttainableCardinalities | definition | definition | closed | - | - | VectorFamily |
 | CIdealBound | corollary | proof | open | - | The three ideal bounds | CoWeightIdealEquality, DownSetProfileEquality, ProfileBoxSum, ProfileCountSum, ProfileMultinomial, WeightIdealEquality |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 53 | **Open:** 57
+**Total:** 110 nodes | **Closed:** 54 | **Open:** 56

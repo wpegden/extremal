@@ -17,7 +17,7 @@
 | AffineProfileShift | definition | - | closed |
 | AffineProfileStrictEquality | proof | Strict equality forces the full common support | open |
 | AffineRank | definition | - | closed |
-| AffineRankPivot | proof | Affine pivot | open |
+| AffineRankPivot | proof | Affine pivot | closed |
 | AffineRankSandwich | proof | Linear--affine rank sandwich | open |
 | AttainableCardinalities | definition | - | closed |
 | CIdealBound | proof | The three ideal bounds | open |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 53/110 closed
+**Summary:** 54/110 closed
