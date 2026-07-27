@@ -84,7 +84,7 @@
 | PositiveWeightSpecialization | proof | Positive exact weights | open |
 | ProfileBaseCount | definition | - | closed |
 | ProfileBoxSum | definition | - | closed |
-| ProfileCountPascal | proof | Guarded profile Pascal recurrence | open |
+| ProfileCountPascal | proof | Guarded profile Pascal recurrence | closed |
 | ProfileCountSum | definition | - | closed |
 | ProfileDecrement | definition | - | closed |
 | ProfileExtremal | definition | - | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 76/111 closed
+**Summary:** 77/111 closed

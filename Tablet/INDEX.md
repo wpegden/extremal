@@ -83,7 +83,7 @@
 | Preamble | preamble | preamble | closed | - | - | - |
 | ProfileBaseCount | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
 | ProfileBoxSum | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
-| ProfileCountPascal | lemma | proof | open | - | Guarded profile Pascal recurrence | ExactProfileCount, FixedCoordinateSliceDeletion, IsProfile, LabelFamily, LabelProduct, ProfileDecrement, ProfileMultinomial, ProfileSliceDecomposition |
+| ProfileCountPascal | lemma | proof | closed | - | Guarded profile Pascal recurrence | ExactProfileCount, FixedCoordinateSliceDeletion, IsProfile, LabelFamily, LabelProduct, ProfileDecrement, ProfileMultinomial, ProfileSliceDecomposition |
 | ProfileCountSum | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial, TruncatedProfiles |
 | ProfileDecrement | definition | definition | closed | - | - | Preamble |
 | ProfileExtremal | definition | definition | closed | - | - | AttainableCardinalities, IsProfileUnion, LinearRank |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 76 | **Open:** 35
+**Total:** 111 nodes | **Closed:** 77 | **Open:** 34
