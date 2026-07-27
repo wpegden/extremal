@@ -27,7 +27,7 @@
 | CoWeightLayerEstimates | lemma | proof | open | - | Geometric estimates for co-weight layers | CoWeightLayerSize |
 | CoWeightLayerSize | definition | definition | closed | - | - | Preamble |
 | CoWeightZeroProjectionSaturation | lemma | proof | open | - | Saturation at equality in the co-weight-zero projection | CoWeight, CoordinateRestriction, ExactCoWeightCount, FamilyRow, LinearRank |
-| CoordinateCountProjection | lemma | proof | open | - | Weight and co-weight under restriction | CoWeight, Weight |
+| CoordinateCountProjection | lemma | proof | open | - | Weight and co-weight under restriction | CoWeight |
 | CoordinateHyperplaneBound | lemma | proof | open | - | Coordinate hyperplanes: bound and equality rigidity | CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, RowHyperplaneEncoding, WeightedZeroSetLYM |
 | CoordinateRestriction | lemma | proof | open | - | Injective coordinate restriction | LinearRank |
 | CoordinateSlice | definition | definition | closed | - | - | VectorFamily |
@@ -43,7 +43,7 @@
 | ExactProfileExtremalSandwich | lemma | proof | open | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileSaturation | lemma | proof | open | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
 | ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
-| ExactWeightCount | lemma | proof | open | - | Exact weight count | Weight |
+| ExactWeightCount | lemma | proof | open | - | Exact weight count | Preamble |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
 | FiniteProfileThreshold | lemma | proof | open | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
@@ -67,14 +67,14 @@
 | IsShiftedProfile | definition | definition | closed | - | - | LabelFamily |
 | LabelFamily | definition | definition | closed | - | - | Preamble |
 | LabelProduct | definition | definition | closed | - | - | LabelFamily |
-| LengthMonotonicity | lemma | proof | open | - | Monotonicity under adjoining a coordinate | CoWeight, IsProfile, IsProfileUnion, LabelFamily, Weight |
+| LengthMonotonicity | lemma | proof | open | - | Monotonicity under adjoining a coordinate | CoWeight, IsProfile, IsProfileUnion, LabelFamily |
 | LinearRank | definition | definition | closed | - | - | VectorFamily |
 | NoncoordinateHyperplaneDeficit | lemma | proof | open | - | A noncoordinate hyperplane forces a strict deficit | CoWeightLayerEstimates, CoWeightLayerSize, HyperplaneCoWeightLowerBound, RowHyperplaneEncoding |
 | NonzeroDotProductCount | lemma | proof | open | - | Nonzero dot-product count | Preamble |
 | NonzeroLabelFamily | definition | definition | closed | - | - | LabelFamily |
 | NonzeroLabelShiftedIff | lemma | proof | open | - | Shiftedness for all nonzero field labels | IsShiftedProfile, NonzeroLabelFamily, NonzeroLabelSpecializationIdentities |
 | NonzeroLabelSpecializationIdentities | lemma | proof | open | - | One-list cardinality and counting identities | LabelProduct, NonzeroLabelFamily, ProfileMultinomial |
-| NonzeroProfileWeightEquivalence | lemma | proof | closed | - | Exact profile equals exact weight | IsProfile, NonzeroLabelFamily, Weight |
+| NonzeroProfileWeightEquivalence | lemma | proof | closed | - | Exact profile equals exact weight | IsProfile, NonzeroLabelFamily |
 | OrdinaryOneListNonsingletonCase | lemma | proof | open | - | The nonsingleton one-list case | AffineRankSandwich, AttainableCardinalities, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, ProfileExtremal, SupportRows, TEven |
 | OrdinaryShiftedSingletonCase | lemma | proof | open | - | The shifted singleton-label case | AffineRankSandwich, AttainableCardinalities, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsShiftedProfile, LabelProduct, ProfileExtremal, ShiftedFullProfileRankBound, SupportRows, TEven |
 | OrdinarySingletonNonshiftedCase | lemma | proof | open | - | The nonshifted singleton-label case | AffineProfileExtremal, AttainableCardinalities, IsProfile, LabelProduct, ProfileExtremal, SingletonProfileRankEquality, SupportRows, TEven |
@@ -109,10 +109,9 @@
 | TruncatedProfiles | definition | definition | closed | - | - | Preamble |
 | UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
 | VectorFamily | definition | definition | closed | - | - | Preamble |
-| Weight | definition | definition | closed | - | - | Preamble |
-| WeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, LinearRank, Weight |
+| WeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, LinearRank |
 | WeightIdealEquality | lemma | proof | open | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, WeightExtremal |
-| WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble, Weight |
+| WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 54 | **Open:** 57
+**Total:** 110 nodes | **Closed:** 53 | **Open:** 57

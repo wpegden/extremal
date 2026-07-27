@@ -2,7 +2,6 @@ import Tablet.CoWeight
 import Tablet.IsProfile
 import Tablet.IsProfileUnion
 import Tablet.LabelFamily
-import Tablet.Weight
 import Mathlib.Data.Set.Card
 import Mathlib.FieldTheory.Finite.Basic
 
@@ -13,8 +12,9 @@ theorem LengthMonotonicity
     (K : Type) [Field K] [Fintype K] (k : Nat) :
     Set.ncard {x : Fin n → F | IsProfileUnion L S x} ≤
         Set.ncard {x : Fin (n + 1) → F | IsProfileUnion L S x} ∧
-      Set.ncard {x : Fin n → K | Weight x ≤ k} ≤
-        Set.ncard {x : Fin (n + 1) → K | Weight x ≤ k} ∧
+      Set.ncard {x : Fin n → K | (Function.support x).ncard ≤ k} ≤
+        Set.ncard {x : Fin (n + 1) → K |
+          (Function.support x).ncard ≤ k} ∧
       Set.ncard {x : Fin n → K | CoWeight x ≤ k} ≤
         Set.ncard {x : Fin (n + 1) → K | CoWeight x ≤ k} := by
 -- BODY

@@ -1,16 +1,17 @@
 import Tablet.IsProfile
 import Tablet.NonzeroLabelFamily
-import Tablet.Weight
+import Mathlib.Data.Set.Card
 
 -- [TABLET NODE: NonzeroProfileWeightEquivalence]
 theorem NonzeroProfileWeightEquivalence
     {F : Type} [Field F] [Fintype F] {n k : Nat}
     (x : Fin n → F) :
     IsProfile (NonzeroLabelFamily F) (fun _ => k) x ↔
-      Weight x = k := by
+      (Function.support x).ncard = k := by
 -- BODY
   classical
-  simp only [IsProfile, NonzeroLabelFamily, Weight]
+  rw [Set.ncard_eq_toFinset_card]
+  simp only [IsProfile, NonzeroLabelFamily, Function.support]
   constructor
   · rintro ⟨hcount, -⟩
     simpa using hcount 0

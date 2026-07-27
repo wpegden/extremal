@@ -110,10 +110,9 @@
 | TruncatedProfiles | definition | - | closed |
 | UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
 | VectorFamily | definition | - | closed |
-| Weight | definition | - | closed |
 | WeightExtremal | definition | - | closed |
 | WeightIdealEquality | proof | Weight ideal equality | open |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 54/111 closed
+**Summary:** 53/110 closed
