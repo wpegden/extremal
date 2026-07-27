@@ -95,7 +95,7 @@
 | RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
 | ShiftedAffineSliceRecurrence | lemma | proof | open | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, ProfileBaseCount, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound |
-| ShiftedFullProfileRankBound | lemma | proof | open | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
+| ShiftedFullProfileRankBound | lemma | proof | closed | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
 | SingletonProfileRankEquality | lemma | proof | open | - | Affine rank equals rank in the nonshifted singleton case | AffineRank, AffineRankSandwich, IsProfile, LabelFamily, LinearRank |
 | SparseTorusFunctional | lemma | proof | open | - | A functional nonvanishing on the torus is one-sparse | Preamble |
 | SupportRestriction | definition | definition | closed | - | - | SupportRows, VectorFamily |
@@ -114,4 +114,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 110 nodes | **Closed:** 59 | **Open:** 51
+**Total:** 110 nodes | **Closed:** 60 | **Open:** 50
