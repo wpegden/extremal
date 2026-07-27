@@ -47,7 +47,7 @@
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
 | FiniteProfileThreshold | lemma | proof | open | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
-| FiniteProfileUnionUpperRigidity | lemma | proof | open | - | Finite-profile upper bounds and equality structure | ExactProfileCardinalityLe, ExactProfileSaturation, FiniteProfileThreshold, FinsetSummandEquality, IsShiftedProfile, LabelProduct, ProfilePartPartition, SupportRows, ZeroProfileIff |
+| FiniteProfileUnionUpperRigidity | lemma | proof | open | - | Finite-profile upper bounds and equality structure | ExactProfileCardinalityLe, ExactProfileSaturation, FiniteProfileThreshold, FinsetSummandEquality, IsShiftedProfile, LabelProduct, LinearRank, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | FinsetSummandEquality | lemma | proof | closed | - | Equality in a finite sum of termwise bounds | Preamble |
 | FixedCoordinateSliceDeletion | lemma | proof | closed | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
 | FullProfileConstruction | lemma | proof | open | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |

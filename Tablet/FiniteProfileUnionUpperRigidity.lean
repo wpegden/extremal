@@ -4,6 +4,7 @@ import Tablet.FiniteProfileThreshold
 import Tablet.FinsetSummandEquality
 import Tablet.IsShiftedProfile
 import Tablet.LabelProduct
+import Tablet.LinearRank
 import Tablet.ProfilePartPartition
 import Tablet.SupportRows
 import Tablet.ZeroProfileIff
