@@ -9,7 +9,7 @@
 | ActiveProfile | definition | - | closed |
 | ActiveProfileExactEquiv | proof | Deleting inactive lists preserves exact profiles | closed |
 | ActiveProfileIndex | definition | - | closed |
-| ActiveProfileProperties | proof | Basic properties of active restriction | open |
+| ActiveProfileProperties | proof | Basic properties of active restriction | closed |
 | ActiveProfileReindex | definition | - | closed |
 | ActiveProfileShiftedEquiv | proof | Shiftedness under permitted inactive-list deletion | open |
 | AdjoinColumn | definition | - | closed |
@@ -124,4 +124,4 @@
 | ZeroProfileContribution | proof | Contribution of the zero profile | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 57/119 closed
+**Summary:** 58/119 closed

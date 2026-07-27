@@ -7,7 +7,7 @@
 | ActiveProfile | definition | definition | closed | - | - | ActiveProfileReindex |
 | ActiveProfileExactEquiv | lemma | proof | closed | - | Deleting inactive lists preserves exact profiles | ActiveLabelFamily, ActiveProfile, IsProfile |
 | ActiveProfileIndex | definition | definition | closed | - | - | Preamble |
-| ActiveProfileProperties | lemma | proof | open | - | Basic properties of active restriction | ActiveLabelCard, ActiveProfile |
+| ActiveProfileProperties | lemma | proof | closed | - | Basic properties of active restriction | ActiveLabelCard, ActiveProfile |
 | ActiveProfileReindex | definition | definition | closed | - | - | ActiveProfileIndex |
 | ActiveProfileShiftedEquiv | lemma | proof | open | - | Shiftedness under permitted inactive-list deletion | ActiveLabelFamily, ActiveProfile, ActiveProfileProperties, IsShiftedProfile |
 | AdjoinColumn | definition | definition | closed | - | - | VectorFamily |
@@ -123,4 +123,4 @@
 | ZeroProfileContribution | lemma | proof | open | - | Contribution of the zero profile | ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, ProfilePart, ZeroProfileIff |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 119 nodes | **Closed:** 57 | **Open:** 62
+**Total:** 119 nodes | **Closed:** 58 | **Open:** 61
