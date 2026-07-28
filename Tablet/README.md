@@ -118,7 +118,7 @@
 | VectorFamily | definition | - | closed |
 | WeightExtremal | definition | - | closed |
 | WeightIdealEquality | proof | Weight ideal equality | closed |
-| WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
+| WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 108/116 closed
+**Summary:** 109/116 closed
