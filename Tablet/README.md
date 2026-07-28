@@ -40,7 +40,6 @@
 | DeleteCoordinate | definition | - | closed |
 | DependentFunctionFiberCount | proof | Dependent function fiber count | closed |
 | DownSetProfileEquality | proof | Down-set profile ideal bound | closed |
-| DualKernelIndependence | proof | Common kernel and dual independence | closed |
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | closed |
 | ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | closed |
@@ -119,4 +118,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 114/114 closed
+**Summary:** 113/113 closed

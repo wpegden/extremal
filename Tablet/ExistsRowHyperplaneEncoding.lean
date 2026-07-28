@@ -1,6 +1,5 @@
 import Tablet.CoWeight
 import Tablet.CoordinateRestriction
-import Tablet.DualKernelIndependence
 import Tablet.LinearRank
 import Tablet.RowHyperplaneEncoding
 

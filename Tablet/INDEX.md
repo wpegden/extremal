@@ -38,7 +38,6 @@
 | DeleteCoordinate | definition | definition | closed | - | - | VectorFamily |
 | DependentFunctionFiberCount | helper | proof | closed | - | Dependent function fiber count | Preamble |
 | DownSetProfileEquality | lemma | proof | closed | - | Down-set profile ideal bound | CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, LinearRank, ProfileCountSum, ProfileExtremal, ProfileProjection |
-| DualKernelIndependence | lemma | proof | closed | - | Common kernel and dual independence | Preamble |
 | EventuallyZeroOfStrictDescent | lemma | proof | closed | - | Stabilization of a strict natural descent | Preamble |
 | ExactCoWeightCount | lemma | proof | closed | - | Exact co-weight count | CoWeight |
 | ExactHyperplaneCoWeightCount | lemma | proof | closed | - | Exact co-weight layer count in a hyperplane | CoWeight, CoWeightLayerSize, HyperplaneCorrection, NonzeroDotProductCount |
@@ -48,7 +47,7 @@
 | ExactProfileSaturation | lemma | proof | closed | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
 | ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
 | ExactWeightCount | lemma | proof | closed | - | Exact weight count | Preamble |
-| ExistsRowHyperplaneEncoding | lemma | proof | closed | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
+| ExistsRowHyperplaneEncoding | lemma | proof | closed | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
 | FiniteProfileThreshold | lemma | proof | closed | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
 | FiniteProfileUnionUpperRigidity | lemma | proof | closed | - | Finite-profile upper bounds and equality structure | ExactProfileCardinalityLe, ExactProfileSaturation, FiniteProfileThreshold, IsShiftedProfile, LabelProduct, LinearRank, ProfilePartPartition, SupportRows, ZeroProfileIff |
@@ -118,4 +117,4 @@
 | WeightedZeroSetLYM | lemma | proof | closed | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 114 nodes | **Closed:** 114 | **Open:** 0
+**Total:** 113 nodes | **Closed:** 113 | **Open:** 0
