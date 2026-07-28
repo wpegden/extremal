@@ -50,7 +50,7 @@
 | ExactProfileSaturation | proof | Saturation on the support | closed |
 | ExactProfileUnique | proof | Uniqueness of exact profiles | closed |
 | ExactWeightCount | proof | Exact weight count | closed |
-| ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
+| ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | closed |
 | FamilyRow | definition | - | closed |
 | FiniteProfileThreshold | proof | A common threshold for finitely many nonzero profiles | closed |
 | FiniteProfileUnionUpperRigidity | proof | Finite-profile upper bounds and equality structure | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 110/116 closed
+**Summary:** 111/116 closed
