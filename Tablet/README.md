@@ -29,7 +29,7 @@
 | CoWeight | definition | - | closed |
 | CoWeightExtremal | definition | - | closed |
 | CoWeightIdealEquality | proof | Co-weight ideal equality | closed |
-| CoWeightLayerEstimates | proof | Geometric estimates for co-weight layers | open |
+| CoWeightLayerEstimates | proof | Geometric estimates for co-weight layers | closed |
 | CoWeightLayerSize | definition | - | closed |
 | CoWeightZeroProjectionSaturation | proof | Saturation at equality in the co-weight-zero projection | open |
 | CoordinateCountProjection | proof | Weight and co-weight under restriction | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 100/116 closed
+**Summary:** 101/116 closed
