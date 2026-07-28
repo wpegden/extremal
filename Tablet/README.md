@@ -76,7 +76,7 @@
 | LengthMonotonicity | proof | Monotonicity under adjoining a coordinate | closed |
 | LinearRank | definition | - | closed |
 | NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | open |
-| NonzeroDotProductCount | proof | Nonzero dot-product count | open |
+| NonzeroDotProductCount | proof | Nonzero dot-product count | closed |
 | NonzeroLabelFamily | definition | - | closed |
 | NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | closed |
 | NonzeroLabelSpecializationIdentities | proof | One-list cardinality and counting identities | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 101/116 closed
+**Summary:** 102/116 closed
