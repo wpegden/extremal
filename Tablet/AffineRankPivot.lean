@@ -83,10 +83,10 @@ theorem AffineRankPivot {F : Type} [Field F] {n : Nat}
         simp [Finset.mem_insert] at hx_mem
         rcases hx_mem with (rfl | hx_mem)
         · left
-          simpa [hx'] using rfl
+          simp [hx']
         · right
           refine ⟨x, hx_mem, ?_⟩
-          simpa [hx'] using rfl
+          simp [hx']
       · rintro (h | h)
         · -- h : (t, z) ∈ {(1, v)}
           have h' : (t, z) = ((1 : F), v) := by simpa using h
@@ -96,7 +96,7 @@ theorem AffineRankPivot {F : Type} [Field F] {n : Nat}
         · -- h : (t, z) ∈ image ... C
           rcases h with ⟨x, hx, hx'⟩
           refine ⟨x, by simp [hx], ?_⟩
-          simpa [hx'] using rfl
+          simp [hx']
     rw [h_image_insert]
     rw [Submodule.span_union]
     dsimp [A]

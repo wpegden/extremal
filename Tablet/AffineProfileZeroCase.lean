@@ -70,7 +70,7 @@ theorem AffineProfileZeroCase {F : Type} [Field F] {s : Nat}
   have hzprofile : IsProfile L k z := by
     constructor
     · intro i
-      simpa [z, hk i]
+      simp [z, hk i]
     · intro p
       exact Fin.elim0 p
   have hone_mem : 1 ∈ affineExact := by

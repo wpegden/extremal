@@ -72,5 +72,5 @@ theorem NonzeroLabelShiftedIff
       rw [h_labels_val, hlabels_eq, h_univ_eq]
       simp [ell]
     have hell_sum : ∑ i : Fin 1, (k : F) * ell i = 0 := by
-      simp [ell, hk_zero, Fin.sum_univ_one]
+      simp [ell, hk_zero]
     exact ⟨ell, hell_singleton, hell_sum⟩

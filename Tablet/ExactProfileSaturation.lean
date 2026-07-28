@@ -181,7 +181,7 @@ theorem ExactProfileSaturation
       apply Finset.mem_image.mpr
       refine ⟨x, hx, ?_⟩
       rfl
-    · simpa using Submodule.zero_mem S2
+    · simp
     · intro x y _ _ hx hy
       simpa using S2.add_mem hx hy
     · intro c x _ hx
@@ -200,7 +200,7 @@ theorem ExactProfileSaturation
         · simp [extend, hp, hzero_off_support x hx p hp]
       rw [heq]
       exact Submodule.subset_span hx
-    · simpa using Submodule.zero_mem S1
+    · simp
     · intro x y _ _ hx hy
       simpa using S1.add_mem hx hy
     · intro c x _ hx

@@ -177,7 +177,7 @@ theorem OneListWeightOneAffineGeometry {F : Type} [Field F]
     intro hcard
     apply rank_eq_of_row_inj
     exact (Fintype.bijective_iff_surjective_and_card rowMap).mpr
-      ⟨rowMap_surj, by simpa [hcard]⟩ |>.1
+      ⟨rowMap_surj, by simp [hcard]⟩ |>.1
   have hrank_extra :
       (SupportRows C).card < C.columns.card →
         (SupportRows C).card + 1 ≤ AffineRank C := by

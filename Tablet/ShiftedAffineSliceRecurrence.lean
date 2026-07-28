@@ -308,7 +308,7 @@ theorem ShiftedAffineSliceRecurrence {F : Type} [Field F] {s : Nat}
           (FullProfileConstruction L (r - 1) k).1
     exact (hC_le_base.trans (base_mono hsum_le)).trans
       (hbase_le_lower.trans (Nat.le_add_right _ _))
-  · push_neg at hall
+  · push Not at hall
     obtain ⟨p, hpSupport, xzero, hxzeroC, hxzero⟩ := hall
     obtain ⟨xnonzero, hxnonzeroC, hxnonzero⟩ := by
       simpa [SupportRows] using hpSupport
