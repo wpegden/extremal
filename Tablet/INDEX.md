@@ -29,7 +29,7 @@
 | CoWeightIdealEquality | lemma | proof | closed | - | Co-weight ideal equality | CoWeightExtremal, CoordinateCountProjection, CoordinateRestriction, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | CoWeightLayerEstimates | lemma | proof | closed | - | Geometric estimates for co-weight layers | CoWeightLayerSize |
 | CoWeightLayerSize | definition | definition | closed | - | - | Preamble |
-| CoWeightZeroProjectionSaturation | lemma | proof | open | - | Saturation at equality in the co-weight-zero projection | CoWeight, CoordinateRestriction, ExactCoWeightCount, FamilyRow, LinearRank |
+| CoWeightZeroProjectionSaturation | lemma | proof | closed | - | Saturation at equality in the co-weight-zero projection | CoWeight, CoordinateRestriction, ExactCoWeightCount, FamilyRow, LinearRank |
 | CoordinateCountProjection | lemma | proof | closed | - | Weight and co-weight under restriction | CoWeight |
 | CoordinateHyperplaneBound | lemma | proof | closed | - | Coordinate hyperplanes: bound and equality rigidity | CoWeight, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, RowHyperplaneEncoding, WeightedZeroSetLYM |
 | CoordinateRestriction | lemma | proof | closed | - | Injective coordinate restriction | LinearRank |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | closed | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 113 | **Open:** 3
+**Total:** 116 nodes | **Closed:** 114 | **Open:** 2

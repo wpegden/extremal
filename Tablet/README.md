@@ -31,7 +31,7 @@
 | CoWeightIdealEquality | proof | Co-weight ideal equality | closed |
 | CoWeightLayerEstimates | proof | Geometric estimates for co-weight layers | closed |
 | CoWeightLayerSize | definition | - | closed |
-| CoWeightZeroProjectionSaturation | proof | Saturation at equality in the co-weight-zero projection | open |
+| CoWeightZeroProjectionSaturation | proof | Saturation at equality in the co-weight-zero projection | closed |
 | CoordinateCountProjection | proof | Weight and co-weight under restriction | closed |
 | CoordinateHyperplaneBound | proof | Coordinate hyperplanes: bound and equality rigidity | closed |
 | CoordinateRestriction | proof | Injective coordinate restriction | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 113/116 closed
+**Summary:** 114/116 closed
