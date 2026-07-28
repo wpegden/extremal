@@ -64,7 +64,7 @@
 | HyperplaneAltTerm | definition | definition | closed | - | - | Preamble |
 | HyperplaneAlternatingShape | lemma | proof | closed | - | Shape of the hyperplane alternating sequence | HyperplaneAltTerm |
 | HyperplaneAlternatingTermBound | lemma | proof | closed | - | Uniform bound for the alternating summands | HyperplaneAltTerm |
-| HyperplaneCoWeightLowerBound | lemma | proof | open | - | The \(l.\mathrm{spacecount}\) lower bound | CoWeightLayerSize, ExactHyperplaneCoWeightCount, HyperplaneAlternatingShape, HyperplaneAlternatingTermBound, UnimodalAlternatingSumBound |
+| HyperplaneCoWeightLowerBound | lemma | proof | closed | - | The \(l.\mathrm{spacecount}\) lower bound | CoWeightLayerSize, ExactHyperplaneCoWeightCount, HyperplaneAlternatingShape, HyperplaneAlternatingTermBound, UnimodalAlternatingSumBound |
 | HyperplaneCorrection | definition | definition | closed | - | - | Preamble |
 | IsProfile | definition | definition | closed | - | - | LabelFamily |
 | IsProfileUnion | definition | definition | closed | - | - | IsProfile |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 106 | **Open:** 10
+**Total:** 116 nodes | **Closed:** 107 | **Open:** 9
