@@ -55,7 +55,6 @@
 | FixedCoordinateSliceDeletion | lemma | proof | closed | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
 | FullProfileConstruction | lemma | proof | closed | - | Full-profile lower constructions | AffineRank, ExactProfileCount, FullProfileFamily, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial, SupportRows |
 | FullProfileFamily | definition | definition | closed | - | - | IsProfile, VectorFamily |
-| FullProfileLinearRankBound | lemma | proof | closed | - | Ambient rank bound for a full profile family | FullProfileFamily, LinearRank |
 | FullProfileSpan | lemma | proof | closed | - | Span of a full nonzero profile | CoordinateSumZero, FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
 | FullProfileUnionCount | lemma | proof | closed | - | Counting a full finite profile union | ExactProfileCount, ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, IsProfileUnion |
 | FullProfileUnionFamily | definition | definition | closed | - | - | FullProfileFamily |
@@ -79,7 +78,7 @@
 | NonzeroLabelSpecializationIdentities | lemma | proof | closed | - | One-list cardinality and counting identities | LabelProduct, NonzeroLabelFamily, ProfileMultinomial |
 | NonzeroProfileWeightEquivalence | lemma | proof | closed | - | Exact profile equals exact weight | IsProfile, NonzeroLabelFamily |
 | OneListWeightOneAffineGeometry | lemma | proof | closed | - | One-list weight-one affine geometry | AffineRank, IsProfile, LabelFamily, SupportRows |
-| OrdinaryOneListNonsingletonCase | lemma | proof | closed | - | The nonsingleton one-list case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, ProfileMultinomial, SupportRows, TEven |
+| OrdinaryOneListNonsingletonCase | lemma | proof | closed | - | The nonsingleton one-list case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, ProfileMultinomial, SupportRows, TEven |
 | OrdinaryShiftedSingletonCase | lemma | proof | closed | - | The shifted singleton-label case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsProfileUnion, IsShiftedProfile, LabelProduct, ProfileExtremal, ShiftedFullProfileRankBound, SupportRows, TEven |
 | OrdinarySingletonNonshiftedCase | lemma | proof | closed | - | The nonshifted singleton-label case | AffineProfileExtremal, AttainableCardinalities, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, SingletonProfileRankEquality, SupportRows, TEven |
 | PositiveWeightSpecialization | lemma | proof | closed | - | Positive exact weights | AttainableCardinalities, IsProfileUnion, NonzeroLabelFamily, NonzeroLabelShiftedIff, NonzeroLabelSpecializationIdentities, NonzeroProfileWeightEquivalence, ProfileExtremal, TMain, WeightExtremal |
@@ -119,4 +118,4 @@
 | WeightedZeroSetLYM | lemma | proof | closed | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 115 nodes | **Closed:** 115 | **Open:** 0
+**Total:** 114 nodes | **Closed:** 114 | **Open:** 0

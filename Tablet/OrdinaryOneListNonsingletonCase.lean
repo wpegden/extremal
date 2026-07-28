@@ -4,7 +4,6 @@ import Tablet.AttainableCardinalities
 import Tablet.ExactProfileCardinalityLe
 import Tablet.ExactProfileExtremalSandwich
 import Tablet.FullProfileConstruction
-import Tablet.FullProfileLinearRankBound
 import Tablet.IsProfile
 import Tablet.IsProfileUnion
 import Tablet.LabelProduct
@@ -52,13 +51,21 @@ theorem OrdinaryOneListNonsingletonCase {s : Nat}
         insert 0 (Finset.univ.biUnion fun i => L.labels i)).filter
           (fun x => IsProfile L k x) at hx
     exact (Finset.mem_filter.mp hx).2
+  have hfullRank :
+      LinearRank (FullProfileFamily L r k) ≤ r := by
+    unfold LinearRank
+    simpa using
+      (Submodule.finrank_le
+        (Submodule.span F
+          ((FullProfileFamily L r k).columns :
+            Set (Fin (FullProfileFamily L r k).rowCount → F))))
   have hlower :
       ProfileMultinomial r k * LabelProduct L k ≤
         ProfileExtremal L r {h | h = k} := by
     rw [← (FullProfileConstruction L r k).1]
     exact
       ExactProfileCardinalityLe L r k (FullProfileFamily L r k)
-        (FullProfileLinearRankBound L r k) hfullProfile
+        hfullRank hfullProfile
   have hupper :
       ProfileExtremal L r {h | h = k} ≤
         ProfileMultinomial r k * LabelProduct L k :=

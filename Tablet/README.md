@@ -57,7 +57,6 @@
 | FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | closed |
 | FullProfileConstruction | proof | Full-profile lower constructions | closed |
 | FullProfileFamily | definition | - | closed |
-| FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
 | FullProfileSpan | proof | Span of a full nonzero profile | closed |
 | FullProfileUnionCount | proof | Counting a full finite profile union | closed |
 | FullProfileUnionFamily | definition | - | closed |
@@ -120,4 +119,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 115/115 closed
+**Summary:** 114/114 closed
