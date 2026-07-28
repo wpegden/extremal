@@ -75,7 +75,7 @@
 | LabelProduct | definition | - | closed |
 | LengthMonotonicity | proof | Monotonicity under adjoining a coordinate | closed |
 | LinearRank | definition | - | closed |
-| NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | open |
+| NoncoordinateHyperplaneDeficit | proof | A noncoordinate hyperplane forces a strict deficit | closed |
 | NonzeroDotProductCount | proof | Nonzero dot-product count | closed |
 | NonzeroLabelFamily | definition | - | closed |
 | NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 107/116 closed
+**Summary:** 108/116 closed
