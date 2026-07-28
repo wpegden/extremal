@@ -108,7 +108,7 @@
 | SupportRestriction | definition | - | closed |
 | SupportRows | definition | - | closed |
 | TCo | proof | The eventual co-weight theorem | closed |
-| TCoNonzero | proof | The positive co-weight theorem | open |
+| TCoNonzero | proof | The positive co-weight theorem | closed |
 | TEven | proof | The eventual affine profile theorem | closed |
 | TMain | proof | The eventual ordinary profile theorem | closed |
 | TMainNonzero | proof | The eventual nonzero-profile theorem | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 112/116 closed
+**Summary:** 113/116 closed

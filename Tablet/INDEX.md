@@ -107,7 +107,7 @@
 | SupportRestriction | definition | definition | closed | - | - | SupportRows, VectorFamily |
 | SupportRows | definition | definition | closed | - | - | VectorFamily |
 | TCo | theorem | proof | closed | - | The eventual co-weight theorem | CKZero, CoWeightLayerSize, TCoNonzero |
-| TCoNonzero | theorem | proof | open | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
+| TCoNonzero | theorem | proof | closed | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
 | TEven | theorem | proof | closed | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineProfileWeightOneOneListCase, AffineProfileWeightOneSingletonCase, AffineProfileZeroCase, AffineRank, AffineRankPivot, AffineRankSandwich, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, IsProfileUnion, LabelFamily, LabelProduct, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileMultinomial, ShiftedAffineSliceRecurrence, SupportRows |
 | TMain | theorem | proof | closed | - | The eventual ordinary profile theorem | IsShiftedProfile, OrdinaryOneListNonsingletonCase, OrdinaryShiftedSingletonCase, OrdinarySingletonNonshiftedCase |
 | TMainNonzero | theorem | proof | closed | - | The eventual nonzero-profile theorem | ActiveLabelCard, ActiveLabelFamily, ActiveProfile, ActiveProfileExactEquiv, ActiveProfileProperties, ActiveProfileShiftedEquiv, ExactProfileCount, ProfileExtremal, SupportRows, TMain |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | closed | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 112 | **Open:** 4
+**Total:** 116 nodes | **Closed:** 113 | **Open:** 3
