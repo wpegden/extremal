@@ -25,7 +25,7 @@
 | AttainableCardinalities | definition | - | closed |
 | CIdealBound | proof | The three ideal bounds | closed |
 | CKZero | proof | The co-weight-zero extremal number and its rigidity | open |
-| CMultipleWeights | proof | Finite sets of profiles | open |
+| CMultipleWeights | proof | Finite sets of profiles | closed |
 | CoWeight | definition | - | closed |
 | CoWeightExtremal | definition | - | closed |
 | CoWeightIdealEquality | proof | Co-weight ideal equality | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 99/116 closed
+**Summary:** 100/116 closed
