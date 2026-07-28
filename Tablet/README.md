@@ -15,7 +15,7 @@
 | AffineProfileDefectMonotone | proof | Nonnegative and monotone affine defect | closed |
 | AffineProfileExtremal | definition | - | closed |
 | AffineProfileShift | definition | - | closed |
-| AffineProfileStrictEquality | proof | Strict equality forces the full common support | open |
+| AffineProfileStrictEquality | proof | Strict equality forces the full common support | closed |
 | AffineRank | definition | - | closed |
 | AffineRankPivot | proof | Affine pivot | closed |
 | AffineRankSandwich | proof | Linear--affine rank sandwich | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 81/111 closed
+**Summary:** 82/111 closed
