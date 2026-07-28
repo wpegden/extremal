@@ -27,7 +27,7 @@ theorem SparseTorusFunctional
       apply Fintype.card_le_one_iff.mpr
       intro a b
       apply Units.ext
-      simpa [h_all_one]
+      simp [h_all_one]
     have hcard_units : 2 ≤ Fintype.card Fˣ := by
       have : Fintype.card Fˣ = q - 1 := Fintype.card_units F
       rw [this]
@@ -51,7 +51,7 @@ theorem SparseTorusFunctional
         rw [Finset.sum_erase_add (Finset.univ : Finset (Fin r)) _ (Finset.mem_univ j)]
       _ = (Finset.sum (Finset.univ.erase j) fun i => coefficients i * (if i = j then α else if i = j' then β_val else 1)) +
           coefficients j * α := by
-        simp [h_ne.symm, h_ne]
+        simp
       _ = (Finset.sum ((Finset.univ.erase j).erase j') fun i => coefficients i * (if i = j then α else if i = j' then β_val else 1)) +
           coefficients j' * (if j' = j then α else if j' = j' then β_val else 1) +
           coefficients j * α := by
@@ -59,7 +59,7 @@ theorem SparseTorusFunctional
           apply Finset.mem_erase.mpr
           exact ⟨h_ne.symm, Finset.mem_univ j'⟩)]
       _ = (Finset.sum ((Finset.univ.erase j).erase j') fun i => coefficients i * (if i = j then α else if i = j' then β_val else 1)) +
-          coefficients j' * β_val + coefficients j * α := by simp [h_ne, h_ne.symm]
+          coefficients j' * β_val + coefficients j * α := by simp [h_ne.symm]
       _ = (Finset.sum ((Finset.univ.erase j).erase j') fun i => coefficients i * 1) +
           coefficients j' * β_val + coefficients j * α := by
         refine congrArg (fun t => t + coefficients j' * β_val + coefficients j * α) ?_

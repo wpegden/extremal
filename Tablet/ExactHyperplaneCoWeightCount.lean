@@ -471,7 +471,7 @@ theorem ExactHyperplaneCoWeightCount
       simp [SV]
     have hSNVcard : Fintype.card SNV = r - V.card := by
       rw [Fintype.card_subtype_compl]
-      simp [SV, SNV, hSVcard]
+      simp [SV, hSVcard]
     rw [show Fintype.card (PA s) =
           V.card.choose s.1 by
         simp [PA, Fintype.card_finset_len, hSVcard]]

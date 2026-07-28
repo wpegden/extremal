@@ -28,7 +28,7 @@ theorem DualKernelIndependence
     · intro hx
       rw [Submodule.mem_bot] at hx
       rcases hx with rfl
-      simp [T, LinearMap.pi_apply]
+      simp [T]
   have hT_inj : Function.Injective T :=
     LinearMap.ker_eq_bot.mp hT_ker_eq_bot
   have h_finrank_pi : Module.finrank F (Fin r → F) = r := by
@@ -73,9 +73,9 @@ theorem DualKernelIndependence
   -- We want: x i = y i
   -- Let's rewrite the sum applications
   have h_left : (x.sum fun j a => a • f j) (v i) = (x.sum fun j a => a • (f j (v i))) := by
-    simp [Finsupp.sum, map_sum, LinearMap.smul_apply]
+    simp [Finsupp.sum]
   have h_right : (y.sum fun j a => a • f j) (v i) = (y.sum fun j a => a • (f j (v i))) := by
-    simp [Finsupp.sum, map_sum, LinearMap.smul_apply]
+    simp [Finsupp.sum]
   rw [h_left, h_right] at h_eval
   -- h_eval: (x.sum fun j a => a • (f j (v i))) = (y.sum fun j a => a • (f j (v i)))
   -- Now we need to relate f j (v i) to e i j
@@ -99,8 +99,8 @@ theorem DualKernelIndependence
     intro j a
     dsimp [e]
     split_ifs with hji
-    · simp [hji]
-    · simp [hji]
+    · simp
+    · simp
   simp_rw [h_smul_ite] at h_eval
   -- h_eval: (x.sum fun j a => (if j = i then a else 0)) = (y.sum fun j a => (if j = i then a else 0))
   -- Now use Finsupp.sum_ite_eq' on both sides

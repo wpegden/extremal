@@ -13,14 +13,14 @@ theorem ExactWeightCount (F : Type) [Field F] [Fintype F]
   have h_finite : Set.Finite {x : Fin n → F | (Function.support x).ncard = k} := Set.toFinite _
   rw [Set.ncard_eq_toFinset_card _ h_finite]
   have h_toFinset : h_finite.toFinset = Finset.filter (λ x : Fin n → F => (Function.support x).ncard = k) Finset.univ := by
-    ext x; simp [Set.Finite.mem_toFinset]
+    ext x; simp
   rw [h_toFinset]
   set suppFinset := λ (x : Fin n → F) => (Finset.univ : Finset (Fin n)).filter (λ i => x i ≠ 0) with hsupp
   have hcard_support (x : Fin n → F) : (Function.support x).ncard = (suppFinset x).card := by
     have h_fin : Set.Finite (Function.support x) := Set.toFinite _
     rw [Set.ncard_eq_toFinset_card _ h_fin]
     apply congrArg Finset.card
-    ext i; simp [Set.Finite.mem_toFinset, Function.mem_support, suppFinset]
+    ext i; simp [Function.mem_support, suppFinset]
   have h_goal : Finset.card (Finset.filter (λ x : Fin n → F => (Function.support x).ncard = k) Finset.univ) =
       Finset.card (Finset.filter (λ x : Fin n → F => (suppFinset x).card = k) Finset.univ) := by
     apply congrArg Finset.card
@@ -54,7 +54,7 @@ theorem ExactWeightCount (F : Type) [Field F] [Fintype F]
           rw [Fintype.card_pi]
           simp
         _ = (q - 1) ^ A.card := by
-          simp [h_card_nonzero, Fintype.card_fin]
+          simp [h_card_nonzero]
     let f : S → T := λ x i => ⟨x.1 i.1, by
       have hmem : i.1 ∈ suppFinset x.1 := by
         have hA : i.1 ∈ A := i.2
@@ -102,7 +102,7 @@ theorem ExactWeightCount (F : Type) [Field F] [Fintype F]
         ext i
         dsimp [f, g]
         have hi : i.1 ∈ A := i.2
-        simp [hi, suppFinset]
+        simp [hi]
     calc
       Finset.card (Finset.filter (λ x : Fin n → F => suppFinset x = A) Finset.univ) = Fintype.card S := by
         rw [hS_card]
@@ -122,7 +122,7 @@ theorem ExactWeightCount (F : Type) [Field F] [Fintype F]
     rw [h_filter_eq, h_fiber_card b, hb_card]
   rw [Finset.sum_congr rfl h_inner]
   have h_card_powerset : Finset.card (Finset.powersetCard k (Finset.univ : Finset (Fin n))) = n.choose k := by
-    simp [hq]
+    simp
   calc
     ∑ b ∈ Finset.powersetCard k (Finset.univ : Finset (Fin n)), (q - 1) ^ k
         = (Finset.card (Finset.powersetCard k (Finset.univ : Finset (Fin n)))) • ((q - 1) ^ k) := by

@@ -167,7 +167,7 @@ theorem AffineProfileStrictEquality {F : Type} [Field F] {s n : Nat}
         ProfileBaseCount L (q + 1) profile := by
     obtain ⟨i, hi⟩ : ∃ i, 0 < profile i := by
       by_contra h
-      push_neg at h
+      push Not at h
       have hz : ∀ i, profile i = 0 :=
         fun i => Nat.eq_zero_of_le_zero (h i)
       simp [hz] at hprofilepos
@@ -432,8 +432,8 @@ theorem AffineProfileStrictEquality {F : Type} [Field F] {s n : Nat}
         _ ≤ ProfileBaseCount L (r - 1) k := base_mono k hm_rpred
         _ < ProfileBaseCount L r k := hstrict
         _ ≤ E := hbase_le_E
-    simpa [E, hextremal] using this
-  push_neg at hnot_all
+    simp [E, hextremal] at this
+  push Not at hnot_all
   obtain ⟨p, hpSupport, xzero, hxzeroC, hxzero⟩ := hnot_all
   obtain ⟨xnonzero, hxnonzeroC, hxnonzero⟩ : ∃ x ∈ C, x p ≠ 0 := by
     simpa [SupportRows] using hpSupport
@@ -729,7 +729,7 @@ theorem AffineProfileStrictEquality {F : Type} [Field F] {s n : Nat}
       simp [restrict, jt]
     have hjzero : ∃ j : Fin q, restrict z j = 0 := by
       by_contra h
-      push_neg at h
+      push Not at h
       have hfilter :
           Finset.univ.filter (fun j : Fin q => restrict z j ≠ 0) =
             Finset.univ := by
@@ -779,7 +779,7 @@ theorem AffineProfileStrictEquality {F : Type} [Field F] {s n : Nat}
     simpa [restrict, jt] using hcoord
   obtain ⟨i₀, hi₀⟩ : ∃ i : Fin s, 0 < k i := by
     by_contra h
-    push_neg at h
+    push Not at h
     have hz : ∀ i, k i = 0 :=
       fun i => Nat.eq_zero_of_le_zero (h i)
     simp [hz] at hweight
@@ -1426,7 +1426,7 @@ theorem AffineProfileStrictEquality {F : Type} [Field F] {s n : Nat}
         have hbaseDecLt :=
           base_decrement_lt k (r - 1) i hi hsum_le hgap
         omega
-      · push_neg at hconstant
+      · push Not at hconstant
         rcases
             ProfileSliceDecomposition L k (CoordinateSlice C p 0) qrow
               hzeroSliceProfile with

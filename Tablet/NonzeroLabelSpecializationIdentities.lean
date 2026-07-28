@@ -16,7 +16,7 @@ theorem NonzeroLabelSpecializationIdentities
   have hprofile : ProfileMultinomial n (fun _ : Fin 1 => k) = n.choose k := by
     unfold ProfileMultinomial
     by_cases hkn : k ≤ n
-    · simp [hkn, Fin.sum_univ_one]
+    · simp [hkn]
       have h_univ : (Finset.univ : Finset (Option (Fin 1))) = {some 0, none} := by
         decide
       rw [h_univ]
@@ -25,8 +25,8 @@ theorem NonzeroLabelSpecializationIdentities
       simp
       rw [Nat.add_sub_cancel' hkn]
     · have hlt : n < k := by omega
-      simp [hkn, Fin.sum_univ_one, hlt, Nat.choose_eq_zero_of_lt hlt]
+      simp [hkn, Nat.choose_eq_zero_of_lt hlt]
   have hlabel : LabelProduct (NonzeroLabelFamily F) (fun _ => k) = (Fintype.card F - 1) ^ k := by
     unfold LabelProduct
-    simp [hcard, Fin.prod_univ_one]
+    simp [hcard]
   exact And.intro hcard (And.intro hprofile hlabel)
