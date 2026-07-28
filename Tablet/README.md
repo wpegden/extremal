@@ -54,7 +54,6 @@
 | FamilyRow | definition | - | closed |
 | FiniteProfileThreshold | proof | A common threshold for finitely many nonzero profiles | closed |
 | FiniteProfileUnionUpperRigidity | proof | Finite-profile upper bounds and equality structure | closed |
-| FinsetSummandEquality | proof | Equality in a finite sum of termwise bounds | closed |
 | FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | closed |
 | FullProfileConstruction | proof | Full-profile lower constructions | closed |
 | FullProfileFamily | definition | - | closed |
@@ -121,4 +120,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 116/116 closed
+**Summary:** 115/115 closed

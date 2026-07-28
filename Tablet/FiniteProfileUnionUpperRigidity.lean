@@ -1,7 +1,6 @@
 import Tablet.ExactProfileCardinalityLe
 import Tablet.ExactProfileSaturation
 import Tablet.FiniteProfileThreshold
-import Tablet.FinsetSummandEquality
 import Tablet.IsShiftedProfile
 import Tablet.LabelProduct
 import Tablet.LinearRank
@@ -262,10 +261,8 @@ theorem FiniteProfileUnionUpperRigidity
             (ProfilePart L k C).columns.card =
               ProfileMultinomial (r + 1) k := by
         intro k hk
-        exact FinsetSummandEquality S
-          (fun q => (ProfilePart L q C).columns.card)
-          (fun q => ProfileMultinomial (r + 1) q)
-          hpartBound hsum hk
+        exact
+          ((Finset.sum_eq_sum_iff_of_le hpartBound).mp hsum) k hk
       have hpartFacts :
           ∀ k ∈ S.erase 0,
             (ProfilePart L k C).columns.card =
@@ -394,10 +391,8 @@ theorem FiniteProfileUnionUpperRigidity
             (ProfilePart L k C).columns.card =
               ProfileMultinomial r k * LabelProduct L k := by
         intro k hk
-        exact FinsetSummandEquality S
-          (fun q => (ProfilePart L q C).columns.card)
-          (fun q => ProfileMultinomial r q * LabelProduct L q)
-          hpartBound hsum hk
+        exact
+          ((Finset.sum_eq_sum_iff_of_le hpartBound).mp hsum) k hk
       have hpartFacts :
           ∀ k ∈ S.erase 0,
             (ProfilePart L k C).columns.card =
