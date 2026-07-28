@@ -84,7 +84,7 @@
 | OneListWeightOneAffineGeometry | proof | One-list weight-one affine geometry | closed |
 | OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | closed |
 | OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | closed |
-| OrdinarySingletonNonshiftedCase | proof | The nonshifted singleton-label case | open |
+| OrdinarySingletonNonshiftedCase | proof | The nonshifted singleton-label case | closed |
 | PositiveWeightSpecialization | proof | Positive exact weights | open |
 | ProfileBaseCount | definition | - | closed |
 | ProfileBoxSum | definition | - | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 92/116 closed
+**Summary:** 93/116 closed
