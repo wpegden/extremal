@@ -83,7 +83,7 @@
 | OrdinaryOneListNonsingletonCase | lemma | proof | closed | - | The nonsingleton one-list case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, ProfileMultinomial, SupportRows, TEven |
 | OrdinaryShiftedSingletonCase | lemma | proof | closed | - | The shifted singleton-label case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsProfileUnion, IsShiftedProfile, LabelProduct, ProfileExtremal, ShiftedFullProfileRankBound, SupportRows, TEven |
 | OrdinarySingletonNonshiftedCase | lemma | proof | closed | - | The nonshifted singleton-label case | AffineProfileExtremal, AttainableCardinalities, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, SingletonProfileRankEquality, SupportRows, TEven |
-| PositiveWeightSpecialization | lemma | proof | open | - | Positive exact weights | AttainableCardinalities, IsProfileUnion, NonzeroLabelFamily, NonzeroLabelShiftedIff, NonzeroLabelSpecializationIdentities, NonzeroProfileWeightEquivalence, ProfileExtremal, TMain, WeightExtremal |
+| PositiveWeightSpecialization | lemma | proof | closed | - | Positive exact weights | AttainableCardinalities, IsProfileUnion, NonzeroLabelFamily, NonzeroLabelShiftedIff, NonzeroLabelSpecializationIdentities, NonzeroProfileWeightEquivalence, ProfileExtremal, TMain, WeightExtremal |
 | Preamble | preamble | preamble | closed | - | - | - |
 | ProfileBaseCount | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
 | ProfileBoxSum | definition | definition | closed | - | - | LabelProduct, ProfileMultinomial |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | closed | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 115 | **Open:** 1
+**Total:** 116 nodes | **Closed:** 116 | **Open:** 0
