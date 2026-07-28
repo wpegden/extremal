@@ -11,7 +11,7 @@
 | ActiveProfileIndex | definition | - | closed |
 | ActiveProfileProperties | proof | Basic properties of active restriction | closed |
 | ActiveProfileReindex | definition | - | closed |
-| ActiveProfileShiftedEquiv | proof | Shiftedness under permitted inactive-list deletion | open |
+| ActiveProfileShiftedEquiv | proof | Shiftedness under permitted inactive-list deletion | closed |
 | AffineProfileDefectMonotone | proof | Nonnegative and monotone affine defect | closed |
 | AffineProfileExtremal | definition | - | closed |
 | AffineProfileShift | definition | - | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 94/116 closed
+**Summary:** 95/116 closed

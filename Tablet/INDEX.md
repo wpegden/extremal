@@ -9,7 +9,7 @@
 | ActiveProfileIndex | definition | definition | closed | - | - | Preamble |
 | ActiveProfileProperties | lemma | proof | closed | - | Basic properties of active restriction | ActiveLabelCard, ActiveProfile |
 | ActiveProfileReindex | definition | definition | closed | - | - | ActiveProfileIndex |
-| ActiveProfileShiftedEquiv | lemma | proof | open | - | Shiftedness under permitted inactive-list deletion | ActiveLabelFamily, ActiveProfile, ActiveProfileProperties, IsShiftedProfile |
+| ActiveProfileShiftedEquiv | lemma | proof | closed | - | Shiftedness under permitted inactive-list deletion | ActiveLabelFamily, ActiveProfile, ActiveProfileProperties, IsShiftedProfile |
 | AffineProfileDefectMonotone | lemma | proof | closed | - | Nonnegative and monotone affine defect | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, AttainableCardinalities, CIdealBound, ExactProfileCardinalityLe, FullProfileConstruction, FullProfileFamily, IsProfileUnion, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence |
 | AffineProfileExtremal | definition | definition | closed | - | - | AffineRank, AttainableCardinalities, IsProfileUnion |
 | AffineProfileShift | definition | definition | closed | - | - | LabelFamily |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 94 | **Open:** 22
+**Total:** 116 nodes | **Closed:** 95 | **Open:** 21
