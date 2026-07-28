@@ -101,7 +101,7 @@
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
 | ShiftedAffineSliceRecurrence | lemma | proof | closed | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, ExactProfileCardinalityLe, ExactProfileCount, FixedCoordinateSliceDeletion, FullProfileConstruction, FullProfileFamily, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, ProfileBaseCount, ProfileBoxSum, ProfileDecrement, ProfileExtremal, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | ShiftedFullProfileRankBound | lemma | proof | closed | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
-| SingletonProfileRankEquality | lemma | proof | open | - | Affine rank equals rank in the nonshifted singleton case | AffineRank, AffineRankSandwich, IsProfile, LabelFamily, LinearRank |
+| SingletonProfileRankEquality | lemma | proof | closed | - | Affine rank equals rank in the nonshifted singleton case | AffineRank, AffineRankSandwich, IsProfile, LabelFamily, LinearRank |
 | SingletonWeightOneAffineGeometry | lemma | proof | closed | - | Singleton-label weight-one affine geometry | AffineRank, IsProfile, LabelFamily, SupportRows |
 | SparseTorusFunctional | lemma | proof | closed | - | A functional nonvanishing on the torus is one-sparse | Preamble |
 | SupportRestriction | definition | definition | closed | - | - | SupportRows, VectorFamily |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 91 | **Open:** 25
+**Total:** 116 nodes | **Closed:** 92 | **Open:** 24

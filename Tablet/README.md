@@ -102,7 +102,7 @@
 | RowHyperplaneEncoding | definition | - | closed |
 | ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | closed |
 | ShiftedFullProfileRankBound | proof | Shifted full profiles lie in the sum-zero hyperplane | closed |
-| SingletonProfileRankEquality | proof | Affine rank equals rank in the nonshifted singleton case | open |
+| SingletonProfileRankEquality | proof | Affine rank equals rank in the nonshifted singleton case | closed |
 | SingletonWeightOneAffineGeometry | proof | Singleton-label weight-one affine geometry | closed |
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | closed |
 | SupportRestriction | definition | - | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 91/116 closed
+**Summary:** 92/116 closed
