@@ -100,7 +100,7 @@ theorem ActiveProfileExactEquiv {F : Type} [Zero F] {s n : Nat}
             have h_empty : L.labels (ActiveProfileReindex k i).1 ∩ L.labels i' = ∅ :=
               Finset.disjoint_iff_inter_eq_empty.mp hpd
             rw [h_empty] at hmem_inter
-            simpa using hmem_inter
+            simp at hmem_inter
       · have hkpos : 0 < k i' := Nat.pos_of_ne_zero hkzero
         let idx : ActiveProfileIndex k := ⟨i', hkpos⟩
         have hsurj := (ActiveProfileReindex k).surjective

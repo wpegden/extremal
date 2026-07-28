@@ -36,9 +36,9 @@ theorem AffineProfileWeightOneOneListCase
     · have hnpos : 0 < n := Nat.pos_of_ne_zero hn
       have hnform : n = (n - 1) + 1 := by omega
       simp only [ProfileBaseCount, ProfileMultinomial, hk0, Fin.sum_univ_one,
-        if_pos hnpos, LabelProduct, Fin.prod_univ_one, pow_one,
+        LabelProduct, Fin.prod_univ_one, pow_one,
         Nat.multinomial, univ_option, Finset.sum_insertNone,
-        Finset.prod_insertNone, Finset.sum_map, Finset.prod_map,
+        Finset.prod_insertNone,
         Nat.factorial_one, mul_one]
       rw [hnform, Nat.factorial_succ,
         Nat.mul_div_left _ (Nat.factorial_pos _)]
