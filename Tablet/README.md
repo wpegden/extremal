@@ -52,7 +52,7 @@
 | ExactWeightCount | proof | Exact weight count | closed |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
 | FamilyRow | definition | - | closed |
-| FiniteProfileThreshold | proof | A common threshold for finitely many nonzero profiles | open |
+| FiniteProfileThreshold | proof | A common threshold for finitely many nonzero profiles | closed |
 | FiniteProfileUnionUpperRigidity | proof | Finite-profile upper bounds and equality structure | open |
 | FinsetSummandEquality | proof | Equality in a finite sum of termwise bounds | closed |
 | FixedCoordinateSliceDeletion | proof | Deleting a fixed coordinate | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 95/116 closed
+**Summary:** 96/116 closed

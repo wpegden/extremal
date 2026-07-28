@@ -50,7 +50,7 @@
 | ExactWeightCount | lemma | proof | closed | - | Exact weight count | Preamble |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
-| FiniteProfileThreshold | lemma | proof | open | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
+| FiniteProfileThreshold | lemma | proof | closed | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
 | FiniteProfileUnionUpperRigidity | lemma | proof | open | - | Finite-profile upper bounds and equality structure | ExactProfileCardinalityLe, ExactProfileSaturation, FiniteProfileThreshold, FinsetSummandEquality, IsShiftedProfile, LabelProduct, LinearRank, ProfilePartPartition, SupportRows, ZeroProfileIff |
 | FinsetSummandEquality | lemma | proof | closed | - | Equality in a finite sum of termwise bounds | Preamble |
 | FixedCoordinateSliceDeletion | lemma | proof | closed | - | Deleting a fixed coordinate | AffineRank, CoordinateSlice, DeleteCoordinate |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 95 | **Open:** 21
+**Total:** 116 nodes | **Closed:** 96 | **Open:** 20
