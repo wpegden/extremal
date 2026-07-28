@@ -62,7 +62,7 @@
 | FullProfileUnionFamily | definition | definition | closed | - | - | FullProfileFamily |
 | FullProfileUnionRankBounds | lemma | proof | closed | - | Common-support rank bounds for finite profile unions | FullProfileFamily, FullProfileUnionFamily, IsShiftedProfile, LinearRank, ShiftedFullProfileRankBound, ZeroProfileIff |
 | HyperplaneAltTerm | definition | definition | closed | - | - | Preamble |
-| HyperplaneAlternatingShape | lemma | proof | open | - | Shape of the hyperplane alternating sequence | HyperplaneAltTerm |
+| HyperplaneAlternatingShape | lemma | proof | closed | - | Shape of the hyperplane alternating sequence | HyperplaneAltTerm |
 | HyperplaneAlternatingTermBound | lemma | proof | open | - | Uniform bound for the alternating summands | HyperplaneAltTerm |
 | HyperplaneCoWeightLowerBound | lemma | proof | open | - | The \(l.\mathrm{spacecount}\) lower bound | CoWeightLayerSize, ExactHyperplaneCoWeightCount, HyperplaneAlternatingShape, HyperplaneAlternatingTermBound, UnimodalAlternatingSumBound |
 | HyperplaneCorrection | definition | definition | closed | - | - | Preamble |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 104 | **Open:** 12
+**Total:** 116 nodes | **Closed:** 105 | **Open:** 11
