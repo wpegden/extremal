@@ -10,7 +10,7 @@
 | ActiveProfileProperties | lemma | proof | closed | - | Basic properties of active restriction | ActiveLabelCard, ActiveProfile |
 | ActiveProfileReindex | definition | definition | closed | - | - | ActiveProfileIndex |
 | ActiveProfileShiftedEquiv | lemma | proof | open | - | Shiftedness under permitted inactive-list deletion | ActiveLabelFamily, ActiveProfile, ActiveProfileProperties, IsShiftedProfile |
-| AffineProfileDefectMonotone | lemma | proof | open | - | Nonnegative and monotone affine defect | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, AttainableCardinalities, CIdealBound, ExactProfileCardinalityLe, FullProfileConstruction, FullProfileFamily, IsProfileUnion, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence |
+| AffineProfileDefectMonotone | lemma | proof | closed | - | Nonnegative and monotone affine defect | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, AttainableCardinalities, CIdealBound, ExactProfileCardinalityLe, FullProfileConstruction, FullProfileFamily, IsProfileUnion, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ShiftedAffineSliceRecurrence |
 | AffineProfileExtremal | definition | definition | closed | - | - | AffineRank, AttainableCardinalities, IsProfileUnion |
 | AffineProfileShift | definition | definition | closed | - | - | LabelFamily |
 | AffineProfileStrictEquality | lemma | proof | open | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, ShiftedAffineSliceRecurrence, SupportRows |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 80 | **Open:** 31
+**Total:** 111 nodes | **Closed:** 81 | **Open:** 30
