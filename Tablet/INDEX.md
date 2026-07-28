@@ -113,11 +113,11 @@
 | TMainNonzero | theorem | proof | closed | - | The eventual nonzero-profile theorem | ActiveLabelCard, ActiveLabelFamily, ActiveProfile, ActiveProfileExactEquiv, ActiveProfileProperties, ActiveProfileShiftedEquiv, ExactProfileCount, ProfileExtremal, SupportRows, TMain |
 | TMainSpecial | theorem | proof | closed | - | The eventual exact-weight theorem | PositiveWeightSpecialization, WeightExtremal, WeightIdealEquality |
 | TruncatedProfiles | definition | definition | closed | - | - | Preamble |
-| UnimodalAlternatingSumBound | lemma | proof | open | - | Alternating sum of a unimodal sequence | Preamble |
+| UnimodalAlternatingSumBound | lemma | proof | closed | - | Alternating sum of a unimodal sequence | Preamble |
 | VectorFamily | definition | definition | closed | - | - | Preamble |
 | WeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, LinearRank |
 | WeightIdealEquality | lemma | proof | closed | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, LinearRank, WeightExtremal |
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 103 | **Open:** 13
+**Total:** 116 nodes | **Closed:** 104 | **Open:** 12

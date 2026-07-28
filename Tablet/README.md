@@ -114,11 +114,11 @@
 | TMainNonzero | proof | The eventual nonzero-profile theorem | closed |
 | TMainSpecial | proof | The eventual exact-weight theorem | closed |
 | TruncatedProfiles | definition | - | closed |
-| UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | open |
+| UnimodalAlternatingSumBound | proof | Alternating sum of a unimodal sequence | closed |
 | VectorFamily | definition | - | closed |
 | WeightExtremal | definition | - | closed |
 | WeightIdealEquality | proof | Weight ideal equality | closed |
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 103/116 closed
+**Summary:** 104/116 closed
