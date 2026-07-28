@@ -1,6 +1,6 @@
 import Tablet.CoordinateCountProjection
 import Tablet.CoordinateRestriction
-import Tablet.ExactWeightCount
+import Tablet.ExactCoWeightCount
 import Tablet.LengthMonotonicity
 import Tablet.LinearRank
 import Tablet.WeightExtremal
@@ -17,6 +17,43 @@ theorem WeightIdealEquality (F : Type) [Field F] [Fintype F]
   let bound :=
     ∑ i ∈ Finset.range (k + 1),
       r.choose i * (Fintype.card F - 1) ^ i
+  have exact_weight_count (n i : Nat) :
+      Set.ncard {x : Fin n → F | (Function.support x).ncard = i} =
+        n.choose i * (Fintype.card F - 1) ^ i := by
+    have support_card (x : Fin n → F) :
+        (Function.support x).ncard =
+          (Finset.univ.filter fun j => x j ≠ 0).card := by
+      rw [Set.ncard_eq_toFinset_card _ (Set.toFinite _)]
+      apply congrArg Finset.card
+      ext j
+      simp [Function.mem_support]
+    have weight_coweight (x : Fin n → F) :
+        CoWeight x + (Function.support x).ncard = n := by
+      rw [support_card]
+      unfold CoWeight
+      simpa using
+        (Finset.card_filter_add_card_filter_not
+          (s := Finset.univ) (fun j : Fin n => x j = 0))
+    by_cases hin : i ≤ n
+    · have layer_eq :
+          {x : Fin n → F | (Function.support x).ncard = i} =
+            {x : Fin n → F | CoWeight x = n - i} := by
+        ext x
+        simp only [Set.mem_setOf_eq]
+        have hx := weight_coweight x
+        omega
+      rw [layer_eq, ExactCoWeightCount F n (n - i)]
+      rw [Nat.choose_symm hin, Nat.sub_sub_self hin]
+    · have hni : n < i := Nat.lt_of_not_ge hin
+      have layer_empty :
+          {x : Fin n → F | (Function.support x).ncard = i} = ∅ := by
+        ext x
+        simp only [Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+        intro hx
+        have hsum := weight_coweight x
+        omega
+      rw [layer_empty, Set.ncard_empty, Nat.choose_eq_zero_of_lt hni,
+        zero_mul]
   have count_weight_le (n j : Nat) :
       Set.ncard {x : Fin n → F | (Function.support x).ncard ≤ j} =
         ∑ i ∈ Finset.range (j + 1),
@@ -46,7 +83,7 @@ theorem WeightIdealEquality (F : Type) [Field F] [Fintype F]
       apply Fin.ext
       exact hxi.symm.trans hxj
     rw [h_union, Set.ncard_iUnion_of_finite (fun _ => Set.toFinite _) h_disjoint]
-    simp_rw [ExactWeightCount F n]
+    simp_rw [exact_weight_count n]
     rw [finsum_eq_sum_of_fintype]
     exact Fin.sum_univ_eq_sum_range
       (fun i : Nat => n.choose i * (Fintype.card F - 1) ^ i) (j + 1)

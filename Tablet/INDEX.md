@@ -46,7 +46,6 @@
 | ExactProfileExtremalSandwich | lemma | proof | closed | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCardinalityLe, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileSaturation | lemma | proof | closed | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
 | ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
-| ExactWeightCount | lemma | proof | closed | - | Exact weight count | Preamble |
 | ExistsRowHyperplaneEncoding | lemma | proof | closed | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, LinearRank, RowHyperplaneEncoding |
 | FamilyRow | definition | definition | closed | - | - | VectorFamily |
 | FiniteProfileThreshold | lemma | proof | closed | - | A common threshold for finitely many nonzero profiles | TMainNonzero |
@@ -113,8 +112,8 @@
 | UnimodalAlternatingSumBound | lemma | proof | closed | - | Alternating sum of a unimodal sequence | Preamble |
 | VectorFamily | definition | definition | closed | - | - | Preamble |
 | WeightExtremal | definition | definition | closed | - | - | AttainableCardinalities, LinearRank |
-| WeightIdealEquality | lemma | proof | closed | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactWeightCount, LengthMonotonicity, LinearRank, WeightExtremal |
+| WeightIdealEquality | lemma | proof | closed | - | Weight ideal equality | CoordinateCountProjection, CoordinateRestriction, ExactCoWeightCount, LengthMonotonicity, LinearRank, WeightExtremal |
 | WeightedZeroSetLYM | lemma | proof | closed | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 113 nodes | **Closed:** 113 | **Open:** 0
+**Total:** 112 nodes | **Closed:** 112 | **Open:** 0

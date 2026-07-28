@@ -18,18 +18,27 @@ the number of length-\(t\) vectors of weight at most \(k\).
 
 Iterating the weight clause of \(\noderef{LengthMonotonicity}\) compares
 this count to the length-\(r\) count.  Partition that set into its exact
-weight-\(i\) layers for \(0\leq i\leq k\).  These layers are disjoint,
-and \(\noderef{ExactWeightCount}\) gives size
-\(\binom ri(q-1)^i\) for layer \(i\).  Hence every attainable
+weight-\(i\) layers for \(0\leq i\leq k\).  These layers are disjoint.
+For \(i\leq r\), the number of zero coordinates and the number of
+nonzero coordinates sum to \(r\), so the weight-\(i\) layer is the
+co-weight-\((r-i)\) layer.  By \(\noderef{ExactCoWeightCount}\), its size
+is
+\[
+ \binom r{r-i}(q-1)^{r-(r-i)}
+ =\binom ri(q-1)^i.
+\]
+For \(i>r\), no vector has \(i\) nonzero coordinates and
+\(\binom ri=0\), so the same formula holds.  Hence every attainable
 cardinality is at most the displayed sum.
 
 For equality, take all length-\(r\) vectors of weight at most \(k\) as
 the columns.  By the definition \(\noderef{LinearRank}\), their rank is
 the dimension of their span, hence is at most the dimension \(r\) of the
-ambient space, and the exact-layer count gives precisely the displayed
-number of columns.  The attainable-cardinality set is nonempty, since it
-contains the empty family, and the preceding argument bounds it.  Since
-the natural supremum of a nonempty bounded set of naturals is its largest
-element, the definition \(\noderef{WeightExtremal}\) identifies this
-supremum with the attained sum.
+ambient space, and the complementary co-weight layer count above gives
+precisely the displayed number of columns.  The attainable-cardinality
+set is nonempty, since it contains the empty family, and the preceding
+argument bounds it.  Since the natural supremum of a nonempty bounded set
+of naturals is its largest element, the definition
+\(\noderef{WeightExtremal}\) identifies this supremum with the attained
+sum.
 \end{proof}

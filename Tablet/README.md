@@ -48,7 +48,6 @@
 | ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | closed |
 | ExactProfileSaturation | proof | Saturation on the support | closed |
 | ExactProfileUnique | proof | Uniqueness of exact profiles | closed |
-| ExactWeightCount | proof | Exact weight count | closed |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | closed |
 | FamilyRow | definition | - | closed |
 | FiniteProfileThreshold | proof | A common threshold for finitely many nonzero profiles | closed |
@@ -118,4 +117,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 113/113 closed
+**Summary:** 112/112 closed
