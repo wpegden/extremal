@@ -83,7 +83,7 @@
 | NonzeroProfileWeightEquivalence | proof | Exact profile equals exact weight | closed |
 | OneListWeightOneAffineGeometry | proof | One-list weight-one affine geometry | closed |
 | OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | closed |
-| OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | open |
+| OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | closed |
 | OrdinarySingletonNonshiftedCase | proof | The nonshifted singleton-label case | open |
 | PositiveWeightSpecialization | proof | Positive exact weights | open |
 | ProfileBaseCount | definition | - | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 90/116 closed
+**Summary:** 91/116 closed
