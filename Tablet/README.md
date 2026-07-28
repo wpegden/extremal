@@ -43,7 +43,7 @@
 | DualKernelIndependence | proof | Common kernel and dual independence | closed |
 | EventuallyZeroOfStrictDescent | proof | Stabilization of a strict natural descent | closed |
 | ExactCoWeightCount | proof | Exact co-weight count | closed |
-| ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | open |
+| ExactHyperplaneCoWeightCount | proof | Exact co-weight layer count in a hyperplane | closed |
 | ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | closed |
 | ExactProfileCount | proof | Exact profile count | closed |
 | ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 102/116 closed
+**Summary:** 103/116 closed
