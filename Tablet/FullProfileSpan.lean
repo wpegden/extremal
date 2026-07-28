@@ -206,9 +206,9 @@ theorem FullProfileSpan
       simp [x', hxp, hxq, hpq]
     · by_cases hjq : j = q
       · subst j
-        simp [x', hxp, hxq, hpq, hpq.symm]
+        simp [x', hxp, hxq, hpq.symm]
       · simp [x', Equiv.swap_apply_of_ne_of_ne hjp hjq,
-          Pi.single_apply, hjp, hjq]
+          hjp, hjq]
   let W : Submodule F (Fin n → F) :=
     Submodule.span F (C : Set (Fin n → F))
   have hdiff (p q : Fin n) (hpq : p ≠ q) :
@@ -253,7 +253,7 @@ theorem FullProfileSpan
             apply Finset.sum_congr rfl
             intro p hp
             have hpne : p ≠ q₀ := Finset.ne_of_mem_erase hp
-            simp [Pi.single_apply, hpne]
+            simp [hpne]
           _ = ((∑ p ∈ Finset.univ.erase q₀,
               y p •
                 ((Pi.single p (1 : F) - Pi.single q₀ (1 : F)) :
@@ -272,8 +272,8 @@ theorem FullProfileSpan
             intro p hp
             by_cases hpj : j = p
             · subst p
-              simp [Pi.single_apply, hj]
-            · simp [Pi.single_apply, hpj, hj]
+              simp [hj]
+            · simp [hpj, hj]
           _ = ((∑ p ∈ Finset.univ.erase q₀,
               y p •
                 ((Pi.single p (1 : F) - Pi.single q₀ (1 : F)) :
@@ -392,7 +392,7 @@ theorem FullProfileSpan
       ring
     have hbase : y - c • v ∈ W := hHleW hker
     have hscaled : c • v ∈ W := W.smul_mem c hvW
-    convert W.add_mem hbase hscaled using 1 <;> module
+    convert W.add_mem hbase hscaled using 1; module
   refine ⟨?_, ?_⟩
   · change CoordinateSumZero F n ≤ W
     exact hHleW
@@ -518,7 +518,7 @@ theorem FullProfileSpan
           by_cases hj : j = p
           · subst j
             simp [xB, hxp0]
-          · simp [xB, Pi.single_apply, hj]
+          · simp [xB, hj]
         have hxW : x ∈ W := Submodule.subset_span hx
         have hxBW : xB ∈ W := Submodule.subset_span hxB
         have hscaled :

@@ -47,7 +47,7 @@ classical
           rcases u with ⟨tu, yu⟩
           rcases v with ⟨tv, yv⟩
           apply Prod.ext
-          · simp [Pi.add_apply, mul_add]
+          · simp
           · ext i
             by_cases hi : i = p
             · subst hi; simp [Fin.insertNth_apply_same, Pi.add_apply, mul_add]
@@ -57,10 +57,10 @@ classical
           intro c u
           rcases u with ⟨tc, yc⟩
           apply Prod.ext
-          · simp [smul_eq_mul, mul_comm, mul_left_comm, mul_assoc]
+          · simp [smul_eq_mul]
           · ext i
             by_cases hi : i = p
-            · subst hi; simp [Fin.insertNth_apply_same, Pi.smul_apply, smul_eq_mul, mul_comm, mul_left_comm, mul_assoc]
+            · subst hi; simp [Fin.insertNth_apply_same, Pi.smul_apply, smul_eq_mul, mul_left_comm]
             · have ⟨j, hj⟩ := Fin.exists_succAbove_eq hi
               subst hj; simp [Fin.insertNth_apply_succAbove, Pi.smul_apply, smul_eq_mul] }
     let ψ : (F × (Fin (n + 1) → F)) →ₗ[F] (F × (Fin n → F)) :=
@@ -70,7 +70,7 @@ classical
           rcases u with ⟨tu, xu⟩
           rcases v with ⟨tv, xv⟩
           apply Prod.ext
-          · simp [Pi.add_apply]
+          · simp
           · ext i; simp [Fin.removeNth_apply]
         map_smul' := by
           intro c u
@@ -109,7 +109,7 @@ classical
         exact Submodule.subset_span hz_mem
       · have h0 : φ 0 = 0 := by
           ext <;> simp [φ]
-        simpa [h0] using Submodule.zero_mem S2
+        simp
       · intro x y _ _ hx hy
         have h_add : φ (x + y) = φ x + φ y := by simp
         rw [h_add]
@@ -132,7 +132,7 @@ classical
         exact Submodule.subset_span hz_mem
       · have h0 : ψ 0 = 0 := by
           ext <;> simp [ψ, Fin.removeNth_apply]
-        simpa [h0] using Submodule.zero_mem S1
+        simp
       · intro x y _ _ hx hy
         have h_add : ψ (x + y) = ψ x + ψ y := by simp
         rw [h_add]
@@ -162,8 +162,8 @@ classical
           _ = ψ ((1 : F), x) := by rw [hφψ_on_gen x hxp]
           _ = ((1 : F), p.removeNth x) := by simp [ψ]
       · have h0 : ψ (φ 0) = 0 := by
-          ext <;> simp [φ, ψ, Fin.insertNth_apply_same, Fin.insertNth_apply_succAbove, Fin.removeNth_apply]
-        simpa [h0] using Submodule.zero_mem S1
+          ext <;> simp [φ, ψ, Fin.removeNth_apply]
+        simp
       · intro x y _ _ hx hy
         calc
           ψ (φ (x + y)) = ψ (φ x + φ y) := by simp
@@ -183,8 +183,8 @@ classical
         have hzp : z p = a := (Finset.mem_filter.mp hz).2
         exact hφψ_on_gen z hzp
       · have h0 : φ (ψ 0) = 0 := by
-          ext <;> simp [φ, ψ, Fin.insertNth_apply_same, Fin.insertNth_apply_succAbove, Fin.removeNth_apply]
-        simpa [h0] using Submodule.zero_mem S2
+          ext <;> simp [φ, ψ]
+        simp
       · intro x y _ _ hx hy
         calc
           φ (ψ (x + y)) = φ (ψ x + ψ y) := by simp
