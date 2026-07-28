@@ -80,7 +80,7 @@
 | NonzeroLabelSpecializationIdentities | lemma | proof | closed | - | One-list cardinality and counting identities | LabelProduct, NonzeroLabelFamily, ProfileMultinomial |
 | NonzeroProfileWeightEquivalence | lemma | proof | closed | - | Exact profile equals exact weight | IsProfile, NonzeroLabelFamily |
 | OneListWeightOneAffineGeometry | lemma | proof | closed | - | One-list weight-one affine geometry | AffineRank, IsProfile, LabelFamily, SupportRows |
-| OrdinaryOneListNonsingletonCase | lemma | proof | open | - | The nonsingleton one-list case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, ProfileMultinomial, SupportRows, TEven |
+| OrdinaryOneListNonsingletonCase | lemma | proof | closed | - | The nonsingleton one-list case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, ProfileMultinomial, SupportRows, TEven |
 | OrdinaryShiftedSingletonCase | lemma | proof | open | - | The shifted singleton-label case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsProfileUnion, IsShiftedProfile, LabelProduct, ProfileExtremal, ShiftedFullProfileRankBound, SupportRows, TEven |
 | OrdinarySingletonNonshiftedCase | lemma | proof | open | - | The nonshifted singleton-label case | AffineProfileExtremal, AttainableCardinalities, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, SingletonProfileRankEquality, SupportRows, TEven |
 | PositiveWeightSpecialization | lemma | proof | open | - | Positive exact weights | AttainableCardinalities, IsProfileUnion, NonzeroLabelFamily, NonzeroLabelShiftedIff, NonzeroLabelSpecializationIdentities, NonzeroProfileWeightEquivalence, ProfileExtremal, TMain, WeightExtremal |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 89 | **Open:** 27
+**Total:** 116 nodes | **Closed:** 90 | **Open:** 26

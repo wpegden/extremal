@@ -32,4 +32,56 @@ theorem OrdinaryOneListNonsingletonCase {s : Nat}
                   ProfileExtremal L r {h | h = k} →
               (SupportRows C).card = r := by
 -- BODY
-  sorry
+  classical
+  obtain ⟨Q, hQ, hQspec⟩ := TEven k labelCard hs hlabelCard
+  refine ⟨Q, hQ, ?_⟩
+  intro F inst L hcards hsone hnonsingle r hr
+  have hrSucc : Q ≤ r + 1 := hr.trans (Nat.le_add_right r 1)
+  have heven :=
+    hQspec F L hcards (Or.inl hsone) (r + 1) hrSucc
+  have hone := heven.2.1 ⟨hsone, hnonsingle⟩
+  have haffine :
+      AffineProfileExtremal L (r + 1) {h | h = k} =
+        ProfileMultinomial r k * LabelProduct L k := by
+    simpa using hone.1
+  have hfullProfile :
+      ∀ x ∈ (FullProfileFamily L r k).columns, IsProfile L k x := by
+    intro x hx
+    change x ∈
+      (Fintype.piFinset fun _ : Fin r =>
+        insert 0 (Finset.univ.biUnion fun i => L.labels i)).filter
+          (fun x => IsProfile L k x) at hx
+    exact (Finset.mem_filter.mp hx).2
+  have hlower :
+      ProfileMultinomial r k * LabelProduct L k ≤
+        ProfileExtremal L r {h | h = k} := by
+    rw [← (FullProfileConstruction L r k).1]
+    exact
+      ExactProfileCardinalityLe L r k (FullProfileFamily L r k)
+        (FullProfileLinearRankBound L r k) hfullProfile
+  have hupper :
+      ProfileExtremal L r {h | h = k} ≤
+        ProfileMultinomial r k * LabelProduct L k :=
+    (ExactProfileExtremalSandwich L r k).2.trans_eq haffine
+  have hordinary :
+      ProfileExtremal L r {h | h = k} =
+        ProfileMultinomial r k * LabelProduct L k :=
+    Nat.le_antisymm hupper hlower
+  refine ⟨hordinary, ?_⟩
+  intro C hCrank hCprofile hCcard
+  have hAffineRank : AffineRank C ≤ r + 1 :=
+    (AffineRankSandwich C).2.trans (Nat.add_le_add_right hCrank 1)
+  have hCaffine :
+      C.columns.card =
+        AffineProfileExtremal L (r + 1) {h | h = k} := by
+    calc
+      C.columns.card = ProfileExtremal L r {h | h = k} := hCcard
+      _ = ProfileMultinomial r k * LabelProduct L k := hordinary
+      _ = AffineProfileExtremal L (r + 1) {h | h = k} := haffine.symm
+  have hweight : 0 < ∑ i, k i := by
+    let i : Fin s := ⟨0, hs⟩
+    have hi :
+        k i ≤ ∑ j, k j :=
+      Finset.single_le_sum (fun _ _ => Nat.zero_le _) (Finset.mem_univ i)
+    exact (hk i).trans_le hi
+  simpa using hone.2 C hAffineRank hCprofile hCaffine hweight
