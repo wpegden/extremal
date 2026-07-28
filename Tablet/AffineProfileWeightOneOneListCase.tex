@@ -1,0 +1,34 @@
+\begin{lemma}[The nonsingleton one-list weight-one case]
+Let \(s=1\), \(k_1=1\), and \(|L_1|>1\).  For every \(r\geq3\),
+\[
+ \operatorname{aex}_{F,\mathcal L}(r,\{\mathbf k\})
+   =(r-1)|L_1|
+   =\operatorname{ProfileMultinomial}(r-1,\mathbf k)
+      \operatorname{LabelProduct}(\mathcal L,\mathbf k).
+\]
+Every extremal exact-profile family has exactly \(r-1\) support rows.
+\end{lemma}
+\begin{proof}
+Put \(d=|\operatorname{supp}(\mathcal C)|\) and
+\(\lambda=|L_1|\).  By \noderef{OneListWeightOneAffineGeometry},
+\(d\leq|\mathcal C|\leq\lambda d\).  If \(|\mathcal C|=d\), that node
+gives affine rank \(d=|\mathcal C|\), so the budget gives
+\(|\mathcal C|\leq r\).  Since \(r\geq3\) and \(\lambda\geq2\),
+\(r<\lambda(r-1)\).
+
+Otherwise \(d<|\mathcal C|\), and the same geometry node gives affine rank
+at least \(d+1\).  The budget therefore yields \(d\leq r-1\), whence
+\[
+ |\mathcal C|\leq\lambda d\leq\lambda(r-1).
+\]
+The full exact-profile family on \(r-1\) rows from
+\noderef{FullProfileConstruction} has affine rank at most \(r\).  Directly
+expanding \noderef{ProfileMultinomial} and \noderef{LabelProduct} when
+\(s=1\) and \(k_1=1\) shows that its cardinality is
+\(\lambda(r-1)\), so the upper bound is attained.
+
+If equality holds, the first case is impossible by its strict bound.
+The second case then has
+\(\lambda(r-1)=|\mathcal C|\leq\lambda d\) and \(d\leq r-1\).
+Since \(\lambda>0\), cancellation gives \(d=r-1\), proving rigidity.
+\end{proof}

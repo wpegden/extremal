@@ -1,0 +1,20 @@
+\begin{lemma}[The zero-profile affine extremal number]
+Let \(s>0\), let \(\mathcal L\) be a label family over a field, and let
+\(\mathbf k\) be the zero profile.  For every affine-rank budget \(r\geq1\),
+\[
+ \operatorname{aex}_{F,\mathcal L}(r,\{\mathbf k\})=1.
+\]
+\end{lemma}
+\begin{proof}
+Every exact-\(\mathbf k\) vector is the zero vector.  Indeed, the exact-profile
+condition from \noderef{IsProfile} says that no coordinate belongs to any
+label set, while every coordinate is either zero or belongs to one of those
+sets.  Hence any admissible finite family has at most one column.  Equivalently,
+the profile branch of \noderef{CIdealBound}, together with the definitions
+\noderef{ProfileBoxSum}, \noderef{ProfileMultinomial}, and
+\noderef{LabelProduct}, bounds its cardinality by the single zero-profile term,
+which equals \(1\).  The family consisting of the unique zero vector on the
+empty row set has one column.  Its augmented column is \((1,0)\), so its affine
+rank is \(1\) by \noderef{AffineRank}; it is therefore admissible for every
+\(r\geq1\).  The upper and lower bounds agree.
+\end{proof}

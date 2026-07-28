@@ -1,0 +1,25 @@
+\begin{lemma}[Singleton-label weight-one affine geometry]
+Let \(\mathcal L\) have singleton label sets and let
+\(\sum_i k_i=1\).  For every finite exact-\(\mathbf k\) family
+\(\mathcal C\), its affine rank, its number of columns, and its number of
+support rows are equal.
+\end{lemma}
+\begin{proof}
+By \noderef{IsProfile}, every column has exactly one nonzero coordinate.
+Associate to a column its unique support row.  If two columns have the same
+support row, choose the label set containing the nonzero entry of the first
+column.  Its profile count is positive, so the second column also has one
+entry in that label set; its unique support row forces that entry to occur in
+the same row.  Because the label set is a singleton, the two entries, and
+hence the two columns, agree.  Thus columns are in bijection with the support
+rows of \noderef{SupportRows}.
+
+For affine rank, augment each column \(x\) to \((1,x)\).  Given a linear
+relation among these augmented columns, inspect the unique support coordinate
+of any fixed column.  Every other column is zero there, while the fixed
+column is nonzero, so its coefficient vanishes.  All coefficients vanish,
+and the augmented columns are linearly independent.  By
+\noderef{AffineRank}, their span therefore has dimension equal to the number
+of columns.  Combining this with the bijection proves all three quantities
+equal.
+\end{proof}

@@ -1,0 +1,33 @@
+\begin{lemma}[One-list weight-one affine geometry]
+Let \(s=1\), let \(k_1=1\), and let \(\mathcal C\) be a finite
+exact-profile family.  If \(d\) is its number of support rows and
+\(\lambda=|L_1|\), then
+\[
+ d\leq|\mathcal C|\leq\lambda d.
+\]
+If \(|\mathcal C|=d\), then its affine rank is \(d\).  If
+\(d<|\mathcal C|\), then its affine rank is at least \(d+1\).
+\end{lemma}
+\begin{proof}
+By \noderef{IsProfile}, every column has one nonzero coordinate, whose value
+lies in \(L_1\).  Sending a column to its support row is onto the support rows,
+which gives \(d\leq|\mathcal C|\).  Sending it to the pair consisting of its
+support row and its nonzero label is injective, giving
+\(|\mathcal C|\leq\lambda d\).
+
+If equality holds in the first bound, the support-row map is bijective.  The
+augmented columns are then linearly independent: at the support coordinate of
+one column all other columns vanish.  Thus \noderef{AffineRank} gives affine
+rank \(d\).
+
+If \(d<|\mathcal C|\), two distinct columns occur on one support row.  Choose
+one column on every support row and one extra column on that repeated row.
+The resulting \(d+1\) augmented columns are linearly independent.  Indeed,
+coordinates on the other \(d-1\) rows first kill their corresponding
+coefficients.  The leading augmented coordinate says that the two remaining
+coefficients sum to zero, while the repeated-row coordinate says their
+label-weighted sum is zero.  The labels of the two distinct one-sparse columns
+are different, so both remaining coefficients vanish.  These \(d+1\)
+independent augmented columns lie in the span defining
+\noderef{AffineRank}, proving the asserted lower bound.
+\end{proof}

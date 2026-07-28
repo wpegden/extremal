@@ -16,6 +16,9 @@
 | AffineProfileExtremal | definition | - | closed |
 | AffineProfileShift | definition | - | closed |
 | AffineProfileStrictEquality | proof | Strict equality forces the full common support | closed |
+| AffineProfileWeightOneOneListCase | proof | The nonsingleton one-list weight-one case | closed |
+| AffineProfileWeightOneSingletonCase | proof | The singleton-label weight-one case | closed |
+| AffineProfileZeroCase | proof | The zero-profile affine extremal number | closed |
 | AffineRank | definition | - | closed |
 | AffineRankPivot | proof | Affine pivot | closed |
 | AffineRankSandwich | proof | Linear--affine rank sandwich | closed |
@@ -78,6 +81,7 @@
 | NonzeroLabelShiftedIff | proof | Shiftedness for all nonzero field labels | closed |
 | NonzeroLabelSpecializationIdentities | proof | One-list cardinality and counting identities | closed |
 | NonzeroProfileWeightEquivalence | proof | Exact profile equals exact weight | closed |
+| OneListWeightOneAffineGeometry | proof | One-list weight-one affine geometry | closed |
 | OrdinaryOneListNonsingletonCase | proof | The nonsingleton one-list case | open |
 | OrdinaryShiftedSingletonCase | proof | The shifted singleton-label case | open |
 | OrdinarySingletonNonshiftedCase | proof | The nonshifted singleton-label case | open |
@@ -99,12 +103,13 @@
 | ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | closed |
 | ShiftedFullProfileRankBound | proof | Shifted full profiles lie in the sum-zero hyperplane | closed |
 | SingletonProfileRankEquality | proof | Affine rank equals rank in the nonshifted singleton case | open |
+| SingletonWeightOneAffineGeometry | proof | Singleton-label weight-one affine geometry | closed |
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | closed |
 | SupportRestriction | definition | - | closed |
 | SupportRows | definition | - | closed |
 | TCo | proof | The eventual co-weight theorem | closed |
 | TCoNonzero | proof | The positive co-weight theorem | open |
-| TEven | proof | The eventual affine profile theorem | open |
+| TEven | proof | The eventual affine profile theorem | closed |
 | TMain | proof | The eventual ordinary profile theorem | closed |
 | TMainNonzero | proof | The eventual nonzero-profile theorem | closed |
 | TMainSpecial | proof | The eventual exact-weight theorem | closed |
@@ -116,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 82/111 closed
+**Summary:** 88/116 closed

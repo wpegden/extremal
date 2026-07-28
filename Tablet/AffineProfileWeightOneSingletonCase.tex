@@ -1,0 +1,30 @@
+\begin{lemma}[The singleton-label weight-one case]
+Let every label set be a singleton and let \(\sum_i k_i=1\).  For every
+\(r\geq1\),
+\[
+ \operatorname{aex}_{F,\mathcal L}(r,\{\mathbf k\})
+   =\binom r{\mathbf k}.
+\]
+Every extremal exact-profile family has exactly \(r\) support rows.
+\end{lemma}
+\begin{proof}
+For any admissible family, \noderef{SingletonWeightOneAffineGeometry} says
+that affine rank, cardinality, and support-row count coincide.  Thus affine
+rank at most \(r\) forces cardinality at most \(r\).
+
+Take the full exact-profile family on \(r\) rows from
+\noderef{FullProfileConstruction}.  Since the total profile weight is one,
+every row occurs as the unique support row of a column, so that node gives
+all \(r\) support rows.  The geometry lemma then gives cardinality and affine
+rank both equal to \(r\), proving attainability.  Hence the affine extremal
+number is \(r\), and equality forces every extremal family to have \(r\)
+support rows.
+
+Finally, \noderef{FullProfileConstruction} counts the full family as
+\(\operatorname{ProfileMultinomial}(r,\mathbf k)
+\operatorname{LabelProduct}(\mathcal L,\mathbf k)\).
+The label product is \(1\) because all label sets are singletons, so comparison
+with the cardinality \(r\), using \noderef{ProfileMultinomial} and
+\noderef{LabelProduct}, gives
+\(\operatorname{ProfileMultinomial}(r,\mathbf k)=r\).
+\end{proof}

@@ -14,6 +14,9 @@
 | AffineProfileExtremal | definition | definition | closed | - | - | AffineRank, AttainableCardinalities, IsProfileUnion |
 | AffineProfileShift | definition | definition | closed | - | - | LabelFamily |
 | AffineProfileStrictEquality | lemma | proof | closed | - | Strict equality forces the full common support | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineRankPivot, CoordinateSlice, DeleteCoordinate, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, LabelFamily, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileSliceDecomposition, ProfileSliceRankBound, ShiftedAffineSliceRecurrence, SupportRows |
+| AffineProfileWeightOneOneListCase | lemma | proof | closed | - | The nonsingleton one-list weight-one case | AffineProfileExtremal, AffineRank, AttainableCardinalities, FullProfileConstruction, FullProfileFamily, IsProfile, IsProfileUnion, LabelProduct, OneListWeightOneAffineGeometry, ProfileBaseCount, ProfileMultinomial, SupportRows |
+| AffineProfileWeightOneSingletonCase | lemma | proof | closed | - | The singleton-label weight-one case | AffineProfileExtremal, AffineRank, AttainableCardinalities, FullProfileConstruction, FullProfileFamily, IsProfile, IsProfileUnion, LabelProduct, ProfileMultinomial, SingletonWeightOneAffineGeometry, SupportRows |
+| AffineProfileZeroCase | lemma | proof | closed | - | The zero-profile affine extremal number | AffineProfileExtremal, AffineRank, AffineRankSandwich, AttainableCardinalities, CIdealBound, ExactProfileCardinalityLe, IsProfile, IsProfileUnion, ProfileBoxSum, ProfileExtremal |
 | AffineRank | definition | definition | closed | - | - | VectorFamily |
 | AffineRankPivot | lemma | proof | closed | - | Affine pivot | AffineRank |
 | AffineRankSandwich | lemma | proof | closed | - | Linear--affine rank sandwich | AffineRank, LinearRank |
@@ -76,6 +79,7 @@
 | NonzeroLabelShiftedIff | lemma | proof | closed | - | Shiftedness for all nonzero field labels | IsShiftedProfile, NonzeroLabelFamily, NonzeroLabelSpecializationIdentities |
 | NonzeroLabelSpecializationIdentities | lemma | proof | closed | - | One-list cardinality and counting identities | LabelProduct, NonzeroLabelFamily, ProfileMultinomial |
 | NonzeroProfileWeightEquivalence | lemma | proof | closed | - | Exact profile equals exact weight | IsProfile, NonzeroLabelFamily |
+| OneListWeightOneAffineGeometry | lemma | proof | closed | - | One-list weight-one affine geometry | AffineRank, IsProfile, LabelFamily, SupportRows |
 | OrdinaryOneListNonsingletonCase | lemma | proof | open | - | The nonsingleton one-list case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, FullProfileLinearRankBound, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, ProfileMultinomial, SupportRows, TEven |
 | OrdinaryShiftedSingletonCase | lemma | proof | open | - | The shifted singleton-label case | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, ExactProfileCardinalityLe, ExactProfileExtremalSandwich, FullProfileConstruction, IsProfile, IsProfileUnion, IsShiftedProfile, LabelProduct, ProfileExtremal, ShiftedFullProfileRankBound, SupportRows, TEven |
 | OrdinarySingletonNonshiftedCase | lemma | proof | open | - | The nonshifted singleton-label case | AffineProfileExtremal, AttainableCardinalities, IsProfile, IsProfileUnion, LabelProduct, ProfileExtremal, SingletonProfileRankEquality, SupportRows, TEven |
@@ -98,12 +102,13 @@
 | ShiftedAffineSliceRecurrence | lemma | proof | closed | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, ExactProfileCardinalityLe, ExactProfileCount, FixedCoordinateSliceDeletion, FullProfileConstruction, FullProfileFamily, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, ProfileBaseCount, ProfileBoxSum, ProfileDecrement, ProfileExtremal, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | ShiftedFullProfileRankBound | lemma | proof | closed | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
 | SingletonProfileRankEquality | lemma | proof | open | - | Affine rank equals rank in the nonshifted singleton case | AffineRank, AffineRankSandwich, IsProfile, LabelFamily, LinearRank |
+| SingletonWeightOneAffineGeometry | lemma | proof | closed | - | Singleton-label weight-one affine geometry | AffineRank, IsProfile, LabelFamily, SupportRows |
 | SparseTorusFunctional | lemma | proof | closed | - | A functional nonvanishing on the torus is one-sparse | Preamble |
 | SupportRestriction | definition | definition | closed | - | - | SupportRows, VectorFamily |
 | SupportRows | definition | definition | closed | - | - | VectorFamily |
 | TCo | theorem | proof | closed | - | The eventual co-weight theorem | CKZero, CoWeightLayerSize, TCoNonzero |
 | TCoNonzero | theorem | proof | open | - | The positive co-weight theorem | CoWeight, CoWeightExtremal, CoWeightLayerSize, CoordinateHyperplaneBound, ExactCoWeightCount, ExistsRowHyperplaneEncoding, LinearRank, NoncoordinateHyperplaneDeficit, RankDeficientCoWeightDeficit, VectorFamily |
-| TEven | theorem | proof | open | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineRank, AffineRankPivot, AffineRankSandwich, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, IsProfileUnion, LabelFamily, LabelProduct, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileMultinomial, ShiftedAffineSliceRecurrence, SupportRows |
+| TEven | theorem | proof | closed | - | The eventual affine profile theorem | AffineProfileDefectMonotone, AffineProfileExtremal, AffineProfileShift, AffineProfileStrictEquality, AffineProfileWeightOneOneListCase, AffineProfileWeightOneSingletonCase, AffineProfileZeroCase, AffineRank, AffineRankPivot, AffineRankSandwich, CIdealBound, EventuallyZeroOfStrictDescent, FullProfileConstruction, IsProfile, IsProfileUnion, LabelFamily, LabelProduct, ProfileBaseCount, ProfileCountPascal, ProfileDecrement, ProfileMultinomial, ShiftedAffineSliceRecurrence, SupportRows |
 | TMain | theorem | proof | closed | - | The eventual ordinary profile theorem | IsShiftedProfile, OrdinaryOneListNonsingletonCase, OrdinaryShiftedSingletonCase, OrdinarySingletonNonshiftedCase |
 | TMainNonzero | theorem | proof | closed | - | The eventual nonzero-profile theorem | ActiveLabelCard, ActiveLabelFamily, ActiveProfile, ActiveProfileExactEquiv, ActiveProfileProperties, ActiveProfileShiftedEquiv, ExactProfileCount, ProfileExtremal, SupportRows, TMain |
 | TMainSpecial | theorem | proof | closed | - | The eventual exact-weight theorem | PositiveWeightSpecialization, WeightExtremal, WeightIdealEquality |
@@ -115,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 82 | **Open:** 29
+**Total:** 116 nodes | **Closed:** 88 | **Open:** 28
