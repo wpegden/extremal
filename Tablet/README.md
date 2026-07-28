@@ -59,7 +59,7 @@
 | FullProfileConstruction | proof | Full-profile lower constructions | closed |
 | FullProfileFamily | definition | - | closed |
 | FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
-| FullProfileSpan | proof | Span of a full nonzero profile | open |
+| FullProfileSpan | proof | Span of a full nonzero profile | closed |
 | FullProfileUnionCount | proof | Counting a full finite profile union | closed |
 | FullProfileUnionFamily | definition | - | closed |
 | FullProfileUnionRankBounds | proof | Common-support rank bounds for finite profile unions | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 96/116 closed
+**Summary:** 97/116 closed
