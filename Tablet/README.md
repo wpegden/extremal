@@ -98,7 +98,7 @@
 | ProfileProjection | proof | Profiles under coordinate restriction | closed |
 | ProfileSliceDecomposition | proof | Exact-profile slice decomposition | closed |
 | ProfileSliceRankBound | proof | One-step rank bound for a slice | closed |
-| RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | open |
+| RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | closed |
 | RowHyperplaneEncoding | definition | - | closed |
 | ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | closed |
 | ShiftedFullProfileRankBound | proof | Shifted full profiles lie in the sum-zero hyperplane | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 111/116 closed
+**Summary:** 112/116 closed

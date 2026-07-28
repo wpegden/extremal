@@ -97,7 +97,7 @@
 | ProfileProjection | lemma | proof | closed | - | Profiles under coordinate restriction | IsProfile, LabelFamily |
 | ProfileSliceDecomposition | lemma | proof | closed | - | Exact-profile slice decomposition | CoordinateSlice, DeleteCoordinate, IsProfile, LabelFamily, ProfileDecrement |
 | ProfileSliceRankBound | lemma | proof | closed | - | One-step rank bound for a slice | AffineRank, AffineRankPivot, CoordinateSlice, FixedCoordinateSliceDeletion |
-| RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
+| RankDeficientCoWeightDeficit | lemma | proof | closed | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
 | ShiftedAffineSliceRecurrence | lemma | proof | closed | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, ExactProfileCardinalityLe, ExactProfileCount, FixedCoordinateSliceDeletion, FullProfileConstruction, FullProfileFamily, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, ProfileBaseCount, ProfileBoxSum, ProfileDecrement, ProfileExtremal, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | ShiftedFullProfileRankBound | lemma | proof | closed | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | closed | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 111 | **Open:** 5
+**Total:** 116 nodes | **Closed:** 112 | **Open:** 4
