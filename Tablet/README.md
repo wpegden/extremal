@@ -24,7 +24,7 @@
 | AffineRankSandwich | proof | Linear--affine rank sandwich | closed |
 | AttainableCardinalities | definition | - | closed |
 | CIdealBound | proof | The three ideal bounds | closed |
-| CKZero | proof | The co-weight-zero extremal number and its rigidity | open |
+| CKZero | proof | The co-weight-zero extremal number and its rigidity | closed |
 | CMultipleWeights | proof | Finite sets of profiles | closed |
 | CoWeight | definition | - | closed |
 | CoWeightExtremal | definition | - | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | closed |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 114/116 closed
+**Summary:** 115/116 closed
