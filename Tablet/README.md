@@ -62,7 +62,7 @@
 | FullProfileSpan | proof | Span of a full nonzero profile | open |
 | FullProfileUnionCount | proof | Counting a full finite profile union | open |
 | FullProfileUnionFamily | definition | - | closed |
-| FullProfileUnionRankBounds | proof | Common-support rank bounds for finite profile unions | open |
+| FullProfileUnionRankBounds | proof | Common-support rank bounds for finite profile unions | closed |
 | HyperplaneAltTerm | definition | - | closed |
 | HyperplaneAlternatingShape | proof | Shape of the hyperplane alternating sequence | open |
 | HyperplaneAlternatingTermBound | proof | Uniform bound for the alternating summands | open |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 88/116 closed
+**Summary:** 89/116 closed
