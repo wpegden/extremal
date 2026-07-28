@@ -95,7 +95,7 @@
 | ProfileSliceRankBound | lemma | proof | closed | - | One-step rank bound for a slice | AffineRank, AffineRankPivot, CoordinateSlice, FixedCoordinateSliceDeletion |
 | RankDeficientCoWeightDeficit | lemma | proof | open | - | Rank-deficient families have a strict deficit | AttainableCardinalities, CoWeightExtremal, CoWeightIdealEquality, CoWeightLayerEstimates, CoWeightLayerSize, ExactCoWeightCount, LengthMonotonicity, LinearRank |
 | RowHyperplaneEncoding | definition | definition | closed | - | - | CoWeight, VectorFamily |
-| ShiftedAffineSliceRecurrence | lemma | proof | open | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, FixedCoordinateSliceDeletion, FullProfileConstruction, IsProfile, IsProfileUnion, LabelFamily, ProfileBaseCount, ProfileDecrement, ProfileExtremal, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
+| ShiftedAffineSliceRecurrence | lemma | proof | closed | - | Shifted affine slice recurrence | AffineProfileExtremal, AffineProfileShift, AffineRankSandwich, CIdealBound, ExactProfileCardinalityLe, ExactProfileCount, FixedCoordinateSliceDeletion, FullProfileConstruction, FullProfileFamily, IsProfile, IsProfileUnion, LabelFamily, LengthMonotonicity, ProfileBaseCount, ProfileBoxSum, ProfileDecrement, ProfileExtremal, ProfileSliceDecomposition, ProfileSliceRankBound, SupportRows |
 | ShiftedFullProfileRankBound | lemma | proof | closed | - | Shifted full profiles lie in the sum-zero hyperplane | FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
 | SingletonProfileRankEquality | lemma | proof | open | - | Affine rank equals rank in the nonshifted singleton case | AffineRank, AffineRankSandwich, IsProfile, LabelFamily, LinearRank |
 | SparseTorusFunctional | lemma | proof | closed | - | A functional nonvanishing on the torus is one-sparse | Preamble |
@@ -115,4 +115,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 111 nodes | **Closed:** 79 | **Open:** 32
+**Total:** 111 nodes | **Closed:** 80 | **Open:** 31

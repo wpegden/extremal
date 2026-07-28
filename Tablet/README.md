@@ -96,7 +96,7 @@
 | ProfileSliceRankBound | proof | One-step rank bound for a slice | closed |
 | RankDeficientCoWeightDeficit | proof | Rank-deficient families have a strict deficit | open |
 | RowHyperplaneEncoding | definition | - | closed |
-| ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | open |
+| ShiftedAffineSliceRecurrence | proof | Shifted affine slice recurrence | closed |
 | ShiftedFullProfileRankBound | proof | Shifted full profiles lie in the sum-zero hyperplane | closed |
 | SingletonProfileRankEquality | proof | Affine rank equals rank in the nonshifted singleton case | open |
 | SparseTorusFunctional | proof | A functional nonvanishing on the torus is one-sparse | closed |
@@ -116,4 +116,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 79/111 closed
+**Summary:** 80/111 closed
