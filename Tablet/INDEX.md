@@ -45,7 +45,7 @@
 | ExactProfileCardinalityLe | lemma | proof | closed | - | Exact-profile families are bounded by the extremal number | AttainableCardinalities, CoordinateRestriction, ExactProfileCount, ExactProfileUnique, IsProfileUnion, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
 | ExactProfileCount | lemma | proof | closed | - | Exact profile count | DependentFunctionFiberCount, IsProfile, LabelFamily, LabelProduct, ProfileMultinomial |
 | ExactProfileExtremalSandwich | lemma | proof | closed | - | Exact-profile affine--linear extremal sandwich | AffineProfileExtremal, AffineRankSandwich, AttainableCardinalities, CIdealBound, CoordinateRestriction, ExactProfileCardinalityLe, ExactProfileCount, IsProfile, LabelFamily, LengthMonotonicity, ProfileBoxSum, ProfileExtremal, ProfileProjection |
-| ExactProfileSaturation | lemma | proof | open | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
+| ExactProfileSaturation | lemma | proof | closed | - | Saturation on the support | FullProfileConstruction, FullProfileSpan, IsProfile, LabelProduct, ProfileMultinomial, SupportRestriction, SupportRows |
 | ExactProfileUnique | lemma | proof | closed | - | Uniqueness of exact profiles | IsProfile |
 | ExactWeightCount | lemma | proof | closed | - | Exact weight count | Preamble |
 | ExistsRowHyperplaneEncoding | lemma | proof | open | - | Encoding arbitrary original rows by hyperplanes | CoWeight, CoordinateRestriction, DualKernelIndependence, LinearRank, RowHyperplaneEncoding |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 97 | **Open:** 19
+**Total:** 116 nodes | **Closed:** 98 | **Open:** 18

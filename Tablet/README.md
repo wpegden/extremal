@@ -47,7 +47,7 @@
 | ExactProfileCardinalityLe | proof | Exact-profile families are bounded by the extremal number | closed |
 | ExactProfileCount | proof | Exact profile count | closed |
 | ExactProfileExtremalSandwich | proof | Exact-profile affine--linear extremal sandwich | closed |
-| ExactProfileSaturation | proof | Saturation on the support | open |
+| ExactProfileSaturation | proof | Saturation on the support | closed |
 | ExactProfileUnique | proof | Uniqueness of exact profiles | closed |
 | ExactWeightCount | proof | Exact weight count | closed |
 | ExistsRowHyperplaneEncoding | proof | Encoding arbitrary original rows by hyperplanes | open |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 97/116 closed
+**Summary:** 98/116 closed
