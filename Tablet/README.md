@@ -60,7 +60,7 @@
 | FullProfileFamily | definition | - | closed |
 | FullProfileLinearRankBound | proof | Ambient rank bound for a full profile family | closed |
 | FullProfileSpan | proof | Span of a full nonzero profile | open |
-| FullProfileUnionCount | proof | Counting a full finite profile union | open |
+| FullProfileUnionCount | proof | Counting a full finite profile union | closed |
 | FullProfileUnionFamily | definition | - | closed |
 | FullProfileUnionRankBounds | proof | Common-support rank bounds for finite profile unions | closed |
 | HyperplaneAltTerm | definition | - | closed |
@@ -121,4 +121,4 @@
 | WeightedZeroSetLYM | proof | Weighted zero-set LYM inequality | open |
 | ZeroProfileIff | proof | The zero profile | closed |
 
-**Summary:** 93/116 closed
+**Summary:** 94/116 closed

@@ -58,7 +58,7 @@
 | FullProfileFamily | definition | definition | closed | - | - | IsProfile, VectorFamily |
 | FullProfileLinearRankBound | lemma | proof | closed | - | Ambient rank bound for a full profile family | FullProfileFamily, LinearRank |
 | FullProfileSpan | lemma | proof | open | - | Span of a full nonzero profile | CoordinateSumZero, FullProfileFamily, IsProfile, IsShiftedProfile, LabelFamily, LinearRank |
-| FullProfileUnionCount | lemma | proof | open | - | Counting a full finite profile union | ExactProfileCount, ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, IsProfileUnion |
+| FullProfileUnionCount | lemma | proof | closed | - | Counting a full finite profile union | ExactProfileCount, ExactProfileUnique, FullProfileFamily, FullProfileUnionFamily, IsProfileUnion |
 | FullProfileUnionFamily | definition | definition | closed | - | - | FullProfileFamily |
 | FullProfileUnionRankBounds | lemma | proof | closed | - | Common-support rank bounds for finite profile unions | FullProfileFamily, FullProfileUnionFamily, IsShiftedProfile, LinearRank, ShiftedFullProfileRankBound, ZeroProfileIff |
 | HyperplaneAltTerm | definition | definition | closed | - | - | Preamble |
@@ -120,4 +120,4 @@
 | WeightedZeroSetLYM | lemma | proof | open | - | Weighted zero-set LYM inequality | Preamble |
 | ZeroProfileIff | lemma | proof | closed | - | The zero profile | IsProfile, LabelFamily |
 
-**Total:** 116 nodes | **Closed:** 93 | **Open:** 23
+**Total:** 116 nodes | **Closed:** 94 | **Open:** 22
