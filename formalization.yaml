@@ -1,0 +1,287 @@
+# formalization.yaml (v0.3): repo-root metadata for formalization projects.
+# https://github.com/mathlib-initiative/formalization.yaml
+
+version: "v0.3"
+
+project:
+  name: "Extremal collections of k-uniform vectors (Trellis formalization)"
+  authors:
+    - "Trellis (autonomous formalization system)"
+    - "Wesley Pegden (operator)"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Extremal Collections of k-Uniform Vectors"
+    authors:
+      - "Joseph Briggs"
+      - "Wesley Pegden"
+    id: "arXiv:1801.09609"
+    type: "preprint"
+    license: "arXiv.org perpetual non-exclusive license (http://arxiv.org/licenses/nonexclusive-distrib/1.0/)"
+    author_contacted: "no"
+    prior_work: ""
+
+# Build environment. Authoritative copies live in lean-toolchain and
+# lake-manifest.json; mirrored here for convenience.
+environment:
+  lean_toolchain: "leanprover/lean4:v4.30.0-rc1"
+  mathlib_rev: "a090f46da78e9af11fee348cd7ee47bf8dd219d2"
+
+status:
+  scope: >-
+    Lean statements and complete, sorry-free proofs of the paper's eight
+    targets -- theorems t.main, t.mainspecial, t.co, t.cononzero, t.even and
+    corollaries c.idealbd, c.kzero, c.multweights -- together with the
+    supporting definitions (label families, exact and shifted profiles, linear
+    and augmented affine rank, co-weight, and the corresponding extremal
+    numbers). One node per declaration; statements were fixed and human-approved
+    before proof work began. The reference paper in paper/ is a corrected copy
+    of arXiv:1801.09609 (minor finiteness/nonemptiness corrections to some
+    statements); the formalized statements follow the corrected version.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  # Standard Lean/Mathlib axioms only. The project's axiom gate
+  # (APPROVED_AXIOMS.json) records no additional project-specific axioms.
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "TMain"
+      file: "Tablet/TMain.lean"
+      module: "Tablet.TMain"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "t.main"
+      literature_dependencies: []
+    - declaration: "TMainSpecial"
+      file: "Tablet/TMainSpecial.lean"
+      module: "Tablet.TMainSpecial"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "t.mainspecial"
+      literature_dependencies: []
+    - declaration: "TCo"
+      file: "Tablet/TCo.lean"
+      module: "Tablet.TCo"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "t.co"
+      literature_dependencies: []
+    - declaration: "TCoNonzero"
+      file: "Tablet/TCoNonzero.lean"
+      module: "Tablet.TCoNonzero"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "t.cononzero"
+      literature_dependencies: []
+    - declaration: "TEven"
+      file: "Tablet/TEven.lean"
+      module: "Tablet.TEven"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "t.even"
+      literature_dependencies: []
+    - declaration: "CIdealBound"
+      file: "Tablet/CIdealBound.lean"
+      module: "Tablet.CIdealBound"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "c.idealbd"
+      literature_dependencies: []
+    - declaration: "CKZero"
+      file: "Tablet/CKZero.lean"
+      module: "Tablet.CKZero"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "c.kzero"
+      literature_dependencies: []
+    - declaration: "CMultipleWeights"
+      file: "Tablet/CMultipleWeights.lean"
+      module: "Tablet.CMultipleWeights"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      paper_label: "c.multweights"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["gpt-5.6"]
+      framework: "Trellis"
+      tool_setup: >-
+        Autonomous Trellis supervisor. A single model (gpt-5.6, config model id
+        "gpt-5.6-sol", via the Codex CLI, reasoning effort "xhigh") drove every
+        role: worker, reviewer, and the four independent verifier lanes
+        (correspondence, soundness, paper-faithfulness, substantiveness).
+        Workers run in a bwrap sandbox against a pinned Mathlib; only the
+        Mathlib import prefix is allowed. Theorem statements were gated for
+        human approval after the theorem-stating phase, then proofs were
+        formalized autonomously.
+      cost:
+        wall_time: >-
+          Single run elapsed 2026-07-26..28 (~2 days elapsed), reaching phase
+          Complete at cycle 176. Exact active hours were not separately
+          recorded; the elapsed window includes the operator-gated pause for
+          theorem-statement approval after theorem-stating.
+        spend_usd: "subscription-based usage (ChatGPT/Codex), not metered per-token"
+        hardware: "API/subscription-based; no local GPU"
+      prompting_notes: >-
+        Role prompts are Trellis's canonical fragments; no paper-specific or
+        proof-specific hints were supplied by hand.
+  spend_usd: "subscription-based usage (ChatGPT/Codex)"
+  notes: >-
+    A single end-to-end Trellis run. The only human gate was
+    review-and-approval of the stated theorem statements before proof work; no
+    mathematical content, proof steps, or formalization hints were supplied by
+    hand at any phase of the run.
+
+fidelity:
+  divergences: >-
+    None claimed. The run authorized no deviations (DEVIATIONS.md is the policy
+    definition, with no specific authorized departures); proofs follow the
+    paper's path and are fully discharged within Mathlib.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Trellis correspondence verifier (gpt-5.6, xhigh)"
+    - "Trellis soundness verifier (gpt-5.6, xhigh)"
+    - "Trellis paper-faithfulness verifier (gpt-5.6, xhigh)"
+    - "Trellis substantiveness verifier (gpt-5.6, xhigh)"
+  notes: >-
+    Every node passed Trellis's four verifier lanes before acceptance:
+    correspondence (Lean statement matches the node's NL statement), soundness
+    (NL proof is line-by-line checkable from children), paper-faithfulness
+    (covering nodes express the paper target), and substantiveness (each node
+    states something the paper uses, non-trivially). Lean closure (sorry-free,
+    builds against pinned Mathlib) is enforced mechanically. Not independently
+    peer-reviewed by a human mathematician.
+
+alignment:
+  namespace: ""
+  statements:
+    - source: "Theorem t.main"
+      lean: "TMain"
+      module: "Tablet.TMain"
+      status: "proved"
+      note: >-
+        ex_{F,L}(r,k) (and its multi-list singleton form) equals the shifted
+        binomial/multinomial binom(r+1,k) or the ordinary L^k binom(r,k) once
+        r is large, with the corresponding r+1 / r nonzero-row structure.
+    - source: "Theorem t.mainspecial"
+      lean: "TMainSpecial"
+      module: "Tablet.TMainSpecial"
+      status: "proved"
+      note: >-
+        ex_q(r,k) = binom(r+1,k) if q=2 and k even, else binom(r,k)(q-1)^k,
+        for r large.
+    - source: "Theorem t.co"
+      lean: "TCo"
+      module: "Tablet.TCo"
+      status: "proved"
+      note: "coex_q(r,k) = binom(r,k)(q-1)^{r-k} for r large, when F_q != F_2."
+    - source: "Theorem t.cononzero"
+      lean: "TCoNonzero"
+      module: "Tablet.TCoNonzero"
+      status: "proved"
+      note: >-
+        coex_q(r,k) = binom(r,k)(q-1)^{r-k} for k>=1 and r >= max(3q^2 k,
+        q^{1/2} k^{3/2}), with the extremal matrix having exactly r rows and all
+        co-weight-k vectors.
+    - source: "Theorem t.even"
+      lean: "TEven"
+      module: "Tablet.TEven"
+      status: "proved"
+      note: >-
+        Affine extremal number aex_{F,L}(r,k) = binom(r-1,k_1)|L_1|^{k_1}
+        (one-list, |L_1|>1) or binom(r,k) (all singleton lists), for r large.
+    - source: "Corollary c.idealbd"
+      lean: "CIdealBound"
+      module: "Tablet.CIdealBound"
+      status: "proved"
+      note: >-
+        Down-set/ideal upper bounds on coex_q(r,k), ex_{F,L}(r,k), and
+        ex_q(r,k).
+    - source: "Corollary c.kzero"
+      lean: "CKZero"
+      module: "Tablet.CKZero"
+      status: "proved"
+      note: >-
+        coex_q(r,0) = (q-1)^r, with the scalar-multiple row structure of an
+        extremal no-zero-entry matrix.
+    - source: "Corollary c.multweights"
+      lean: "CMultipleWeights"
+      module: "Tablet.CMultipleWeights"
+      status: "proved"
+      note: >-
+        Multi-weight extremal number ex_{F,L}(r,S) over a finite profile set S
+        in the shifted / non-shifted regimes, with nonzero-row structure.
+    - source: "Definition: finite vector family"
+      lean: "VectorFamily"
+      module: "Tablet.VectorFamily"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: label family L = (L_i)"
+      lean: "LabelFamily"
+      module: "Tablet.LabelFamily"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: exact profile (L,k)"
+      lean: "IsProfile"
+      module: "Tablet.IsProfile"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: (L,S)-vector"
+      lean: "IsProfileUnion"
+      module: "Tablet.IsProfileUnion"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: shifted pair (L,k)"
+      lean: "IsShiftedProfile"
+      module: "Tablet.IsShiftedProfile"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: linear rank"
+      lean: "LinearRank"
+      module: "Tablet.LinearRank"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: augmented affine rank"
+      lean: "AffineRank"
+      module: "Tablet.AffineRank"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: co-weight"
+      lean: "CoWeight"
+      module: "Tablet.CoWeight"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: attainable cardinalities"
+      lean: "AttainableCardinalities"
+      module: "Tablet.AttainableCardinalities"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: profile extremal number ex_{F,L}(r,S)"
+      lean: "ProfileExtremal"
+      module: "Tablet.ProfileExtremal"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: affine profile extremal number aex_{F,L}(r,S)"
+      lean: "AffineProfileExtremal"
+      module: "Tablet.AffineProfileExtremal"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: weight extremal number ex_F(r,T)"
+      lean: "WeightExtremal"
+      module: "Tablet.WeightExtremal"
+      status: "proved"
+      note: "Semantic-closure definition."
+    - source: "Definition: co-weight extremal number coex_F(r,T)"
+      lean: "CoWeightExtremal"
+      module: "Tablet.CoWeightExtremal"
+      status: "proved"
+      note: "Semantic-closure definition."
+
+acknowledgements: >-
+  Built on Mathlib. Produced by the Trellis autoformalization system.
